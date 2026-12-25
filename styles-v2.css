@@ -225,6 +225,12 @@ img { height: auto; }
   margin: 0;
 }
 .v2-hero-meta span.dot { opacity: 0.55; }
+.v2-hero-coming {
+  display: flex; align-items: center; gap: 8px;
+  margin: 12px 0 0; font-size: 0.95rem; font-weight: 600; line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+}
+.v2-hero-coming .spark { color: #FFE7B0; font-size: 0.9rem; line-height: 1; }
 .v2-hero-status {
   position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%);
   display: inline-flex; align-items: center; gap: 9px;
@@ -666,7 +672,7 @@ body:not(.v2-home) {
   .v2-phone::before { top: 12px; height: 14px; }
   .v2-phone img { border-radius: 28px; }
   .v2-hero { flex-direction: column; align-items: stretch; }
-  .v2-hero-status { position: relative; left: auto; right: auto; transform: none; margin: -2.6rem auto 22px; width: fit-content; display: flex; z-index: 4; }
+  .v2-hero-status { position: relative; left: auto; right: auto; transform: none; margin: -2.6rem auto 22px; width: fit-content; max-width: calc(100% - 24px); display: flex; z-index: 4; white-space: normal; text-align: center; line-height: 1.35; }
   .v2-hero-phones { max-width: 370px; }
   .v2-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .v2-bento-card { padding: 22px; border-radius: 24px; }
