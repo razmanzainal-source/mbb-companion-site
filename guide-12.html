@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ms" data-lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GUIDE 12 — Backup &amp; Restore (Pindah Telefon) | MBB Companion</title>
+  <meta name="description" content="Buat backup berenkripsi .mbbbackup, simpan dengan selamat, pulihkan pada telefon baharu dan fahami apa yang tidak disertakan.">
+  <meta name="theme-color" content="#3b63e0">
+  <link rel="icon" type="image/png" href="assets/logo_mark.png">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
+  <div class="draft" id="draft-banner" hidden>
+    <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
+    <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="MBB Companion">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <span>MBB Companion</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
+        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" id="lang-toggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a> ›
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a> ›
+          <span>GUIDE 12</span>
+        </nav>
+        <p class="eyebrow">GUIDE 12</p>
+        <h1><span data-lang="ms">Backup & Restore (Pindah Telefon)</span><span data-lang="en">Backup & Restore (Moving Phones)</span></h1>
+        <p><span data-lang="ms">Backup berenkripsi membolehkan anda memindahkan rekod, tetapan dan gambar ke telefon baharu. Fail dilindungi kata laluan anda dan disimpan di lokasi pilihan anda sahaja.</span><span data-lang="en">An encrypted backup lets you move records, settings and photos to a new phone. The file is protected by your password and saved only where you choose.</span></p>
+        <div class="guide-meta">
+          <span>⏱ 6 <span data-lang="ms">minit bacaan</span><span data-lang="en">min read</span></span>
+          <span><span data-lang="ms">Disemak 25 Disember 2026</span><span data-lang="en">Reviewed 25 December 2026</span></span>
+          <span>7 <span data-lang="ms">langkah</span><span data-lang="en">steps</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:18px">
+      <div class="wrap guide-layout">
+        <article class="doc">
+          <h2><span data-lang="ms">Langkah demi langkah</span><span data-lang="en">Step by step</span></h2>
+          <div class="step" id="langkah-1" data-n="1">
+            <h3><span data-lang="ms">Jangan nyahpasang app lama dahulu</span><span data-lang="en">Do not uninstall the old app yet</span></h3>
+            <p><span data-lang="ms">Pastikan anda mempunyai backup yang berjaya dan boleh dibuka sebelum memadam data atau menyahpasang app lama. Backup tidak mengandungi kunci Gemini, token Telegram, rahsia pengaktifan atau kunci peribadi pemasangan.</span><span data-lang="en">Make sure you have a successful backup that you can open before clearing data or uninstalling the old app. A backup does not contain the Gemini key, Telegram token, activation secrets or the installation private key.</span></p>
+          </div><div class="step" id="langkah-2" data-n="2">
+            <h3><span data-lang="ms">Buka Privasi & Data</span><span data-lang="en">Open Privacy & Data</span></h3>
+            <p><span data-lang="ms">Di telefon lama, buka <strong>Tetapan → Privasi &amp; Data</strong> (butang ada di bahagian Storan &amp; privasi). Pilih <strong>Eksport backup berkunci</strong>.</span><span data-lang="en">On the old phone, open <strong>Settings → Privacy &amp; Data</strong> (button under Storage &amp; privacy). Choose <strong>Export encrypted backup</strong>.</span></p>
+          </div><div class="step" id="langkah-3" data-n="3">
+            <h3><span data-lang="ms">Pilih kandungan dan kata laluan</span><span data-lang="en">Choose contents and password</span></h3>
+            <p><span data-lang="ms">Anda boleh menandakan untuk menyertakan sejarah sembang AI (lalai tidak). Tetapkan kata laluan backup yang kuat (minimum 8 aksara) dan ulang untuk mengesahkan. Kata laluan ini tidak disimpan di mana-mana; jika anda lupa, fail tidak boleh dipulihkan. Tekan untuk menjana fail <code>.mbbbackup</code>.</span><span data-lang="en">You may tick to include AI chat history (off by default). Set a strong backup password (minimum 8 characters) and repeat to confirm. This password is not stored anywhere; if you forget it, the file cannot be recovered. Tap to generate the <code>.mbbbackup</code> file.</span></p>
+          </div><div class="step" id="langkah-4" data-n="4">
+            <h3><span data-lang="ms">Simpan fail dengan selamat</span><span data-lang="en">Store the file safely</span></h3>
+            <p><span data-lang="ms">Simpan fail di lokasi yang anda percayai (contohnya Files, pemacu peribadi atau penghantaran peribadi). Fail disulitkan dengan Argon2id + AES-256-GCM, tetapi sesiapa yang mempunyai fail dan kata laluan boleh membacanya — simpan kedua-duanya secara berasingan.</span><span data-lang="en">Save the file somewhere you trust (for example Files, a private drive or a private transfer). The file is encrypted with Argon2id + AES-256-GCM, but anyone with the file and password can read it — keep both separately and safely.</span></p>
+          </div><div class="step" id="langkah-5" data-n="5">
+            <h3><span data-lang="ms">Pulihkan pada telefon baharu</span><span data-lang="en">Restore on the new phone</span></h3>
+            <p><span data-lang="ms">Pasang app pada telefon baharu. Buka <strong>Tetapan → Privasi &amp; Data → Pulihkan daripada fail .mbbbackup</strong>. Pilih fail, masukkan kata laluan backup, semak bilangan rekod yang dipaparkan dan sahkan. Kategori yang terdapat dalam backup akan <strong>menggantikan</strong> data kategori tersebut pada telefon baharu. Jika pemulihan gagal di tengah jalan, data asal dikekalkan (rollback).</span><span data-lang="en">Install the app on the new phone. Open <strong>Settings → Privacy &amp; Data → Restore from .mbbbackup file</strong>. Choose the file, enter the backup password, review the record counts shown and confirm. Categories present in the backup will <strong>replace</strong> those categories on the new phone. If a restore fails midway, the original data is preserved (rollback).</span></p>
+          </div><div class="step" id="langkah-6" data-n="6">
+            <h3><span data-lang="ms">Selepas pemulihan: tetapkan semula perkara sensitif</span><span data-lang="en">After restoring: set up sensitive items again</span></h3>
+            <p><span data-lang="ms">Masukkan semula kunci Gemini API dan sambungan Telegram pada telefon baharu kerana ia sengaja tidak dimasukkan dalam backup. Jika pengaktifan keahlian diwajibkan, minta kod pengaktifan baharu untuk ID telefon baharu. Lihat <a href="guide-11.html">Pengaktifan Keahlian MBB</a>.</span><span data-lang="en">Re-enter the Gemini API key and Telegram connection on the new phone because they are deliberately excluded from backups. If membership activation is required, request a new activation code for the new phone's ID. See <a href="guide-11.html">MBB Membership Activation</a>.</span></p>
+          </div><div class="step" id="langkah-7" data-n="7">
+            <h3><span data-lang="ms">Selepas semuanya berjaya</span><span data-lang="en">Once everything works</span></h3>
+            <p><span data-lang="ms">Semak hidangan, gambar, diari dan tetapan anda. Setelah puas hati, anda boleh memadam data atau menyahpasang app lama. Padam fail backup lama jika tidak diperlukan dan simpan kata laluan di tempat selamat.</span><span data-lang="en">Check your meals, photos, diary and settings. Once satisfied, you may clear data or uninstall the old app. Delete old backup files if no longer needed and keep the password somewhere safe.</span></p>
+          </div>
+          <div class="callout warn"><span class="c-ico" aria-hidden="true">⚠️</span><div><span data-lang="ms">Kata laluan backup tidak boleh dipulihkan. Jika anda lupa kata laluan, fail .mbbbackup tidak boleh dinyahsulitkan. Jangan kongsi fail atau kata laluan dengan orang yang tidak anda percayai.</span><span data-lang="en">The backup password cannot be recovered. If you forget it, the .mbbbackup file cannot be decrypted. Do not share the file or password with anyone you do not trust.</span></div></div><div class="callout tip"><span class="c-ico" aria-hidden="true">💡</span><div><span data-lang="ms">Buat backup baharu selepas banyak rekod baharu ditambah, dan simpan sekurang-kurangnya satu salinan di lokasi berbeza.</span><span data-lang="en">Make a fresh backup after adding many new records, and keep at least one copy in a different location.</span></div></div>
+          <div class="shot-grid single">
+<figure>
+          <button class="zoom" type="button" data-full="assets/screenshots/about_settings.webp" data-cap-ms="Buka Privasi &amp; Data dari Tetapan untuk eksport/pulihkan backup." data-cap-en="Open Privacy &amp; Data from Settings to export/restore a backup." aria-label="Zum gambar: Buka Privasi &amp; Data dari Tetapan untuk eksport/pulihkan backup.">
+            <img src="assets/screenshots/about_settings.webp" loading="lazy" width="780" height="1688" alt="Tetapan: Storan &amp; privasi dengan butang Privasi &amp; data / Settings: Storage &amp; privacy with the Privacy &amp; data button">
+          </button>
+          <figcaption><span data-lang="ms">Buka Privasi & Data dari Tetapan untuk eksport/pulihkan backup.</span><span data-lang="en">Open Privacy & Data from Settings to export/restore a backup.</span></figcaption>
+        </figure>
+</div>
+<p class="zoom-hint"><span data-lang="ms">Tekan gambar untuk zum.</span><span data-lang="en">Tap an image to zoom.</span></p>
+          <div class="trouble">
+            <h2><span data-lang="ms">Penyelesaian masalah</span><span data-lang="en">Troubleshooting</span></h2>
+            <details class="faq" id="masalah-1">
+            <summary><span data-lang="ms">Kata laluan salah atau fail rosak.</span><span data-lang="en">Wrong password or corrupted file.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">App akan memaparkan ralat dan tidak mengubah data sedia ada. Cuba kata laluan yang betul; jika fail rosak, gunakan salinan backup lain atau buat backup baharu dari telefon lama.</span><span data-lang="en">The app shows an error and does not change existing data. Try the correct password; if the file is corrupted, use another backup copy or make a new backup from the old phone.</span></p></div>
+          </details><details class="faq" id="masalah-2">
+            <summary><span data-lang="ms">Gambar hilang selepas restore.</span><span data-lang="en">Photos missing after restore.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Pastikan gambar telah disimpan dalam backup dari telefon lama dan fail yang dipulihkan adalah fail yang betul. Gambar yang tidak pernah wujud dalam backup tidak boleh dipulihkan.</span><span data-lang="en">Make sure the photos were saved in the backup from the old phone and you restored the right file. Photos that were never in the backup cannot be recovered.</span></p></div>
+          </details><details class="faq" id="masalah-3">
+            <summary><span data-lang="ms">Bolehkah saya pulihkan ke telefon yang sudah ada rekod?</span><span data-lang="en">Can I restore onto a phone that already has records?</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Boleh, tetapi kategori yang ada dalam backup akan diganti. Dialog pengesahan memaparkan bilangan rekod sebelum anda meneruskan.</span><span data-lang="en">Yes, but categories present in the backup are replaced. The confirmation dialog shows the record counts before you continue.</span></p></div>
+          </details>
+          </div>
+          <div class="guide-pager">
+            <a class="prev" href="guide-11.html"><span class="dir">← <span data-lang="ms">Sebelumnya</span><span data-lang="en">Previous</span></span><span class="t"><span data-lang="ms">Pengaktifan Keahlian MBB</span><span data-lang="en">MBB Membership Activation</span></span></a>
+            <span class="empty" aria-hidden="true"></span>
+          </div>
+          <p><a class="back-centre" href="guide.html">← <span data-lang="ms">Kembali ke Pusat Panduan</span><span data-lang="en">Back to Guide Centre</span></a></p>
+        </article>
+
+        <aside class="guide-aside" aria-label="Dalam panduan ini / In this guide">
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Dalam panduan ini</span><span data-lang="en">In this guide</span></p>
+            <ol><li><a href="#langkah-1"><span data-lang="ms">Jangan nyahpasang app lama dahulu</span><span data-lang="en">Do not uninstall the old app yet</span></a></li><li><a href="#langkah-2"><span data-lang="ms">Buka Privasi & Data</span><span data-lang="en">Open Privacy & Data</span></a></li><li><a href="#langkah-3"><span data-lang="ms">Pilih kandungan dan kata laluan</span><span data-lang="en">Choose contents and password</span></a></li><li><a href="#langkah-4"><span data-lang="ms">Simpan fail dengan selamat</span><span data-lang="en">Store the file safely</span></a></li><li><a href="#langkah-5"><span data-lang="ms">Pulihkan pada telefon baharu</span><span data-lang="en">Restore on the new phone</span></a></li><li><a href="#langkah-6"><span data-lang="ms">Selepas pemulihan: tetapkan semula perkara sensitif</span><span data-lang="en">After restoring: set up sensitive items again</span></a></li><li><a href="#langkah-7"><span data-lang="ms">Selepas semuanya berjaya</span><span data-lang="en">Once everything works</span></a></li></ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Perlukan bantuan?</span><span data-lang="en">Need help?</span></p>
+            <ul>
+              <li><a href="support.html"><span data-lang="ms">Soalan Lazim &amp; sokongan</span><span data-lang="en">FAQ &amp; support</span></a></li>
+              <li><a href="guide.html"><span data-lang="ms">Semua panduan</span><span data-lang="en">All tutorials</span></a></li>
+              <li><a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
+          <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a class="js-email" href="#"></a>
+        </div>
+      </div>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
+  <script src="site-config.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

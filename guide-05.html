@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ms" data-lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GUIDE 05 — Persediaan Google Gemini API | MBB Companion</title>
+  <meta name="description" content="Panduan langkah demi langkah: cipta kunci API Gemini sendiri di Google AI Studio dan simpannya dengan selamat dalam app.">
+  <meta name="theme-color" content="#3b63e0">
+  <link rel="icon" type="image/png" href="assets/logo_mark.png">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
+  <div class="draft" id="draft-banner" hidden>
+    <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
+    <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="MBB Companion">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <span>MBB Companion</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
+        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" id="lang-toggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a> ›
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a> ›
+          <span>GUIDE 05</span>
+        </nav>
+        <p class="eyebrow">GUIDE 05</p>
+        <h1><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Google Gemini API Setup</span></h1>
+        <p><span data-lang="ms">Ciri AI dalam MBB Companion (Tanya MBB, imbasan makanan dan respons AI dalam Temani Saya) menggunakan kunci API Google Gemini anda sendiri. Panduan ini direka untuk pengguna tanpa latar belakang teknikal.</span><span data-lang="en">The AI features in MBB Companion (Tanya MBB, food scanning and AI replies in Temani Saya) use your own Google Gemini API key. This guide is written for people with no technical background.</span></p>
+        <div class="guide-meta">
+          <span>⏱ 8 <span data-lang="ms">minit bacaan</span><span data-lang="en">min read</span></span>
+          <span><span data-lang="ms">Disemak 25 Disember 2026</span><span data-lang="en">Reviewed 25 December 2026</span></span>
+          <span>9 <span data-lang="ms">langkah</span><span data-lang="en">steps</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:18px">
+      <div class="wrap guide-layout">
+        <article class="doc">
+          <h2><span data-lang="ms">Langkah demi langkah</span><span data-lang="en">Step by step</span></h2>
+          <div class="step" id="langkah-1" data-n="1">
+            <h3><span data-lang="ms">Apa itu Gemini dan mengapa perlukan kunci API?</span><span data-lang="en">What is Gemini and why do you need an API key?</span></h3>
+            <p><span data-lang="ms">Gemini ialah perkhidmatan AI Google. MBB Companion tidak menyediakan kunci AI sendiri dan tidak mengenakan langganan AI. Untuk menggunakan ciri AI, anda perlu mencipta <strong>kunci API</strong> dalam akaun Google anda dan memasukkannya ke dalam app. Tanpa kunci, ciri luar talian seperti Hari Ini, Makanan (rekod manual), Diari dan Temani Saya asas tetap berfungsi.</span><span data-lang="en">Gemini is Google's AI service. MBB Companion does not provide its own AI key and does not charge an AI subscription. To use AI features, you need to create an <strong>API key</strong> in your Google account and enter it in the app. Without a key, offline features such as Today, manual Food records, Diary and basic Temani Saya still work.</span></p>
+          </div><div class="step" id="langkah-2" data-n="2">
+            <h3><span data-lang="ms">Buka Google AI Studio</span><span data-lang="en">Open Google AI Studio</span></h3>
+            <p><span data-lang="ms">Buka pelayar dan pergi ke laman rasmi Google AI Studio: <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/app/apikey</a>. Pastikan alamat bermula dengan <code>aistudio.google.com</code> atau <code>google.com</code>.</span><span data-lang="en">Open a browser and go to the official Google AI Studio page: <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener noreferrer">aistudio.google.com/app/apikey</a>. Make sure the address starts with <code>aistudio.google.com</code> or <code>google.com</code>.</span></p>
+          </div><div class="step" id="langkah-3" data-n="3">
+            <h3><span data-lang="ms">Log masuk dengan akaun Google</span><span data-lang="en">Sign in with your Google account</span></h3>
+            <p><span data-lang="ms">Tekan butang log masuk dan pilih akaun Google anda. Jika anda belum mempunyai akaun Google, cipta satu terlebih dahulu. Anda mungkin perlu menerima terma perkhidmatan Google AI Studio.</span><span data-lang="en">Tap the sign-in button and choose your Google account. If you do not have a Google account, create one first. You may need to accept Google AI Studio's terms of service.</span></p>
+          </div><div class="step" id="langkah-4" data-n="4">
+            <h3><span data-lang="ms">Cipta dan salin kunci API</span><span data-lang="en">Create and copy the API key</span></h3>
+            <p><span data-lang="ms">Cari butang <strong>Create API key</strong> (atau <strong>Get API key</strong>), pilih projek jika diminta, dan cipta kunci. Salin kunci yang dipaparkan menggunakan butang salin. Kunci kelihatan seperti rentetan huruf dan nombor yang panjang. <strong>Jangan kongsi kunci ini</strong> dengan sesiapa.</span><span data-lang="en">Find <strong>Create API key</strong> (or <strong>Get API key</strong>), choose a project if asked, and create a key. Copy the displayed key using the copy button. The key looks like a long string of letters and numbers. <strong>Never share this key</strong> with anyone.</span></p>
+          </div><div class="step" id="langkah-5" data-n="5">
+            <h3><span data-lang="ms">Buka Tetapan MBB Companion</span><span data-lang="en">Open MBB Companion settings</span></h3>
+            <p><span data-lang="ms">Dalam app, buka tab <strong>Tetapan</strong>. Di bahagian <strong>Tanya MBB</strong>, tekan <strong>Aktifkan Tanya MBB</strong> (panduan langkah demi langkah) atau <strong>Kunci Gemini API</strong>.</span><span data-lang="en">In the app, open the <strong>Settings</strong> tab. Under <strong>Tanya MBB</strong>, tap <strong>Activate Tanya MBB</strong> (step-by-step wizard) or <strong>Gemini API key</strong>.</span></p>
+          </div><div class="step" id="langkah-6" data-n="6">
+            <h3><span data-lang="ms">Tampal kunci dan simpan</span><span data-lang="en">Paste the key and save</span></h3>
+            <p><span data-lang="ms">Tampal kunci dalam ruang yang disediakan (tekan lama → Tampal), kemudian tekan <strong>Simpan kunci</strong>. Kunci disimpan dalam storan selamat peranti (Keychain pada iOS, storan disokong Keystore pada Android) dan tidak dihantar kepada pembangun app.</span><span data-lang="en">Paste the key into the field (long-press → Paste), then tap <strong>Save key</strong>. The key is stored in the device's secure storage (Keychain on iOS, Keystore-backed storage on Android) and is not sent to the app developer.</span></p>
+          </div><div class="step" id="langkah-7" data-n="7">
+            <h3><span data-lang="ms">Uji sambungan</span><span data-lang="en">Test the connection</span></h3>
+            <p><span data-lang="ms">Selepas menyimpan, kembali ke Tanya MBB dan tanya soalan ringkas seperti “Apa itu MBB?”. Jika jawapan muncul, sambungan berjaya. Jika mesej ralat muncul, semak sama ada kunci disalin sepenuhnya, internet aktif dan akaun Google anda tidak mempunyai sekatan.</span><span data-lang="en">After saving, return to Tanya MBB and ask a simple question such as “What is MBB?”. If an answer appears, the connection works. If an error appears, check that the key was copied completely, the internet works and your Google account has no restrictions.</span></p>
+          </div><div class="step" id="langkah-8" data-n="8">
+            <h3><span data-lang="ms">Fahami kuota dan kos Google</span><span data-lang="en">Understand Google quotas and costs</span></h3>
+            <p><span data-lang="ms">Penggunaan API Gemini tertakluk kepada kuota, terma dan harga Google yang boleh berubah. MBB Companion tidak mengenakan langganan atau caj AI, tetapi <strong>anda</strong> boleh dikenakan caj oleh Google jika anda mengaktifkan bil atau melebihi kuota percuma. Jangan aktifkan bil berbayar tanpa memahami kosnya. Semak halaman harga rasmi Google Gemini API untuk maklumat semasa. App tidak menjanjikan penggunaan AI percuma tanpa had.</span><span data-lang="en">Gemini API usage is subject to Google's quotas, terms and pricing, which may change. MBB Companion does not charge an AI subscription, but <strong>you</strong> may be billed by Google if you enable billing or exceed free quotas. Do not enable paid billing without understanding the costs. Check Google's official Gemini API pricing page for current details. The app does not promise unlimited free AI usage.</span></p>
+          </div><div class="step" id="langkah-9" data-n="9">
+            <h3><span data-lang="ms">Ganti, buang atau batalkan kunci</span><span data-lang="en">Replace, remove or revoke a key</span></h3>
+            <p><span data-lang="ms">Untuk menukar kunci, buka <strong>Tetapan → Kunci Gemini API</strong>, padam kunci lama, tampal yang baharu dan simpan. Untuk membuang akses, padam kunci dalam app dan juga batalkan (revoke/delete) kunci tersebut di Google AI Studio. Jika anda mengesyaki kunci bocor, batalkan serta-merta di Google AI Studio dan cipta kunci baharu.</span><span data-lang="en">To change the key, open <strong>Settings → Gemini API key</strong>, clear the old key, paste the new one and save. To remove access, delete the key in the app and also revoke/delete it in Google AI Studio. If you suspect the key leaked, revoke it in Google AI Studio immediately and create a new key.</span></p>
+          </div>
+          <div class="callout warn"><span class="c-ico" aria-hidden="true">⚠️</span><div><span data-lang="ms">Jangan sekali-kali kongsi kunci API anda dalam sembang, e-mel, tangkapan skrin atau forum. Pembangun MBB Companion tidak akan meminta kunci anda.</span><span data-lang="en">Never share your API key in chats, e-mails, screenshots or forums. The MBB Companion developer will never ask for your key.</span></div></div><div class="callout info"><span class="c-ico" aria-hidden="true">ℹ️</span><div><span data-lang="ms">Rujukan rasmi: <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener noreferrer">Google Gemini API key documentation</a>. Antara muka Google AI Studio boleh berubah; ikut label semasa di laman rasmi.</span><span data-lang="en">Official reference: <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener noreferrer">Google Gemini API key documentation</a>. Google AI Studio's interface may change; follow the current labels on the official site.</span></div></div>
+          <div class="shot-grid two">
+<figure>
+          <button class="zoom" type="button" data-full="assets/screenshots/setup_ai.webp" data-cap-ms="App menyediakan panduan langkah demi langkah dan butang terus ke Google AI Studio." data-cap-en="The app provides a step-by-step guide and a button to open Google AI Studio." aria-label="Zum gambar: App menyediakan panduan langkah demi langkah dan butang terus ke Google AI Studio.">
+            <img src="assets/screenshots/setup_ai.webp" loading="lazy" width="780" height="1688" alt="Skrin panduan Gemini AI dalam app / Gemini AI setup screen in the app">
+          </button>
+          <figcaption><span data-lang="ms">App menyediakan panduan langkah demi langkah dan butang terus ke Google AI Studio.</span><span data-lang="en">The app provides a step-by-step guide and a button to open Google AI Studio.</span></figcaption>
+        </figure>
+<figure>
+          <button class="zoom" type="button" data-full="assets/screenshots/setup.webp" data-cap-ms="Status persediaan ditunjukkan dalam senarai Tetapan." data-cap-en="Setup status is shown in the checklist." aria-label="Zum gambar: Status persediaan ditunjukkan dalam senarai Tetapan.">
+            <img src="assets/screenshots/setup.webp" loading="lazy" width="780" height="1688" alt="Lengkapkan Tetapan Anda / Complete Your Setup">
+          </button>
+          <figcaption><span data-lang="ms">Status persediaan ditunjukkan dalam senarai Tetapan.</span><span data-lang="en">Setup status is shown in the checklist.</span></figcaption>
+        </figure>
+</div>
+<p class="zoom-hint"><span data-lang="ms">Tekan gambar untuk zum.</span><span data-lang="en">Tap an image to zoom.</span></p>
+          <div class="trouble">
+            <h2><span data-lang="ms">Penyelesaian masalah</span><span data-lang="en">Troubleshooting</span></h2>
+            <details class="faq" id="masalah-1">
+            <summary><span data-lang="ms">Mesej “Kunci Gemini API tidak sah”.</span><span data-lang="en">Message “Gemini API key is invalid”.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Salin semula kunci dari Google AI Studio (pastikan tiada ruang kosong) dan simpan. Jika masih gagal, cipta kunci baharu. Pastikan Gemini API diaktifkan untuk projek Google anda.</span><span data-lang="en">Copy the key again from Google AI Studio (no spaces) and save. If it still fails, create a new key. Make sure the Gemini API is enabled for your Google project.</span></p></div>
+          </details><details class="faq" id="masalah-2">
+            <summary><span data-lang="ms">Ralat 429 atau “kuota habis”.</span><span data-lang="en">Error 429 or “quota exceeded”.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Had kadar/kuota Google dicapai. Tunggu sebentar, cuba soalan lebih pendek atau semak kuota dan pelan dalam Google AI Studio. MBB Companion tidak boleh menambah kuota Google anda.</span><span data-lang="en">A Google rate/quota limit was reached. Wait a moment, try a shorter question, or check quotas and plan in Google AI Studio. MBB Companion cannot increase your Google quota.</span></p></div>
+          </details><details class="faq" id="masalah-3">
+            <summary><span data-lang="ms">Adakah kunci saya selamat?</span><span data-lang="en">Is my key safe?</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Kunci disimpan dalam storan selamat peranti dan tidak dihantar kepada pembangun. Walau bagaimanapun, telefon yang tidak berkunci boleh diakses oleh orang yang memegangnya — gunakan kunci skrin.</span><span data-lang="en">The key is stored in the device secure store and is not sent to the developer. However, an unlocked phone can be accessed by whoever holds it — use a screen lock.</span></p></div>
+          </details>
+          </div>
+          <div class="guide-pager">
+            <a class="prev" href="guide-04.html"><span class="dir">← <span data-lang="ms">Sebelumnya</span><span data-lang="en">Previous</span></span><span class="t"><span data-lang="ms">Tanya MBB</span><span data-lang="en">Tanya MBB</span></span></a>
+            <a class="next" href="guide-06.html"><span class="dir"><span data-lang="ms">Seterusnya</span><span data-lang="en">Next</span> →</span><span class="t"><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span></span></a>
+          </div>
+          <p><a class="back-centre" href="guide.html">← <span data-lang="ms">Kembali ke Pusat Panduan</span><span data-lang="en">Back to Guide Centre</span></a></p>
+        </article>
+
+        <aside class="guide-aside" aria-label="Dalam panduan ini / In this guide">
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Dalam panduan ini</span><span data-lang="en">In this guide</span></p>
+            <ol><li><a href="#langkah-1"><span data-lang="ms">Apa itu Gemini dan mengapa perlukan kunci API?</span><span data-lang="en">What is Gemini and why do you need an API key?</span></a></li><li><a href="#langkah-2"><span data-lang="ms">Buka Google AI Studio</span><span data-lang="en">Open Google AI Studio</span></a></li><li><a href="#langkah-3"><span data-lang="ms">Log masuk dengan akaun Google</span><span data-lang="en">Sign in with your Google account</span></a></li><li><a href="#langkah-4"><span data-lang="ms">Cipta dan salin kunci API</span><span data-lang="en">Create and copy the API key</span></a></li><li><a href="#langkah-5"><span data-lang="ms">Buka Tetapan MBB Companion</span><span data-lang="en">Open MBB Companion settings</span></a></li><li><a href="#langkah-6"><span data-lang="ms">Tampal kunci dan simpan</span><span data-lang="en">Paste the key and save</span></a></li><li><a href="#langkah-7"><span data-lang="ms">Uji sambungan</span><span data-lang="en">Test the connection</span></a></li><li><a href="#langkah-8"><span data-lang="ms">Fahami kuota dan kos Google</span><span data-lang="en">Understand Google quotas and costs</span></a></li><li><a href="#langkah-9"><span data-lang="ms">Ganti, buang atau batalkan kunci</span><span data-lang="en">Replace, remove or revoke a key</span></a></li></ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Perlukan bantuan?</span><span data-lang="en">Need help?</span></p>
+            <ul>
+              <li><a href="support.html"><span data-lang="ms">Soalan Lazim &amp; sokongan</span><span data-lang="en">FAQ &amp; support</span></a></li>
+              <li><a href="guide.html"><span data-lang="ms">Semua panduan</span><span data-lang="en">All tutorials</span></a></li>
+              <li><a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
+          <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a class="js-email" href="#"></a>
+        </div>
+      </div>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
+  <script src="site-config.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

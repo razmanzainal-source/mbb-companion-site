@@ -1,66 +1,65 @@
-# MBB Companion — Public Website (static, BM/EN)
+# MBB Companion — Public Website & Support Centre (static, BM/EN)
 
-A small static public site for **MBB Companion** (landing + Privacy Policy + Support/FAQ). No backend, no tracking, no external fonts/scripts/CDNs; everything is bundled so it works from any static host or sub-path. It exists to provide the public URLs required for App Store Connect and Google Play.
+Public static website for **MBB Companion**: landing page, offline-first explanation, 12 bilingual step-by-step tutorials, searchable FAQ/support centre, Privacy Policy and community links. No backend, no cookies, no analytics, no external fonts/scripts/CDNs; everything is bundled so it works on GitHub Pages or any static host.
 
-## Files
+**Live (draft preview):** https://razmanzainal-source.github.io/mbb-companion-site/
+
+## Pages
+| File | Purpose |
+|---|---|
+| `index.html` | Homepage: hero, 13 audited features, offline-first comparison, screenshots, appreciation for Azwan Zainal / MBB (with non-endorsement note), official MBB links, safety notice |
+| `guide.html` | **Guide Centre**: 12 tutorial cards + local search (tutorials + FAQ) |
+| `guide-01.html` … `guide-12.html` | Step-by-step tutorials with real screenshots (tap to zoom), troubleshooting, Previous/Next, Back to Guide Centre |
+| `support.html` | Support: search, categorised FAQ (10 categories, 35 items) with tutorial links, bug-report template, contact placeholder |
+| `privacy.html` | Privacy Policy v1.1 audited against the Build 43 source (local data, optional AI/Telegram/Health, backup, activation, website logs) |
+| `styles.css`, `script.js`, `site-config.js` | Styling, language toggle + mobile nav + local search + image lightbox, config |
+| `search-index.js` | Generated local search index (53 entries: tutorials, FAQs, pages) |
+| `assets/` | Logo + 15 WebP screenshots/graphics copied from approved app captures |
+
+## Generator
+Guide pages, Guide Centre, support page and the search index are generated from
+`tool/website/content.py` + `tool/website/build_site.py` (in the Flutter project root):
+
+```bash
+python3 tool/website/build_site.py
 ```
-mbb_public_site/
-  index.html      Landing page (hero, features, screenshots, privacy trust, emergency notice, founder note)
-  privacy.html    Privacy Policy specific to MBB Companion (BM + EN)
-  support.html    Support / FAQ (BM + EN) and contact
-  styles.css      Styling (calm blue-purple, large readable type, responsive, print styles)
-  site-config.js  ⚠ Config: support e-mail + draft banner
-  script.js       Language toggle (BM/EN, remembered in localStorage) + e-mail/draft wiring
-  assets/         Logo + 8 WebP app screenshots (generated from real app renders)
-```
+Edit `tool/website/content.py` for tutorial/FAQ text and rerun. `index.html` and `privacy.html` are hand-maintained.
 
-## Before publishing — mandatory edits
-1. Open **`site-config.js`**:
-   - replace `email: 'sokongan@mbbcompanion.example'` with a **real, monitored support e-mail**;
-   - set `draft: false` to hide the yellow draft banner on all pages.
-2. Check **`privacy.html`** effective date and wording (currently 25 December 2026). Update it whenever features/data handling change.
-3. Confirm you are allowed to publish the support e-mail and that the screenshots are acceptable (they come from automated app renders of the approved UI; no personal data is shown).
+## ⚠️ Release blocker — support e-mail is still a placeholder
+`site-config.js`:
+```js
+window.MBB_SITE = {
+  email: 'sokongan@mbbcompanion.example', // PLACEHOLDER – must be replaced
+  draft: true,                             // keep true until the real e-mail is set
+};
+```
+1. Replace `email` with a real, monitored support e-mail.
+2. Set `draft: false` to hide the yellow draft banner on every page.
+3. Do **not** remove the banner before the e-mail is verified. See `docs/website/MBB_WEBSITE_DEPLOYMENT_REPORT.md`.
 
 ## Test locally
 ```bash
 cd mbb_public_site
-python3 -m http.server 8080
-# open http://localhost:8080/  (try the English button, privacy.html, support.html)
+python3 -m http.server 8123
+# http://localhost:8123/  (BM/EN toggle, search "API key", "Telegram", "backup", "tidur", zoom images)
 ```
 
-## Host it free (pick ONE)
-### Option A — Cloudflare Pages (fast, free HTTPS, no Git needed)
-1. Go to <https://dash.cloudflare.com> → **Workers & Pages** → **Create** → **Pages** → **Upload assets**.
-2. Project name (e.g. `mbb-companion`) → drag the whole `mbb_public_site` folder → **Deploy**.
-3. You get `https://<project>.pages.dev/` (you can attach a custom domain later).
+## Deploy to GitHub Pages (existing hosting, existing URLs preserved)
+The live site is served from the separate repository `razmanzainal-source/mbb-companion-site` (branch `main`, root `/`):
 
-### Option B — GitHub Pages
-1. Create a new public repository (e.g. `mbb-companion-site`) and upload the **contents** of `mbb_public_site/` to the root of the `main` branch.
-2. Repository **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main` / `(root)` → Save.
-3. URL: `https://<username>.github.io/mbb-companion-site/`.
-
-### Option C — Netlify Drop
-1. Go to <https://app.netlify.com/drop>, drag the `mbb_public_site` folder, wait for deploy. You get a `https://<name>.netlify.app/` URL (add the folder to Netlify's UI; no build command needed).
-
-After deploying, verify:
-- `/` loads and both languages work;
-- `/privacy.html` and `/support.html` load over HTTPS;
-- the support e-mail link opens the correct address (no `.example` left).
-
-## URLs to enter in App Store Connect
-Assuming your deployed base URL is `https://<your-domain>/`:
-| App Store Connect field | Value |
-|---|---|
-| Privacy Policy URL | `https://<your-domain>/privacy.html` |
-| Support URL | `https://<your-domain>/support.html` |
-| Marketing URL (optional) | `https://<your-domain>/` |
-| Support contact e-mail | the real address set in `site-config.js` |
-
-For Google Play (Play Console → Store presence → Main store listing / Privacy policy):
-- Privacy policy URL: `https://<your-domain>/privacy.html`
-- Website (optional): `https://<your-domain>/`
+```bash
+# from the Flutter project root, after regenerating and testing
+rm -rf /tmp/mbb-site-deploy && mkdir -p /tmp/mbb-site-deploy
+cp -R mbb_public_site/. /tmp/mbb-site-deploy/
+cd /tmp/mbb-site-deploy
+git init -b main && git add -A && git commit -m "MBB Companion public site update"
+git remote add origin https://github.com/razmanzainal-source/mbb-companion-site.git
+git push -f origin main
+```
+Existing URLs remain valid: `/index.html`, `/privacy.html`, `/support.html`; new: `/guide.html`, `/guide-01.html` … `/guide-12.html`, `/search-index.js`.
 
 ## Notes
-- The site intentionally does **not** claim the app is available on the App Store/Google Play yet. Once published, update the hero availability text in `index.html` and add real store badges/links.
-- No cookies, analytics or third-party requests are used; `localStorage` only stores the BM/EN preference.
-- Everything is static HTML/CSS/JS — no build step, no npm dependencies.
+- External links (MBB Shop, TikTok, Linktree, Google AI Studio, Telegram BotFather docs) were verified reachable on 25 December 2026; see the QA reports in `docs/website/`.
+- Store download buttons are intentionally **not** shown until public App Store / Google Play listings exist.
+- No cookies or analytics. `localStorage` stores only the BM/EN preference; search runs in the browser.
+- Cached assets use `?v=2` query strings to avoid stale CSS/JS after deployment.

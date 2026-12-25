@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ms" data-lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GUIDE 06 — Telegram &amp; Dietitian Connect | MBB Companion</title>
+  <meta name="description" content="Sambungkan bot Telegram anda sendiri untuk berkongsi ringkasan terpilih dengan dietitian atau penerima yang dipercayai.">
+  <meta name="theme-color" content="#3b63e0">
+  <link rel="icon" type="image/png" href="assets/logo_mark.png">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
+  <div class="draft" id="draft-banner" hidden>
+    <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
+    <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="MBB Companion">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <span>MBB Companion</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
+        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" id="lang-toggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a> ›
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a> ›
+          <span>GUIDE 06</span>
+        </nav>
+        <p class="eyebrow">GUIDE 06</p>
+        <h1><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span></h1>
+        <p><span data-lang="ms">Dietitian Connect ialah ciri pilihan yang menghantar ringkasan yang anda pilih melalui bot Telegram anda sendiri. Ia bukan perkhidmatan kecemasan dan tidak dipantau secara berterusan.</span><span data-lang="en">Dietitian Connect is an optional feature that sends summaries you choose through your own Telegram bot. It is not an emergency service and is not continuously monitored.</span></p>
+        <div class="guide-meta">
+          <span>⏱ 7 <span data-lang="ms">minit bacaan</span><span data-lang="en">min read</span></span>
+          <span><span data-lang="ms">Disemak 25 Disember 2026</span><span data-lang="en">Reviewed 25 December 2026</span></span>
+          <span>9 <span data-lang="ms">langkah</span><span data-lang="en">steps</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:18px">
+      <div class="wrap guide-layout">
+        <article class="doc">
+          <h2><span data-lang="ms">Langkah demi langkah</span><span data-lang="en">Step by step</span></h2>
+          <div class="step" id="langkah-1" data-n="1">
+            <h3><span data-lang="ms">Apa itu Dietitian Connect?</span><span data-lang="en">What is Dietitian Connect?</span></h3>
+            <p><span data-lang="ms">Ciri ini membolehkan anda menghantar ringkasan makanan, simptom, aktiviti, tidur atau laporan kepada penerima pilihan anda (contohnya dietitian) melalui Telegram. Anda mencipta bot anda sendiri dengan BotFather, dan token disimpan dalam storan selamat peranti. Tiada pelayan pembangun terlibat.</span><span data-lang="en">This feature lets you send summaries of meals, symptoms, activity, sleep or reports to a recipient you choose (for example a dietitian) via Telegram. You create your own bot with BotFather, and the token is stored in the device secure store. No developer server is involved.</span></p>
+          </div><div class="step" id="langkah-2" data-n="2">
+            <h3><span data-lang="ms">Cipta bot dengan BotFather</span><span data-lang="en">Create a bot with BotFather</span></h3>
+            <p><span data-lang="ms">Dalam Telegram, cari <strong>@BotFather</strong> (akaun rasmi dengan tanda disahkan). Mulakan perbualan dan hantar <code>/newbot</code>. Ikut arahan: beri nama bot dan nama pengguna yang berakhir dengan <code>bot</code>. BotFather akan memaparkan <strong>token</strong>. Anda juga boleh menggunakan bot sedia ada jika sudah ada.</span><span data-lang="en">In Telegram, search for <strong>@BotFather</strong> (the official verified account). Start a chat and send <code>/newbot</code>. Follow the prompts: give the bot a name and a username ending in <code>bot</code>. BotFather will show a <strong>token</strong>. You can also use an existing bot if you already have one.</span></p>
+          </div><div class="step" id="langkah-3" data-n="3">
+            <h3><span data-lang="ms">Salin token bot dengan selamat</span><span data-lang="en">Copy the bot token safely</span></h3>
+            <p><span data-lang="ms">Salin token yang diberikan BotFather. Token ialah rahsia — sesiapa yang memilikinya boleh mengawal bot anda. Jangan kongsi token dalam sembang, tangkapan skrin atau e-mel. Jika token bocor, gunakan <code>/revoke</code> dengan BotFather untuk mendapatkan token baharu.</span><span data-lang="en">Copy the token BotFather gives you. The token is a secret — anyone who has it can control your bot. Never share the token in chats, screenshots or e-mails. If it leaks, use <code>/revoke</code> with BotFather to get a new token.</span></p>
+          </div><div class="step" id="langkah-4" data-n="4">
+            <h3><span data-lang="ms">Sediakan kumpulan atau penerima</span><span data-lang="en">Prepare the group or recipient</span></h3>
+            <p><span data-lang="ms">Tambah bot anda ke kumpulan atau mulakan perbualan dengan penerima yang akan menerima ringkasan. Dapatkan <strong>chat ID</strong> penerima/kumpulan (contohnya melalui alat ID chat atau ciri dalam app jika disediakan). Pastikan hanya orang yang anda percayai berada dalam kumpulan tersebut.</span><span data-lang="en">Add your bot to the group or start a chat with the recipient who will receive summaries. Obtain the recipient/group <strong>chat ID</strong> (for example via a chat-ID tool or the in-app helper if provided). Make sure only people you trust are in that group.</span></p>
+          </div><div class="step" id="langkah-5" data-n="5">
+            <h3><span data-lang="ms">Masukkan tetapan dalam MBB Companion</span><span data-lang="en">Enter the settings in MBB Companion</span></h3>
+            <p><span data-lang="ms">Buka <strong>Tetapan → Lengkapkan Tetapan Anda → Telegram Coach</strong> atau <strong>Tetapan → Dietitian Connect (Telegram)</strong>. Tampal token bot dan chat ID, kemudian simpan. Token disimpan dalam storan selamat peranti.</span><span data-lang="en">Open <strong>Settings → Complete Your Setup → Telegram Coach</strong> or <strong>Settings → Dietitian Connect (Telegram)</strong>. Paste the bot token and chat ID, then save. The token is stored in the device secure store.</span></p>
+          </div><div class="step" id="langkah-6" data-n="6">
+            <h3><span data-lang="ms">Uji sambungan</span><span data-lang="en">Test the connection</span></h3>
+            <p><span data-lang="ms">Hantar mesej ujian jika butang disediakan, atau kongsi satu ringkasan kecil. Jika mesej tidak sampai, semak token, chat ID, bot telah ditambah ke kumpulan dan internet. Mesej yang gagal akan dimasukkan ke baris gilir (outbox) setempat dengan cubaan semula.</span><span data-lang="en">Send a test message if the button is available, or share one small summary. If the message does not arrive, check the token, chat ID, that the bot was added to the group and the internet. Failed messages go into a local outbox with retry.</span></p>
+          </div><div class="step" id="langkah-7" data-n="7">
+            <h3><span data-lang="ms">Pilih kandungan yang dikongsi</span><span data-lang="en">Choose what may be shared</span></h3>
+            <p><span data-lang="ms">Hanya kandungan yang anda pilih akan dikongsi — contohnya hidangan, simptom, aktiviti, tidur atau laporan. Tiada perkongsian berlaku sehingga anda menekan butang kongsi atau menghantar laporan. Anda boleh berkongsi ringkasan laporan dari skrin Laporan atau Diari.</span><span data-lang="en">Only the content you choose is shared — for example meals, symptoms, activity, sleep or reports. Nothing is shared until you tap a share button or send a report. You can share report summaries from the Reports or Diary screen.</span></p>
+          </div><div class="step" id="langkah-8" data-n="8">
+            <h3><span data-lang="ms">Kongsi nombor telefon hanya dengan persetujuan</span><span data-lang="en">Share your phone number only with consent</span></h3>
+            <p><span data-lang="ms">Terdapat pilihan untuk menyertakan nama dan nombor telefon anda dalam mesej yang dikongsi. Ia <strong>lalai mati</strong>; hidupkan hanya jika anda mahu penerima menghubungi anda. Anda boleh mematikannya semula bila-bila masa; mesej yang belum dihantar akan dikemas kini.</span><span data-lang="en">There is an option to include your name and phone number in shared messages. It is <strong>off by default</strong>; turn it on only if you want the recipient to contact you. You can turn it off again at any time; queued messages are updated.</span></p>
+          </div><div class="step" id="langkah-9" data-n="9">
+            <h3><span data-lang="ms">Matikan perkongsian</span><span data-lang="en">Turn sharing off</span></h3>
+            <p><span data-lang="ms">Matikan sambungan Telegram atau padam token dalam tetapan app. Untuk menghentikan bot sepenuhnya, batalkan token dengan BotFather (<code>/revoke</code>) atau keluarkan bot dari kumpulan. Ingat: Telegram menerima mesej tidak bermakna ia telah dibaca.</span><span data-lang="en">Turn off the Telegram connection or delete the token in app settings. To stop the bot completely, revoke the token with BotFather (<code>/revoke</code>) or remove the bot from the group. Remember: Telegram accepting a message does not mean it was read.</span></p>
+          </div>
+          <div class="callout warn"><span class="c-ico" aria-hidden="true">⚠️</span><div><span data-lang="ms">Telegram bukan saluran kecemasan. Dalam kecemasan, hubungi 999. Jangan letakkan token bot, ID kumpulan peribadi atau nombor telefon sebenar dalam tangkapan skrin awam.</span><span data-lang="en">Telegram is not an emergency channel. In an emergency call 999. Never put bot tokens, private group IDs or real phone numbers in public screenshots.</span></div></div><div class="callout info"><span class="c-ico" aria-hidden="true">ℹ️</span><div><span data-lang="ms">Rujukan rasmi: <a href="https://core.telegram.org/bots/features#botfather" target="_blank" rel="noopener noreferrer">Telegram BotFather documentation</a>. Bot &amp; pengguna Telegram tertakluk kepada dasar privasi Telegram.</span><span data-lang="en">Official reference: <a href="https://core.telegram.org/bots/features#botfather" target="_blank" rel="noopener noreferrer">Telegram BotFather documentation</a>. Bots &amp; Telegram users are subject to Telegram's privacy policy.</span></div></div>
+          <div class="shot-grid single">
+<figure>
+          <button class="zoom" type="button" data-full="assets/screenshots/setup_telegram.webp" data-cap-ms="App memaparkan langkah BotFather, token dan chat ID dengan ringkas." data-cap-en="The app shows the BotFather, token and chat ID steps in plain language." aria-label="Zum gambar: App memaparkan langkah BotFather, token dan chat ID dengan ringkas.">
+            <img src="assets/screenshots/setup_telegram.webp" loading="lazy" width="780" height="1688" alt="Skrin panduan Telegram Coach dalam app / Telegram Coach setup screen in the app">
+          </button>
+          <figcaption><span data-lang="ms">App memaparkan langkah BotFather, token dan chat ID dengan ringkas.</span><span data-lang="en">The app shows the BotFather, token and chat ID steps in plain language.</span></figcaption>
+        </figure>
+</div>
+<p class="zoom-hint"><span data-lang="ms">Tekan gambar untuk zum.</span><span data-lang="en">Tap an image to zoom.</span></p>
+          <div class="trouble">
+            <h2><span data-lang="ms">Penyelesaian masalah</span><span data-lang="en">Troubleshooting</span></h2>
+            <details class="faq" id="masalah-1">
+            <summary><span data-lang="ms">Bot tidak menghantar mesej.</span><span data-lang="en">The bot does not send messages.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Semak token dan chat ID, pastikan bot sudah ditambah ke kumpulan atau pernah memulakan perbualan dengan penerima, dan telefon mempunyai internet.</span><span data-lang="en">Check the token and chat ID, make sure the bot was added to the group or has started a chat with the recipient, and the phone has internet.</span></p></div>
+          </details><details class="faq" id="masalah-2">
+            <summary><span data-lang="ms">Adakah dietitian saya melihat data saya secara automatik?</span><span data-lang="en">Does my dietitian see my data automatically?</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Tidak. Tiada perkongsian berlaku sehingga anda menghantar atau berkongsi sesuatu dengan sengaja. Penerima hanya melihat mesej yang anda hantar melalui bot anda.</span><span data-lang="en">No. Nothing is shared until you deliberately send or share something. The recipient only sees messages you send through your bot.</span></p></div>
+          </details>
+          </div>
+          <div class="guide-pager">
+            <a class="prev" href="guide-05.html"><span class="dir">← <span data-lang="ms">Sebelumnya</span><span data-lang="en">Previous</span></span><span class="t"><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Google Gemini API Setup</span></span></a>
+            <a class="next" href="guide-07.html"><span class="dir"><span data-lang="ms">Seterusnya</span><span data-lang="en">Next</span> →</span><span class="t"><span data-lang="ms">Apple Health & Android Health Connect</span><span data-lang="en">Apple Health & Android Health Connect</span></span></a>
+          </div>
+          <p><a class="back-centre" href="guide.html">← <span data-lang="ms">Kembali ke Pusat Panduan</span><span data-lang="en">Back to Guide Centre</span></a></p>
+        </article>
+
+        <aside class="guide-aside" aria-label="Dalam panduan ini / In this guide">
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Dalam panduan ini</span><span data-lang="en">In this guide</span></p>
+            <ol><li><a href="#langkah-1"><span data-lang="ms">Apa itu Dietitian Connect?</span><span data-lang="en">What is Dietitian Connect?</span></a></li><li><a href="#langkah-2"><span data-lang="ms">Cipta bot dengan BotFather</span><span data-lang="en">Create a bot with BotFather</span></a></li><li><a href="#langkah-3"><span data-lang="ms">Salin token bot dengan selamat</span><span data-lang="en">Copy the bot token safely</span></a></li><li><a href="#langkah-4"><span data-lang="ms">Sediakan kumpulan atau penerima</span><span data-lang="en">Prepare the group or recipient</span></a></li><li><a href="#langkah-5"><span data-lang="ms">Masukkan tetapan dalam MBB Companion</span><span data-lang="en">Enter the settings in MBB Companion</span></a></li><li><a href="#langkah-6"><span data-lang="ms">Uji sambungan</span><span data-lang="en">Test the connection</span></a></li><li><a href="#langkah-7"><span data-lang="ms">Pilih kandungan yang dikongsi</span><span data-lang="en">Choose what may be shared</span></a></li><li><a href="#langkah-8"><span data-lang="ms">Kongsi nombor telefon hanya dengan persetujuan</span><span data-lang="en">Share your phone number only with consent</span></a></li><li><a href="#langkah-9"><span data-lang="ms">Matikan perkongsian</span><span data-lang="en">Turn sharing off</span></a></li></ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Perlukan bantuan?</span><span data-lang="en">Need help?</span></p>
+            <ul>
+              <li><a href="support.html"><span data-lang="ms">Soalan Lazim &amp; sokongan</span><span data-lang="en">FAQ &amp; support</span></a></li>
+              <li><a href="guide.html"><span data-lang="ms">Semua panduan</span><span data-lang="en">All tutorials</span></a></li>
+              <li><a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
+          <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a class="js-email" href="#"></a>
+        </div>
+      </div>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
+  <script src="site-config.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

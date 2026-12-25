@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sokongan — MBB Companion</title>
-  <meta name="description" content="Soalan lazim dan sokongan untuk MBB Companion.">
+  <title>Sokongan / Support | MBB Companion</title>
+  <meta name="description" content="Sokongan MBB Companion: soalan lazim mengikut kategori, pautan ke panduan dan templat laporan pepijat.">
+  <meta name="theme-color" content="#3b63e0">
   <link rel="icon" type="image/png" href="assets/logo_mark.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
@@ -14,27 +15,41 @@
     <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
     <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
   </div>
-
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html" aria-label="MBB Companion"><img src="assets/logo_mark.png" alt=""><span>MBB Companion</span></a>
-      <nav class="nav" aria-label="Navigasi utama / Main navigation">
-        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
-        <a href="index.html#ciri"><span data-lang="ms">Ciri</span><span data-lang="en">Features</span></a>
-        <a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
-        <a href="support.html" aria-current="page"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+      <a class="brand" href="index.html" aria-label="MBB Companion">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <span>MBB Companion</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
+        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html" aria-current="page"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
         <button class="lang-btn" id="lang-toggle" type="button">English</button>
       </nav>
     </div>
   </header>
 
   <main id="main">
+
     <section class="page-hero">
       <div class="wrap">
-        <p class="eyebrow" data-lang="ms">Bantuan &amp; soalan lazim</p><p class="eyebrow" data-lang="en">Help &amp; frequently asked questions</p>
-        <h1 data-lang="ms">Sokongan MBB Companion</h1><h1 data-lang="en">MBB Companion Support</h1>
-        <p data-lang="ms">Jawapan ringkas untuk soalan biasa tentang app, data dan keselamatan. Jika anda masih perlukan bantuan, hubungi kami di bawah.</p>
-        <p data-lang="en">Short answers to common questions about the app, data and safety. If you still need help, contact us below.</p>
+        <p class="eyebrow"><span data-lang="ms">Bantuan &amp; soalan lazim</span><span data-lang="en">Help &amp; frequently asked questions</span></p>
+        <h1><span data-lang="ms">Sokongan MBB Companion</span><span data-lang="en">MBB Companion Support</span></h1>
+        <p><span data-lang="ms">Jawapan ringkas dan pautan terus kepada panduan langkah demi langkah untuk soalan biasa tentang app, data, AI, Telegram, kesihatan dan keselamatan.</span><span data-lang="en">Short answers and direct links to step-by-step tutorials for common questions about the app, data, AI, Telegram, health and safety.</span></p>
+        <div style="margin-top:18px;max-width:720px"><div class="search-box" role="search" aria-label="Cari soalan lazim">
+        <div class="search-row">
+          <span class="icon" aria-hidden="true">🔎</span>
+          <label class="skip-link" for="support-search">Cari soalan lazim dan panduan</label>
+          <input id="support-search" type="search" data-search-input data-ph-ms="Cari FAQ dan panduan… (cth. backup, Telegram, alahan)" data-ph-en="Search FAQs and tutorials… (e.g. backup, Telegram, allergy)" autocomplete="off">
+        </div>
+        <p class="search-hint">
+          <span data-lang="ms">Carian setempat dalam pelayar anda merangkumi semua tutorial dan FAQ.</span>
+          <span data-lang="en">Local search in your browser covers every tutorial and FAQ.</span>
+        </p>
+        <div class="search-results" data-search-results aria-live="polite"></div>
+      </div></div>
       </div>
     </section>
 
@@ -43,132 +58,191 @@
         <div class="doc">
           <div class="contact-card" style="margin-top:0">
             <div>
-              <strong data-lang="ms">E-mel sokongan</strong><strong data-lang="en">Support e-mail</strong>
-              <span class="small" data-lang="ms">Untuk laporan pepijat, masalah data atau pertanyaan umum. Sila jangan kongsikan kata laluan backup atau kunci API anda.</span>
-              <span class="small" data-lang="en">For bug reports, data issues or general questions. Please do not share your backup password or API keys.</span>
+              <strong><span data-lang="ms">E-mel sokongan</span><span data-lang="en">Support e-mail</span></strong>
+              <span class="small"><span data-lang="ms">Untuk laporan pepijat, masalah data atau pertanyaan umum. E-mel ini belum disahkan/ditetapkan oleh pemilik — lihat banner draf di atas.</span><span data-lang="en">For bug reports, data issues or general questions. This e-mail has not yet been verified/set by the owner — see the draft banner above.</span></span>
               <div style="margin-top:8px"><a class="js-email" href="#"></a></div>
             </div>
-            <a class="btn btn-primary" href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+            <a class="btn btn-primary" href="guide.html"><span data-lang="ms">Pusat Panduan</span><span data-lang="en">Guide Centre</span></a>
           </div>
 
-          <h2><span data-lang="ms">Soalan lazim</span><span data-lang="en">Frequently asked questions</span></h2>
+          <div class="faq-cats" aria-label="Kategori soalan lazim / FAQ categories">
+            <a href="#cat-mulai"><span data-lang="ms">Bermula / Mendapatkan App</span><span data-lang="en">Getting Started</span></a><a href="#cat-pengaktifan"><span data-lang="ms">Pengaktifan Keahlian</span><span data-lang="en">Membership Activation</span></a><a href="#cat-ai"><span data-lang="ms">AI & Gemini</span><span data-lang="en">AI & Gemini</span></a><a href="#cat-makanan"><span data-lang="ms">Makanan & Profil Peribadi</span><span data-lang="en">Food & Personal Profile</span></a><a href="#cat-telegram"><span data-lang="ms">Telegram & Dietitian</span><span data-lang="en">Telegram & Dietitian</span></a><a href="#cat-health"><span data-lang="ms">Penyegerakan Kesihatan</span><span data-lang="en">Health Synchronization</span></a><a href="#cat-privasi"><span data-lang="ms">Privasi & Data</span><span data-lang="en">Privacy & Data</span></a><a href="#cat-backup"><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span></a><a href="#cat-masalah"><span data-lang="ms">Penyelesaian Masalah</span><span data-lang="en">Troubleshooting</span></a><a href="#cat-keselamatan"><span data-lang="ms">Keselamatan & Kesejahteraan</span><span data-lang="en">Safety & Wellbeing</span></a>
+          </div>
 
-          <details class="faq" open>
-            <summary><span data-lang="ms">Bagaimana saya boleh mendapatkan app ini?</span><span data-lang="en">How can I get the app?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">MBB Companion masih dalam peringkat ujian dan semakan kedai app. Buat masa ini ia diedarkan kepada penguji jemputan melalui TestFlight (iOS) dan ujian tertutup Google Play (Android). Tiada pautan muat turun awam lagi; halaman ini akan dikemas kini sebaik app diterbitkan di App Store dan Google Play.</p>
-              <p data-lang="en">MBB Companion is still in testing and store review. For now it is distributed to invited testers through TestFlight (iOS) and Google Play closed testing (Android). There is no public download link yet; this page will be updated once the app is released on the App Store and Google Play.</p>
-            </div>
-          </details>
+          <h2 class="faq-cat-title" id="cat-mulai"><span data-lang="ms">Bermula / Mendapatkan App</span><span data-lang="en">Getting Started</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-dapatkan-app">
+              <summary><span data-lang="ms">Bagaimana saya boleh mendapatkan app ini?</span><span data-lang="en">How can I get the app?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">MBB Companion masih dalam peringkat ujian dan semakan kedai app. Buat masa ini ia diedarkan kepada penguji jemputan melalui TestFlight (iOS) dan ujian tertutup Google Play (Android) jika tersedia untuk kumpulan anda. Tiada pautan muat turun awam lagi; halaman ini akan dikemas kini sebaik app diterbitkan di App Store dan Google Play.</span><span data-lang="en">MBB Companion is still in testing and store review. For now it is distributed to invited testers through TestFlight (iOS) and Google Play closed testing (Android) where available to your group. There is no public download link yet; this page will be updated once the app is released on the App Store and Google Play.</span></p><a class="faq-link" href="guide-01.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Bermula dengan MBB Companion</span><span data-lang="en">Getting started</span> →</a></div>
+            </details><details class="faq" id="faq-percuma">
+              <summary><span data-lang="ms">Adakah app ini percuma? Ada langganan?</span><span data-lang="en">Is the app free? Are there subscriptions?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Ya, MBB Companion percuma untuk komuniti MBB. Tiada langganan, tiada pakej berbayar dan tiada pengiklanan. Ciri AI (Tanya MBB, imbasan makanan, respons AI dalam Temani Saya) memerlukan kunci Gemini API anda sendiri dan bersifat pilihan — app tetap berfungsi tanpa ciri AI. Penggunaan API Google tertakluk kepada kuota, terma dan harga Google.</span><span data-lang="en">Yes, MBB Companion is free for the MBB community. There are no subscriptions, no paid tiers and no advertising. AI features (Tanya MBB, food scanning, AI replies in Temani Saya) require your own Gemini API key and are optional — the app works without AI. Google API usage is subject to Google's quotas, terms and pricing.</span></p><a class="faq-link" href="guide-05.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Gemini API Setup</span> →</a></div>
+            </details><details class="faq" id="faq-akaun">
+              <summary><span data-lang="ms">Adakah saya perlu membuat akaun?</span><span data-lang="en">Do I need to create an account?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak. Tiada akaun, tiada log masuk dan tiada pelayan awan milik pembangun. Semua rekod disimpan pada telefon anda.</span><span data-lang="en">No. There is no account, no login and no developer cloud server. All records are stored on your phone.</span></p><a class="faq-link" href="guide-01.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Bermula dengan MBB Companion</span><span data-lang="en">Getting started</span> →</a></div>
+            </details><details class="faq" id="faq-mod-mudah">
+              <summary><span data-lang="ms">Apakah Mod Mudah untuk Warga Emas?</span><span data-lang="en">What is Easy Mode for Seniors?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Satu pilihan dalam Tetapan yang membesarkan teks dan butang, menambah butang Bantuan Segera (999) yang jelas di Hari Ini, dan mengekalkan semua tab serta ciri — tiada apa-apa disembunyikan. Boleh dimatikan bila-bila masa.</span><span data-lang="en">An option in Settings that enlarges text and buttons, adds a clear Urgent Help (999) button on Today, and keeps every tab and feature — nothing is hidden. You can turn it off at any time.</span></p><a class="faq-link" href="guide-01.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Bermula dengan MBB Companion</span><span data-lang="en">Getting started</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-pengaktifan"><span data-lang="ms">Pengaktifan Keahlian</span><span data-lang="en">Membership Activation</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-cara-pengaktifan">
+              <summary><span data-lang="ms">Bagaimana pengaktifan keahlian berfungsi?</span><span data-lang="en">How does membership activation work?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Pengaktifan berjalan sepenuhnya di luar talian. Skrin Pengaktifan MBB memaparkan ID Pengaktifan Pemasangan dan boleh berkongsi paket permohonan dengan pentadbir MBB. Selepas keahlian anda disahkan, anda menerima kod pengaktifan bertandatangan untuk pemasangan anda. Kod tidak boleh digunakan pada telefon lain dan app tidak memerlukan internet untuk mengesahkannya.</span><span data-lang="en">Activation works fully offline. The MBB Activation screen shows your Installation Activation ID and can share a request pack with the MBB administrator. Once your membership is verified, you receive a signed activation code tied to your installation. The code cannot be used on another phone, and the app does not need the internet to verify it.</span></p><a class="faq-link" href="guide-11.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Pengaktifan Keahlian MBB</span><span data-lang="en">MBB Membership Activation</span> →</a></div>
+            </details><details class="faq" id="faq-kod-ditolak">
+              <summary><span data-lang="ms">Kenapa kod pengaktifan saya ditolak?</span><span data-lang="en">Why is my activation code rejected?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Kod mungkin tidak lengkap, dikeluarkan untuk pemasangan lain, telah luput (kod sementara), rosak atau menggunakan kunci yang tidak dikenali oleh versi app anda. Salin semula keseluruhan kod bermula dengan mbbl1. dan pastikan ia untuk ID pemasangan telefon ini.</span><span data-lang="en">The code may be incomplete, issued for another installation, expired (temporary code), corrupted or signed with a key your app version does not recognise. Copy the whole code starting with mbbl1. and make sure it was issued for this phone's installation ID.</span></p><a class="faq-link" href="guide-11.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Pengaktifan Keahlian MBB</span><span data-lang="en">MBB Membership Activation</span> →</a></div>
+            </details><details class="faq" id="faq-pengaktifan-diperlukan">
+              <summary><span data-lang="ms">Adakah pengaktifan diperlukan sekarang?</span><span data-lang="en">Is activation required right now?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Ia bergantung kepada versi app yang dipasang. Jika versi anda tidak mewajibkan pengaktifan, anda boleh terus menggunakan app dan skrin Tetapan → Pengaktifan MBB hanya untuk melihat ID dan status. Jika versi anda memerlukan pengaktifan, ikut langkah dalam panduan.</span><span data-lang="en">It depends on the app version installed. If your version does not require activation, you can keep using the app and the Settings → MBB Activation screen is just for viewing your ID and status. If your version requires it, follow the steps in the guide.</span></p><a class="faq-link" href="guide-11.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Pengaktifan Keahlian MBB</span><span data-lang="en">MBB Membership Activation</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-ai"><span data-lang="ms">AI & Gemini</span><span data-lang="en">AI & Gemini</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-kunci-sendiri">
+              <summary><span data-lang="ms">Perlukah saya guna kunci Gemini API sendiri?</span><span data-lang="en">Do I need my own Gemini API key?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Hanya untuk ciri AI (Tanya MBB, imbasan makanan AI dan respons AI dalam Temani Saya). App tidak menyediakan kunci pembangun. Ciri luar talian seperti Hari Ini, rekod makanan manual, Diari, Perjalanan dan latihan pernafasan/grounding berfungsi tanpa kunci dan tanpa internet untuk data setempat.</span><span data-lang="en">Only for AI features (Tanya MBB, AI food scanning and AI replies in Temani Saya). The app does not provide a developer key. Offline features such as Today, manual food records, Diary, Journey and breathing/grounding exercises work without a key and without internet for local data.</span></p><a class="faq-link" href="guide-05.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Gemini API Setup</span> →</a></div>
+            </details><details class="faq" id="faq-ai-percuma">
+              <summary><span data-lang="ms">Adakah penggunaan AI percuma tanpa had?</span><span data-lang="en">Is AI usage unlimited and free?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak. MBB Companion tidak mengenakan caj langganan AI, tetapi Google mengenakan kuota, terma dan harga untuk Gemini API. Anda menggunakan kunci dan akaun Google anda sendiri; sebarang caj atau had adalah antara anda dan Google. App tidak menjanjikan penggunaan AI tanpa had.</span><span data-lang="en">No. MBB Companion does not charge an AI subscription, but Google applies quotas, terms and pricing to the Gemini API. You use your own Google key and account; any charges or limits are between you and Google. The app does not promise unlimited AI usage.</span></p><a class="faq-link" href="guide-05.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Gemini API Setup</span> →</a></div>
+            </details><details class="faq" id="faq-gemini-tidak-berfungsi">
+              <summary><span data-lang="ms">Gemini tidak berfungsi / ralat 401 / 429.</span><span data-lang="en">Gemini is not working / error 401 / 429.</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">401 atau “kunci tidak sah”: salin semula kunci dari Google AI Studio, pastikan tiada ruang kosong, atau cipta kunci baharu dan simpan semula. 429 atau kuota: had kadar Google dicapai — tunggu atau semak kuota pelan Google anda. Pastikan internet aktif. Kunci disimpan dalam storan selamat peranti; pembangun tidak boleh menyemaknya.</span><span data-lang="en">401 or “invalid key”: copy the key again from Google AI Studio, make sure there are no spaces, or create a new key and save it. 429 or quota: a Google rate limit was reached — wait or check your Google plan quota. Make sure the internet works. The key is in the device secure store; the developer cannot view it.</span></p><a class="faq-link" href="guide-05.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Persediaan Google Gemini API</span><span data-lang="en">Gemini API Setup</span> →</a></div>
+            </details><details class="faq" id="faq-ai-diagnosis">
+              <summary><span data-lang="ms">Adakah AI memberi diagnosis atau nasihat perubatan?</span><span data-lang="en">Does AI give diagnoses or medical advice?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak. AI memberi maklumat umum, anggaran dan sokongan pemerhatian kendiri sahaja. Ia boleh tersilap dan tidak menggantikan doktor, dietitian atau perkhidmatan kecemasan. Jangan gunakan jawapan AI sebagai asas tunggal untuk ubat atau rawatan.</span><span data-lang="en">No. AI provides general information, estimates and self-observation support only. It can be wrong and does not replace a doctor, dietitian or emergency services. Never use AI answers as the sole basis for medication or treatment.</span></p><a class="faq-link" href="guide-04.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Tanya MBB</span><span data-lang="en">Tanya MBB</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-makanan"><span data-lang="ms">Makanan & Profil Peribadi</span><span data-lang="en">Food & Personal Profile</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-scan-makanan">
+              <summary><span data-lang="ms">Bagaimana imbasan makanan AI berfungsi?</span><span data-lang="en">How does AI food scanning work?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Anda mengambil atau memilih gambar hidangan, kemudian menekan analisis. Gambar dihantar kepada Google Gemini menggunakan kunci API anda sendiri. App memaparkan anggaran kalori dan makronutrien serta item yang dikesan. Semak dan betulkan jika perlu, kemudian simpan. Ia anggaran, bukan ukuran makmal.</span><span data-lang="en">You take or choose a meal photo, then tap analyse. The photo is sent to Google Gemini using your own API key. The app shows estimated calories and macronutrients plus detected items. Review and adjust if needed, then save. It is an estimate, not a laboratory measurement.</span></p><a class="faq-link" href="guide-03.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Makanan & AI Food Scanner</span><span data-lang="en">Food & AI Food Scanner</span> →</a></div>
+            </details><details class="faq" id="faq-amaran-alahan">
+              <summary><span data-lang="ms">Profil alahan menunjukkan tiada amaran. Adakah makanan itu selamat?</span><span data-lang="en">My allergy profile shows no warning. Is the food safe?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak semestinya. Amaran hanya berdasarkan apa yang anda daftarkan dan apa yang AI kenal pasti dalam gambar. Bahan tersembunyi seperti minyak, sos, kuah, rempah atau pencemaran silang mungkin tidak dikesan. Sentiasa semak label dan tanya penyedia makanan untuk alahan serius.</span><span data-lang="en">Not necessarily. Warnings are based only on what you registered and what the AI recognised in the photo. Hidden ingredients such as oil, sauce, gravy, spices or cross-contact may be missed. Always check labels and ask the food provider for serious allergies.</span></p><a class="faq-link" href="guide-10.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Profil Alahan & Toleransi Makanan</span><span data-lang="en">Personal Food Profile</span> →</a></div>
+            </details><details class="faq" id="faq-apa-profil">
+              <summary><span data-lang="ms">Apakah beza alahan, intoleransi dan pencetus simptom?</span><span data-lang="en">What is the difference between allergy, intolerance and symptom trigger?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Alahan ialah tindak balas imun yang boleh serius. Intoleransi ialah masalah pencernaan (contohnya laktosa). Pencetus simptom ialah makanan yang sering dikaitkan dengan simptom anda. Profil menyimpan ketiga-tiganya secara berasingan dan bukan diagnosis.</span><span data-lang="en">An allergy is an immune reaction that can be serious. An intolerance is a digestive problem (for example lactose). A symptom trigger is a food often linked to your symptoms. The profile stores all three separately and is not a diagnosis.</span></p><a class="faq-link" href="guide-10.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Profil Alahan & Toleransi Makanan</span><span data-lang="en">Personal Food Profile</span> →</a></div>
+            </details><details class="faq" id="faq-gambar-hilang">
+              <summary><span data-lang="ms">Gambar hidangan hilang selepas tukar telefon.</span><span data-lang="en">Meal photos are missing after changing phones.</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Gambar hanya berpindah jika ia disertakan dalam fail .mbbbackup yang anda pulihkan. Gambar tidak dimuat naik ke awan. Semak sama ada anda memulihkan fail backup yang betul dan gambar tersebut wujud pada telefon lama sebelum backup dibuat. Gambar disimpan setempat dan dalam backup berenkripsi sahaja.</span><span data-lang="en">Photos only move if they were included in the .mbbbackup file you restored. Photos are not uploaded to a cloud. Check that you restored the correct backup file and that the photos existed on the old phone before backup. Photos are stored locally and in encrypted backups only.</span></p><a class="faq-link" href="guide-12.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-telegram"><span data-lang="ms">Telegram & Dietitian</span><span data-lang="en">Telegram & Dietitian</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-dietitian-connect">
+              <summary><span data-lang="ms">Apakah itu Dietitian Connect?</span><span data-lang="en">What is Dietitian Connect?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Ciri pilihan yang menghantar ringkasan yang anda pilih (hidangan, simptom, aktiviti, tidur atau laporan) melalui bot Telegram anda sendiri kepada penerima yang anda pilih. Ia bukan saluran kecemasan dan tidak dipantau secara berterusan.</span><span data-lang="en">An optional feature that sends summaries you choose (meals, symptoms, activity, sleep or reports) through your own Telegram bot to a recipient you select. It is not an emergency channel and is not continuously monitored.</span></p><a class="faq-link" href="guide-06.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span> →</a></div>
+            </details><details class="faq" id="faq-telegram-bot">
+              <summary><span data-lang="ms">Bagaimana saya menyediakan bot Telegram?</span><span data-lang="en">How do I set up a Telegram bot?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Cipta bot dengan @BotFather (/newbot), salin token, tambah bot ke kumpulan atau mulakan perbualan dengan penerima, dapatkan chat ID, kemudian masukkan token dan chat ID dalam Tetapan → Telegram Coach / Dietitian Connect. Token disimpan dalam storan selamat peranti.</span><span data-lang="en">Create a bot with @BotFather (/newbot), copy the token, add the bot to the group or start a chat with the recipient, get the chat ID, then enter the token and chat ID in Settings → Telegram Coach / Dietitian Connect. The token is kept in the device secure store.</span></p><a class="faq-link" href="guide-06.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span> →</a></div>
+            </details><details class="faq" id="faq-telegram-telefon">
+              <summary><span data-lang="ms">Adakah nombor telefon saya dikongsi?</span><span data-lang="en">Is my phone number shared?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Hanya jika anda menghidupkan pilihan perkongsian nombor telefon secara jelas. Pilihan ini lalai mati. Nama dan nombor telefon hanya disertakan dalam mesej yang anda hantar melalui bot anda sendiri; anda boleh mematikannya bila-bila masa.</span><span data-lang="en">Only if you explicitly turn on the phone-sharing option. It is off by default. Your name and phone number are only included in messages you send through your own bot; you can turn it off any time.</span></p><a class="faq-link" href="guide-06.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span> →</a></div>
+            </details><details class="faq" id="faq-telegram-matikan">
+              <summary><span data-lang="ms">Bagaimana mematikan perkongsian Telegram?</span><span data-lang="en">How do I turn off Telegram sharing?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Matikan sambungan atau padam token dalam tetapan app. Untuk menghentikan bot sepenuhnya, batalkan token dengan BotFather (/revoke) dan/atau keluarkan bot dari kumpulan Telegram.</span><span data-lang="en">Turn off the connection or delete the token in app settings. To stop the bot completely, revoke the token with BotFather (/revoke) and/or remove the bot from the Telegram group.</span></p><a class="faq-link" href="guide-06.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Telegram & Dietitian Connect</span><span data-lang="en">Telegram & Dietitian Connect</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-health"><span data-lang="ms">Penyegerakan Kesihatan</span><span data-lang="en">Health Synchronization</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-health-disokong">
+              <summary><span data-lang="ms">Apakah data kesihatan yang disokong?</span><span data-lang="en">What health data is supported?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Dengan kebenaran anda, app membaca data tidur dan aktiviti/latihan secara baca sahaja daripada Apple Health (iOS) atau Health Connect (Android). Data kesihatan tidak dihantar kepada pembangun. Rekod manual sentiasa tersedia.</span><span data-lang="en">With your permission, the app reads sleep and activity/workout data read-only from Apple Health (iOS) or Health Connect (Android). Health data is not sent to the developer. Manual records are always available.</span></p><a class="faq-link" href="guide-07.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Apple Health & Health Connect</span><span data-lang="en">Apple Health & Health Connect</span> →</a></div>
+            </details><details class="faq" id="faq-health-tidak-muncul">
+              <summary><span data-lang="ms">Kenapa data kesihatan tidak muncul?</span><span data-lang="en">Why is health data not appearing?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Pastikan data wujud dalam app kesihatan, kebenaran baca diberikan untuk kategori yang betul, dan buka skrin Tetapan → Kesihatan & tidur untuk mencetuskan penyegerakan. Sistem pengendalian boleh menangguhkan penyegerakan latar belakang. Semak kebenaran dalam tetapan sistem jika masih tiada.</span><span data-lang="en">Make sure the data exists in the health app, read permission is granted for the right categories, and open Settings → Health & sleep to trigger a sync. The operating system may delay background sync. Check system permission settings if it still does not appear.</span></p><a class="faq-link" href="guide-07.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Apple Health & Health Connect</span><span data-lang="en">Apple Health & Health Connect</span> →</a></div>
+            </details><details class="faq" id="faq-health-cabut">
+              <summary><span data-lang="ms">Bagaimana menarik balik kebenaran kesihatan?</span><span data-lang="en">How do I revoke health permission?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Putuskan sambungan dalam app dan/atau tarik balik kebenaran dalam tetapan sistem: iOS Tetapan → Kesihatan → Akses Data & Peranti → MBB Companion; Android Health Connect → Kebenaran aplikasi → MBB Companion.</span><span data-lang="en">Disconnect in the app and/or revoke permission in system settings: iOS Settings → Health → Data Access & Devices → MBB Companion; Android Health Connect → App permissions → MBB Companion.</span></p><a class="faq-link" href="guide-07.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Apple Health & Health Connect</span><span data-lang="en">Apple Health & Health Connect</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-privasi"><span data-lang="ms">Privasi & Data</span><span data-lang="en">Privacy & Data</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-data-di-mana">
+              <summary><span data-lang="ms">Di manakah data saya disimpan? Adakah ia dihantar kepada sesiapa?</span><span data-lang="en">Where is my data stored? Is it sent to anyone?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Data anda disimpan secara setempat pada peranti. Pembangun tidak mengumpul atau menjual data anda. Data hanya keluar dari peranti apabila anda menggunakan ciri pilihan: Tanya MBB/imbasan makanan (dihantar terus kepada Google Gemini dengan kunci anda), Telegram (melalui bot anda) atau apabila anda sendiri berkongsi fail/laporan. Butiran penuh dalam Dasar Privasi.</span><span data-lang="en">Your data is stored locally on the device. The developer does not collect or sell your data. Data leaves the device only when you use optional features: Tanya MBB/food scans (sent directly to Google Gemini with your key), Telegram (through your bot), or when you share a file/report yourself. Full details are in the Privacy Policy.</span></p><a class="faq-link" href="privacy.html"><span data-lang="ms">Baca Dasar Privasi</span><span data-lang="en">Read the Privacy Policy</span> →</a></div>
+            </details><details class="faq" id="faq-padam-data">
+              <summary><span data-lang="ms">Bagaimana saya memadam data saya?</span><span data-lang="en">How do I delete my data?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Anda boleh memadam rekod, gambar, nota atau sejarah sembang AI terus dalam app (termasuk Tetapan → Privasi & Data). Menyahpasang app akan memadam data setempat app. Fail backup yang anda simpan sendiri perlu dipadam sendiri dari lokasi simpanan anda.</span><span data-lang="en">You can delete records, photos, notes or AI chat history directly in the app (including Settings → Privacy & Data). Uninstalling the app removes the app's local data. Backup files you saved yourself must be deleted from your own storage location.</span></p><a class="faq-link" href="privacy.html"><span data-lang="ms">Privasi & Data dalam Dasar Privasi</span><span data-lang="en">Privacy & Data in the Privacy Policy</span> →</a></div>
+            </details><details class="faq" id="faq-laman-web-analitik">
+              <summary><span data-lang="ms">Adakah laman web ini menggunakan kuki atau analitik?</span><span data-lang="en">Does this website use cookies or analytics?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Laman web ini tidak menggunakan kuki pengiklanan, alat analitik atau skrip pihak ketiga. Pilihan bahasa disimpan dalam storan setempat pelayar anda sahaja. Laman dihoskan di GitHub Pages; GitHub boleh merekod log akses teknikal (seperti alamat IP dan ejen pengguna) untuk operasi dan keselamatan, tertakluk kepada dasar privasi GitHub.</span><span data-lang="en">This website uses no advertising cookies, analytics tools or third-party scripts. Your language preference is stored only in your browser's local storage. The site is hosted on GitHub Pages; GitHub may log technical access data (such as IP address and user agent) for operation and security, under GitHub's privacy policy.</span></p><a class="faq-link" href="privacy.html#laman-web"><span data-lang="ms">Bahagian laman web dalam Dasar Privasi</span><span data-lang="en">Website section of the Privacy Policy</span> →</a></div>
+            </details><details class="faq" id="faq-peranti-perubatan">
+              <summary><span data-lang="ms">Adakah app ini peranti perubatan?</span><span data-lang="en">Is the app a medical device?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak. MBB Companion ialah alat pemerhatian kendiri dan sokongan kesejahteraan, bukan peranti perubatan. Ia tidak mendiagnosis, merawat atau menjamin hasil kesihatan dan tidak menggantikan profesional penjagaan kesihatan.</span><span data-lang="en">No. MBB Companion is a self-observation and wellbeing support tool, not a medical device. It does not diagnose, treat or guarantee health outcomes and does not replace healthcare professionals.</span></p><a class="faq-link" href="privacy.html"><span data-lang="ms">Penafian perubatan</span><span data-lang="en">Medical disclaimer</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-backup"><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-tukar-telefon">
+              <summary><span data-lang="ms">Bagaimana saya memindahkan data ke telefon baharu?</span><span data-lang="en">How do I move my data to a new phone?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Di telefon lama: Tetapan → Privasi & Data → eksport backup berkunci (.mbbbackup), tetapkan kata laluan kuat dan simpan fail di tempat selamat. Di telefon baharu: pasang app, buka Privasi & Data → pulihkan daripada fail backup, masukkan kata laluan dan sahkan. Data kategori dalam backup akan menggantikan data kategori tersebut. Kunci Gemini, token Telegram dan pengaktifan tidak disertakan dan perlu ditetapkan semula.</span><span data-lang="en">On the old phone: Settings → Privacy & Data → export encrypted backup (.mbbbackup), set a strong password and keep the file safe. On the new phone: install the app, open Privacy & Data → restore from backup, enter the password and confirm. Categories in the backup replace those categories. Gemini keys, Telegram tokens and activation are not included and must be set up again.</span></p><a class="faq-link" href="guide-12.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span> →</a></div>
+            </details><details class="faq" id="faq-lupa-kata-laluan">
+              <summary><span data-lang="ms">Saya lupa kata laluan backup.</span><span data-lang="en">I forgot my backup password.</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Kata laluan tidak disimpan di mana-mana dan fail tidak boleh dinyahsulitkan tanpanya. Tiada cara untuk memulihkan kata laluan. Jika telefon lama masih ada, buat backup baharu dengan kata laluan yang anda ingat.</span><span data-lang="en">The password is not stored anywhere and the file cannot be decrypted without it. There is no way to recover the password. If the old phone is still available, make a new backup with a password you will remember.</span></p><a class="faq-link" href="guide-12.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span> →</a></div>
+            </details><details class="faq" id="faq-kandungan-backup">
+              <summary><span data-lang="ms">Apakah yang disertakan dalam backup?</span><span data-lang="en">What is included in a backup?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Backup merangkumi rekod peribadi (profil, tetapan keutamaan, hidangan, gambar, simptom, tidur, aktiviti, diari, semakan, dsb.) dan sejarah sembang AI hanya jika anda menandakannya. Ia tidak pernah menyertakan kunci Gemini, token Telegram, rahsia pengaktifan, kunci peribadi pemasangan atau jadual outbox.</span><span data-lang="en">A backup includes personal records (profile, preferences, meals, photos, symptoms, sleep, activity, diary, check-ins, etc.) and AI chat history only if you tick it. It never includes the Gemini key, Telegram token, activation secrets, installation private key or outbox tables.</span></p><a class="faq-link" href="guide-12.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Backup & Restore</span><span data-lang="en">Backup & Restore</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-masalah"><span data-lang="ms">Penyelesaian Masalah</span><span data-lang="en">Troubleshooting</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-offline">
+              <summary><span data-lang="ms">Adakah app berfungsi tanpa internet?</span><span data-lang="en">Does the app work without internet?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Ciri teras (Hari Ini, rekod makanan manual, simptom, tidur, aktiviti, diari, perjalanan, latihan pernafasan/grounding, backup/restore) berfungsi secara setempat tanpa internet. Ciri AI (Tanya MBB, imbasan makanan AI, respons AI), Telegram dan penyegaran katalog produk memerlukan sambungan internet.</span><span data-lang="en">Core features (Today, manual food logging, symptoms, sleep, activity, diary, journey, breathing/grounding exercises, backup/restore) work locally without internet. AI features (Tanya MBB, AI food scanning, AI replies), Telegram and product catalogue refresh need an internet connection.</span></p><a class="faq-link" href="index.html#offline"><span data-lang="ms">Perbandingan luar talian vs dalam talian</span><span data-lang="en">Offline vs online comparison</span> →</a></div>
+            </details><details class="faq" id="faq-lapor-pepijat">
+              <summary><span data-lang="ms">Bagaimana melaporkan pepijat?</span><span data-lang="en">How do I report a bug?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Gunakan templat laporan pepijat di halaman ini dan hantar ke e-mel sokongan apabila tersedia. Sertakan model telefon, versi sistem dan versi app. Jangan sertakan kata laluan, kunci API, token bot atau fail backup, dan padam maklumat peribadi daripada tangkapan skrin.</span><span data-lang="en">Use the bug report template on this page and send it to the support e-mail once available. Include phone model, OS version and app version. Never include passwords, API keys, bot tokens or backup files, and remove personal information from screenshots.</span></p><a class="faq-link" href="#lapor-pepijat"><span data-lang="ms">Templat laporan pepijat</span><span data-lang="en">Bug report template</span> →</a></div>
+            </details><details class="faq" id="faq-muat-turun">
+              <summary><span data-lang="ms">Mengapa tiada butang muat turun App Store / Google Play?</span><span data-lang="en">Why is there no App Store / Google Play download button?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Butang muat turun hanya dipaparkan apabila listing awam benar-benar tersedia. App masih dalam pengujian dan semakan. Kami tidak memaparkan pautan palsu atau tarikh keluaran yang tidak disahkan.</span><span data-lang="en">Download buttons are shown only when a public listing is genuinely available. The app is still in testing and review. We do not show fake links or unverified release dates.</span></p><a class="faq-link" href="support.html"><span data-lang="ms">Halaman Sokongan</span><span data-lang="en">Support page</span> →</a></div>
+            </details></div><h2 class="faq-cat-title" id="cat-keselamatan"><span data-lang="ms">Keselamatan & Kesejahteraan</span><span data-lang="en">Safety & Wellbeing</span></h2>
+            <div class="faq-cat"><details class="faq" id="faq-kecemasan">
+              <summary><span data-lang="ms">Bagaimana jika saya dalam kecemasan?</span><span data-lang="en">What if I am in an emergency?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Jangan tunggu app. Hubungi 999 (Malaysia) atau pergi ke jabatan kecemasan berdekatan dengan segera. Butang Bantuan Segera dalam app memaparkan kad bantuan kecemasan dan tidak membuat panggilan secara automatik.</span><span data-lang="en">Do not wait for the app. Call 999 (Malaysia) or go to the nearest emergency department immediately. The Urgent Help button in the app opens an emergency help card and does not place calls automatically.</span></p><a class="faq-link" href="guide-09.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Temani Saya</span><span data-lang="en">Temani Saya</span> →</a></div>
+            </details><details class="faq" id="faq-temani-diagnosis">
+              <summary><span data-lang="ms">Adakah Temani Saya membuat diagnosis atau rawatan?</span><span data-lang="en">Does Temani Saya diagnose or treat?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Tidak. Temani Saya menyediakan sokongan empati, latihan pernafasan dan grounding. Ia bukan ahli terapi, bukan rawatan perubatan dan bukan perkhidmatan kecemasan berterusan. Ia tidak mendiagnosis atau menjamin pemulihan.</span><span data-lang="en">No. Temani Saya provides empathetic support, breathing and grounding exercises. It is not a therapist, medical treatment or a continuously monitored emergency service. It does not diagnose or guarantee recovery.</span></p><a class="faq-link" href="guide-09.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Temani Saya</span><span data-lang="en">Temani Saya</span> →</a></div>
+            </details><details class="faq" id="faq-latihan-tersedia">
+              <summary><span data-lang="ms">Latihan menenangkan apa yang tersedia?</span><span data-lang="en">Which calming exercises are available?</span></summary>
+              <div class="faq-body"><p><span data-lang="ms">Versi semasa memaparkan Latihan Pernafasan dan Grounding di Temani Saya. Latihan tambahan RC2.9 (Relaksasi Otot, Visualisasi Tenang, Dialog Kendiri) tidak dipaparkan dalam versi ini, jadi kami tidak mengiklankannya sebagai ciri tersedia.</span><span data-lang="en">The current release shows Breathing Exercise and Grounding in Temani Saya. The extra RC2.9 exercises (Muscle Relaxation, Calm Visualisation, Supportive Self-Talk) are not shown in this release, so we do not advertise them as available.</span></p><a class="faq-link" href="guide-09.html"><span data-lang="ms">Baca panduan: </span><span data-lang="en">Read the tutorial: </span><span data-lang="ms">Temani Saya</span><span data-lang="en">Temani Saya</span> →</a></div>
+            </details></div>
 
-          <details class="faq">
-            <summary><span data-lang="ms">Adakah app ini percuma? Ada langganan?</span><span data-lang="en">Is the app free? Are there subscriptions?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Ya, MBB Companion percuma untuk komuniti MBB. Tiada langganan, tiada pakej berbayar dan tiada pengiklanan. Ciri AI (Tanya MBB) memerlukan kunci Gemini API anda sendiri dan bersifat pilihan — app tetap berfungsi sepenuhnya tanpanya.</p>
-              <p data-lang="en">Yes, MBB Companion is free for the MBB community. There are no subscriptions, no paid tiers and no advertising. The optional AI feature (Tanya MBB) requires your own Gemini API key — the app works fully without it.</p>
-            </div>
-          </details>
+          <h2 id="lapor-pepijat"><span data-lang="ms">Laporkan pepijat / masalah</span><span data-lang="en">Report a bug / problem</span></h2>
+          <p><span data-lang="ms">Hantar maklumat berikut kepada e-mel sokongan (apabila tersedia). Jangan sertakan kata laluan, kunci API, token bot, fail backup tidak berenkripsi atau rekod perubatan sensitif.</span><span data-lang="en">Send the following details to the support e-mail (once available). Never include passwords, API keys, bot tokens, unencrypted backup files or sensitive medical records.</span></p>
+          <div class="bug-template">
+            <strong><span data-lang="ms">Templat laporan pepijat</span><span data-lang="en">Bug report template</span></strong>
+            <ul>
+              <li><span data-lang="ms">Model telefon (cth. iPhone 13, Samsung Galaxy A54)</span><span data-lang="en">Phone model (e.g. iPhone 13, Samsung Galaxy A54)</span></li>
+              <li><span data-lang="ms">Versi sistem operasi (cth. iOS 18.2, Android 15)</span><span data-lang="en">Operating system version (e.g. iOS 18.2, Android 15)</span></li>
+              <li><span data-lang="ms">Versi / build app (lihat Tetapan → maklumat app)</span><span data-lang="en">App version / build (see Settings → app info)</span></li>
+              <li><span data-lang="ms">Penerangan ringkas masalah</span><span data-lang="en">Short description of the problem</span></li>
+              <li><span data-lang="ms">Langkah untuk menghasilkan semula masalah</span><span data-lang="en">Steps to reproduce the problem</span></li>
+              <li><span data-lang="ms">Hasil yang dijangka</span><span data-lang="en">Expected result</span></li>
+              <li><span data-lang="ms">Hasil sebenar yang berlaku</span><span data-lang="en">Actual result</span></li>
+            </ul>
+          </div>
+          <div class="callout warn" style="margin-top:14px"><span class="c-ico" aria-hidden="true">⚠️</span><div><span data-lang="ms">Sebelum menghantar tangkapan skrin, padam maklumat peribadi: nama penuh, nombor telefon, alamat, nama/ID kumpulan Telegram, kunci API (bermula dengan rentetan panjang rawak), token bot dan catatan kesihatan yang anda tidak mahu dikongsi. Kami tidak akan meminta kata laluan atau kunci API anda.</span><span data-lang="en">Before sending screenshots, remove personal information: full name, phone number, address, Telegram group names/IDs, API keys (long random strings), bot tokens and health notes you do not want to share. We will never ask for your password or API key.</span></div></div>
 
-          <details class="faq">
-            <summary><span data-lang="ms">Adakah saya perlu membuat akaun?</span><span data-lang="en">Do I need to create an account?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Tidak. Tiada akaun, tiada log masuk dan tiada pelayan awan kami. Semua rekod disimpan pada telefon anda.</p>
-              <p data-lang="en">No. There is no account, no login and no cloud server of ours. All records are stored on your phone.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Di manakah data saya disimpan? Adakah ia dihantar kepada sesiapa?</span><span data-lang="en">Where is my data stored? Is it sent to anyone?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Data anda disimpan secara setempat pada peranti. Kami tidak mengumpul atau menjual data anda. Dua ciri pilihan menghantar data keluar dari peranti hanya apabila anda mengaktifkannya sendiri: (1) Tanya MBB menghantar mesej yang anda taip terus kepada Google Gemini menggunakan kunci anda sendiri; (2) Dietitian Connect menghantar ringkasan pilihan melalui bot Telegram anda sendiri. Butiran penuh ada dalam <a href="privacy.html">Dasar Privasi</a>.</p>
-              <p data-lang="en">Your data is stored locally on the device. We do not collect or sell your data. Two optional features send data off the device only when you enable them yourself: (1) Tanya MBB sends the messages you type directly to Google Gemini using your own key; (2) Dietitian Connect sends selected summaries through your own Telegram bot. Full details are in the <a href="privacy.html">Privacy Policy</a>.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Bagaimana saya memindahkan data ke telefon baharu?</span><span data-lang="en">How do I move my data to a new phone?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Di telefon lama: Tetapan → Privasi &amp; Data → eksport backup berkunci (<code>.mbbbackup</code>). Tetapkan kata laluan yang kuat dan simpan fail di tempat selamat. Di telefon baharu: pasang app, buka Privasi &amp; Data → pulihkan daripada fail backup, masukkan kata laluan dan sahkan. Fail backup tidak pernah mengandungi kunci Gemini, token Telegram, rahsia pengaktifan atau kunci peribadi peranti. Jika pengaktifan keahlian diwajibkan, anda perlu meminta kod pengaktifan baharu untuk telefon baharu daripada pentadbir MBB.</p>
-              <p data-lang="en">On the old phone: Settings → Privacy &amp; Data → export an encrypted backup (<code>.mbbbackup</code>). Set a strong password and keep the file somewhere safe. On the new phone: install the app, open Privacy &amp; Data → restore from backup file, enter the password and confirm. The backup never contains Gemini keys, Telegram tokens, activation secrets or the device private key. If membership activation is enforced, you will need to request a new activation code for the new phone from the MBB administrator.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Bagaimana pengaktifan keahlian berfungsi?</span><span data-lang="en">How does membership activation work?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Pengaktifan berjalan sepenuhnya di luar talian. Skrin Pengaktifan MBB memaparkan ID Pengaktifan Pemasangan dan boleh berkongsi paket permohonan dengan pentadbir MBB. Selepas keahlian anda disahkan, anda akan menerima kod pengaktifan bertandatangan untuk dipadankan dengan pemasangan anda. Kod tidak boleh digunakan pada telefon lain dan app tidak memerlukan internet untuk mengesahkannya.</p>
-              <p data-lang="en">Activation works fully offline. The MBB Activation screen shows your Installation Activation ID and can share a request pack with the MBB administrator. Once your membership is verified, you receive a signed activation code tied to your installation. The code cannot be used on another phone, and the app does not need the internet to verify it.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Apakah Mod Mudah untuk Warga Emas?</span><span data-lang="en">What is Easy Mode for Seniors?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Satu pilihan dalam Tetapan yang membesarkan teks dan butang, menambah butang Bantuan Segera (999) yang jelas di Hari Ini, dan mengekalkan semua tab serta ciri — tiada apa-apa disembunyikan. Boleh dimatikan bila-bila masa.</p>
-              <p data-lang="en">An option in Settings that enlarges text and buttons, adds a clear Urgent Help (999) button on Today, and keeps every tab and feature — nothing is hidden. You can turn it off at any time.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Adakah app ini menggantikan doktor saya?</span><span data-lang="en">Does the app replace my doctor?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Tidak. MBB Companion ialah alat pemerhatian kendiri dan sokongan kesejahteraan, bukan peranti perubatan. Ia tidak mendiagnosis, merawat atau menjamin hasil kesihatan. Jangan ubah ubat atau rawatan berdasarkan app tanpa berunding dengan profesional penjagaan kesihatan.</p>
-              <p data-lang="en">No. MBB Companion is a self-observation and wellbeing support tool, not a medical device. It does not diagnose, treat or guarantee health outcomes. Do not change medication or treatment based on the app without consulting a healthcare professional.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Bagaimana jika saya dalam kecemasan?</span><span data-lang="en">What if I am in an emergency?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Jangan tunggu app. Hubungi <strong>999</strong> (Malaysia) atau pergi ke jabatan kecemasan berdekatan dengan segera. Butang Bantuan Segera dalam app memaparkan kad bantuan kecemasan dan tidak membuat panggilan secara automatik.</p>
-              <p data-lang="en">Do not wait for the app. Call <strong>999</strong> (Malaysia) or go to the nearest emergency department immediately. The Urgent Help button in the app opens an emergency help card and does not place calls automatically.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Bagaimana saya memadam data saya?</span><span data-lang="en">How do I delete my data?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">Anda boleh memadam rekod, gambar, nota atau sejarah sembang AI terus dalam app (termasuk Tetapan → Privasi &amp; Data). Menyahpasang app akan memadam data setempat app. Fail backup yang anda simpan sendiri perlu dipadam sendiri dari lokasi simpanan anda.</p>
-              <p data-lang="en">You can delete records, photos, notes or AI chat history directly in the app (including Settings → Privacy &amp; Data). Uninstalling the app removes the app's local data. Backup files you saved yourself must be deleted from your own storage location.</p>
-            </div>
-          </details>
-
-          <details class="faq">
-            <summary><span data-lang="ms">Bagaimana saya melaporkan pepijat atau memberi maklum balas?</span><span data-lang="en">How do I report a bug or give feedback?</span></summary>
-            <div class="faq-body">
-              <p data-lang="ms">E-mel kami dengan model telefon, versi sistem dan versi app (lihat Tetapan → panel app untuk versi), serta langkah untuk menghasilkan semula masalah. Jangan sertakan kata laluan, kunci API atau fail backup.</p>
-              <p data-lang="en">E-mail us with your phone model, OS version and app version (see Settings → app panel for the version), plus the steps to reproduce the issue. Do not include passwords, API keys or backup files.</p>
-            </div>
-          </details>
-
-          <h2><span data-lang="ms">Masih perlukan bantuan?</span><span data-lang="en">Still need help?</span></h2>
-          <p data-lang="ms">Hubungi <a class="js-email" href="#"></a> dan kami akan membantu secepat mungkin.</p>
-          <p data-lang="en">Contact <a class="js-email" href="#"></a> and we will help as soon as we can.</p>
-        </article>
+          <h2><span data-lang="ms">Privasi dan data</span><span data-lang="en">Privacy and data</span></h2>
+          <p><span data-lang="ms">Untuk butiran lengkap tentang apa yang disimpan pada peranti, apa yang dihantar kepada perkhidmatan pihak ketiga pilihan (Google Gemini, Telegram, Apple Health / Health Connect) dan log teknikal laman web, baca Dasar Privasi.</span><span data-lang="en">For full details about what is stored on your device, what is sent to optional third-party services (Google Gemini, Telegram, Apple Health / Health Connect) and website technical logs, read the Privacy Policy.</span></p>
+          <p><a class="btn btn-secondary" href="privacy.html"><span data-lang="ms">Baca Dasar Privasi</span><span data-lang="en">Read the Privacy Policy</span></a></p>
+        </div>
       </div>
     </section>
+
   </main>
 
   <footer>
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt=""><span>MBB Companion</span></a>
-          <div class="small" data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan.</div>
-          <div class="small" data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device.</div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
         </div>
         <div class="footer-links">
           <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
-          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
           <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
           <a class="js-email" href="#"></a>
         </div>
       </div>
-      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB.</span><span data-lang="en">Built for the MBB community.</span></p>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
     </div>
   </footer>
 
-  <script src="site-config.js"></script>
-  <script src="script.js"></script>
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
+  <script src="site-config.js?v=2"></script>
+  <script src="search-index.js?v=2"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>

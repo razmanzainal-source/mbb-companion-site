@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ms" data-lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GUIDE 03 — Makanan &amp; AI Food Scanner | MBB Companion</title>
+  <meta name="description" content="Ambil atau pilih gambar hidangan, analisis dengan Gemini, fahami anggaran nutrien dan amaran alahan, kemudian simpan.">
+  <meta name="theme-color" content="#3b63e0">
+  <link rel="icon" type="image/png" href="assets/logo_mark.png">
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
+  <div class="draft" id="draft-banner" hidden>
+    <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
+    <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
+  </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="MBB Companion">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <span>MBB Companion</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
+        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <button class="lang-btn" id="lang-toggle" type="button">English</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a> ›
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a> ›
+          <span>GUIDE 03</span>
+        </nav>
+        <p class="eyebrow">GUIDE 03</p>
+        <h1><span data-lang="ms">Makanan & AI Food Scanner</span><span data-lang="en">Food & AI Food Scanner</span></h1>
+        <p><span data-lang="ms">AI Food Scanner membantu menganggar kandungan hidangan daripada gambar. Ia panduan praktikal, bukan ukuran makmal atau nasihat perubatan.</span><span data-lang="en">AI Food Scanner helps estimate what is in a meal from a photo. It is a practical guide, not a laboratory measurement or medical advice.</span></p>
+        <div class="guide-meta">
+          <span>⏱ 5 <span data-lang="ms">minit bacaan</span><span data-lang="en">min read</span></span>
+          <span><span data-lang="ms">Disemak 25 Disember 2026</span><span data-lang="en">Reviewed 25 December 2026</span></span>
+          <span>7 <span data-lang="ms">langkah</span><span data-lang="en">steps</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:18px">
+      <div class="wrap guide-layout">
+        <article class="doc">
+          <h2><span data-lang="ms">Langkah demi langkah</span><span data-lang="en">Step by step</span></h2>
+          <div class="step" id="langkah-1" data-n="1">
+            <h3><span data-lang="ms">Buka Food Scanner</span><span data-lang="en">Open Food Scanner</span></h3>
+            <p><span data-lang="ms">Dari tab <strong>Makanan</strong>, tekan butang tambah / imbas, atau dari <strong>Hari Ini → Tindakan Pantas → Scan Makanan</strong>.</span><span data-lang="en">From the <strong>Food</strong> tab, tap the add / scan button, or from <strong>Today → Quick Actions → Scan Meal</strong>.</span></p>
+          </div><div class="step" id="langkah-2" data-n="2">
+            <h3><span data-lang="ms">Ambil gambar baharu atau pilih dari galeri</span><span data-lang="en">Take a new photo or choose from the gallery</span></h3>
+            <p><span data-lang="ms">Pilih kamera untuk mengambil gambar hidangan, atau galeri untuk memilih gambar sedia ada. Benarkan akses kamera/galeri apabila sistem meminta. Gunakan cahaya yang baik dan pastikan seluruh pinggan kelihatan untuk anggaran yang lebih baik.</span><span data-lang="en">Choose the camera to take a meal photo, or the gallery to pick an existing photo. Allow camera/gallery access when the system asks. Use good light and keep the whole plate visible for a better estimate.</span></p>
+          </div><div class="step" id="langkah-3" data-n="3">
+            <h3><span data-lang="ms">Tekan Analisis</span><span data-lang="en">Tap Analyse</span></h3>
+            <p><span data-lang="ms">Tekan butang analisis. App menghantar gambar dan permintaan anda melalui sambungan internet kepada <strong>Google Gemini</strong> menggunakan kunci API anda sendiri. Jika kunci belum ditetapkan, app akan meminta anda menetapkannya dahulu (lihat <a href="guide-05.html">Google Gemini API Setup</a>). Analisis memerlukan internet.</span><span data-lang="en">Tap the analyse button. The app sends the photo and your request over the internet to <strong>Google Gemini</strong> using your own API key. If no key is set, the app asks you to set one first (see <a href="guide-05.html">Google Gemini API Setup</a>). Analysis needs an internet connection.</span></p>
+          </div><div class="step" id="langkah-4" data-n="4">
+            <h3><span data-lang="ms">Fahami anggaran kalori dan makronutrien</span><span data-lang="en">Understand the calorie and macronutrient estimates</span></h3>
+            <p><span data-lang="ms">Keputusan menunjukkan anggaran kalori serta protein, karbohidrat dan lemak, bersama senarai item yang dikesan. Angka ini ialah <strong>anggaran AI</strong> berdasarkan gambar — bukan pengukuran tepat. Semak saiz hidangan, item dan gram; betulkan jika perlu sebelum menyimpan. App memaparkan peringatan bahawa anggaran AI bukan ukuran makmal.</span><span data-lang="en">The result shows estimated calories plus protein, carbohydrates and fat, with a list of detected items. These numbers are an <strong>AI estimate</strong> from the photo — not an exact measurement. Check the portion size, items and grams; adjust them if needed before saving. The app reminds you that AI estimates are not laboratory measurements.</span></p>
+          </div><div class="step" id="langkah-5" data-n="5">
+            <h3><span data-lang="ms">Fahami komen pendidikan MBB dan amaran peribadi</span><span data-lang="en">Understand MBB educational commentary and personal warnings</span></h3>
+            <p><span data-lang="ms">Selain nutrien, app boleh memaparkan komen pendidikan MBB yang ringkas dan <strong>amaran berdasarkan Profil Alahan &amp; Toleransi Makanan</strong> anda. Amaran hanya berdasarkan apa yang anda daftarkan dan apa yang AI kenal pasti. Tiada amaran <strong>tidak bermakna</strong> makanan itu bebas alahan atau selamat untuk anda.</span><span data-lang="en">Besides nutrients, the app may show short MBB educational commentary and <strong>warnings based on your Personal Food Profile</strong>. Warnings depend only on what you registered and what the AI recognised. No warning <strong>does not mean</strong> the food is allergen-free or safe for you.</span></p>
+          </div><div class="step" id="langkah-6" data-n="6">
+            <h3><span data-lang="ms">Simpan hidangan</span><span data-lang="en">Save the meal</span></h3>
+            <p><span data-lang="ms">Selepas menyemak, tekan <strong>Simpan</strong>. Hidangan (bersama gambar dan anggaran) disimpan pada peranti dan muncul di Hari Ini, Diari dan tab Makanan. Anda boleh menyunting atau memadamnya kemudian.</span><span data-lang="en">After checking, tap <strong>Save</strong>. The meal (with photo and estimates) is stored on the device and appears in Today, Diary and the Food tab. You can edit or delete it later.</span></p>
+          </div><div class="step" id="langkah-7" data-n="7">
+            <h3><span data-lang="ms">Buka butiran, sunting atau kongsi hidangan</span><span data-lang="en">Open meal details, edit or share a meal</span></h3>
+            <p><span data-lang="ms">Tekan hidangan yang disimpan untuk membuka <strong>Butiran Hidangan</strong>. Dari situ anda boleh menyemak/menyunting maklumat dan menggunakan butang kongsi untuk menjana kad kongsi hidangan. Gambar disimpan dalam storan peribadi app.</span><span data-lang="en">Tap a saved meal to open <strong>Meal Detail</strong>. From there you can review/edit the information and use the share button to create a meal share card. Photos are stored in the app's private storage.</span></p>
+          </div>
+          <div class="callout warn"><span class="c-ico" aria-hidden="true">⚠️</span><div><span data-lang="ms">Gambar tidak dapat mengesan setiap bahan tersembunyi (contohnya minyak, sos, kuah, rempah atau pencemaran silang). Jika anda mempunyai alahan yang serius, sentiasa semak label dan tanya penyedia makanan. Untuk reaksi alahan teruk, hubungi 999.</span><span data-lang="en">A photo cannot detect every hidden ingredient (for example oil, sauce, gravy, spices or cross-contact). If you have a serious allergy, always check labels and ask the food provider. For a severe allergic reaction, call 999.</span></div></div><div class="callout tip"><span class="c-ico" aria-hidden="true">💡</span><div><span data-lang="ms">Gunakan gambar jelas dengan cahaya baik dan keseluruhan pinggan kelihatan. Semak anggaran gram sebelum menyimpan.</span><span data-lang="en">Use a clear photo in good light with the whole plate visible. Check the gram estimates before saving.</span></div></div>
+          <div class="shot-grid single">
+<figure>
+          <button class="zoom" type="button" data-full="assets/screenshots/food.webp" data-cap-ms="Tab Makanan: rekod hidangan dan akses kepada imbasan AI." data-cap-en="The Food tab: meal records and access to AI scanning." aria-label="Zum gambar: Tab Makanan: rekod hidangan dan akses kepada imbasan AI.">
+            <img src="assets/screenshots/food.webp" loading="lazy" width="780" height="1688" alt="Tab Makanan / Food tab">
+          </button>
+          <figcaption><span data-lang="ms">Tab Makanan: rekod hidangan dan akses kepada imbasan AI.</span><span data-lang="en">The Food tab: meal records and access to AI scanning.</span></figcaption>
+        </figure>
+</div>
+<p class="zoom-hint"><span data-lang="ms">Tekan gambar untuk zum.</span><span data-lang="en">Tap an image to zoom.</span></p>
+          <div class="trouble">
+            <h2><span data-lang="ms">Penyelesaian masalah</span><span data-lang="en">Troubleshooting</span></h2>
+            <details class="faq" id="masalah-1">
+            <summary><span data-lang="ms">Analisis gagal atau tiada jawapan.</span><span data-lang="en">Analysis failed or there is no response.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Pastikan internet aktif dan kunci Gemini API sah serta masih mempunyai kuota. Buka Tetapan → Kunci Gemini API untuk menyemak; lihat <a href="guide-05.html">panduan Gemini</a>.</span><span data-lang="en">Make sure the internet works and your Gemini API key is valid and still has quota. Open Settings → Gemini API key to check; see the <a href="guide-05.html">Gemini guide</a>.</span></p></div>
+          </details><details class="faq" id="masalah-2">
+            <summary><span data-lang="ms">Gambar tidak dapat dipilih.</span><span data-lang="en">Cannot pick a photo.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">Semak kebenaran kamera/galeri dalam Tetapan sistem telefon untuk MBB Companion, kemudian cuba lagi.</span><span data-lang="en">Check camera/gallery permission in your phone's system settings for MBB Companion, then try again.</span></p></div>
+          </details><details class="faq" id="masalah-3">
+            <summary><span data-lang="ms">Anggaran kalori nampak salah.</span><span data-lang="en">The calorie estimate looks wrong.</span></summary>
+            <div class="faq-body"><p><span data-lang="ms">AI hanya menganggar daripada gambar. Betulkan item/gram jika tersedia sebelum simpan; jangan jadikan anggaran sebagai asas tunggal rawatan atau dos ubat.</span><span data-lang="en">AI only estimates from the picture. Adjust items/grams if available before saving; never use the estimate as the sole basis for treatment or medication.</span></p></div>
+          </details>
+          </div>
+          <div class="guide-pager">
+            <a class="prev" href="guide-02.html"><span class="dir">← <span data-lang="ms">Sebelumnya</span><span data-lang="en">Previous</span></span><span class="t"><span data-lang="ms">Hari Ini</span><span data-lang="en">Today</span></span></a>
+            <a class="next" href="guide-04.html"><span class="dir"><span data-lang="ms">Seterusnya</span><span data-lang="en">Next</span> →</span><span class="t"><span data-lang="ms">Tanya MBB</span><span data-lang="en">Tanya MBB</span></span></a>
+          </div>
+          <p><a class="back-centre" href="guide.html">← <span data-lang="ms">Kembali ke Pusat Panduan</span><span data-lang="en">Back to Guide Centre</span></a></p>
+        </article>
+
+        <aside class="guide-aside" aria-label="Dalam panduan ini / In this guide">
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Dalam panduan ini</span><span data-lang="en">In this guide</span></p>
+            <ol><li><a href="#langkah-1"><span data-lang="ms">Buka Food Scanner</span><span data-lang="en">Open Food Scanner</span></a></li><li><a href="#langkah-2"><span data-lang="ms">Ambil gambar baharu atau pilih dari galeri</span><span data-lang="en">Take a new photo or choose from the gallery</span></a></li><li><a href="#langkah-3"><span data-lang="ms">Tekan Analisis</span><span data-lang="en">Tap Analyse</span></a></li><li><a href="#langkah-4"><span data-lang="ms">Fahami anggaran kalori dan makronutrien</span><span data-lang="en">Understand the calorie and macronutrient estimates</span></a></li><li><a href="#langkah-5"><span data-lang="ms">Fahami komen pendidikan MBB dan amaran peribadi</span><span data-lang="en">Understand MBB educational commentary and personal warnings</span></a></li><li><a href="#langkah-6"><span data-lang="ms">Simpan hidangan</span><span data-lang="en">Save the meal</span></a></li><li><a href="#langkah-7"><span data-lang="ms">Buka butiran, sunting atau kongsi hidangan</span><span data-lang="en">Open meal details, edit or share a meal</span></a></li></ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-title"><span data-lang="ms">Perlukan bantuan?</span><span data-lang="en">Need help?</span></p>
+            <ul>
+              <li><a href="support.html"><span data-lang="ms">Soalan Lazim &amp; sokongan</span><span data-lang="en">FAQ &amp; support</span></a></li>
+              <li><a href="guide.html"><span data-lang="ms">Semua panduan</span><span data-lang="en">All tutorials</span></a></li>
+              <li><a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
+          <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a class="js-email" href="#"></a>
+        </div>
+      </div>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
+  <script src="site-config.js?v=2"></script>
+  <script src="script.js?v=2"></script>
+</body>
+</html>

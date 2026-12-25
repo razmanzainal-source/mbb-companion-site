@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MBB Companion — Kembali menikmati kehidupan</title>
-  <meta name="description" content="MBB Companion: teman pemerhatian kendiri percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
+  <meta name="description" content="MBB Companion: teman pemerhatian kendiri dan kesejahteraan percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
+  <meta name="theme-color" content="#3b63e0">
   <link rel="icon" type="image/png" href="assets/logo_mark.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
   <a class="skip-link" href="#main">
@@ -20,14 +21,19 @@
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="MBB Companion">
-        <img src="assets/logo_mark.png" alt="">
+        <img src="assets/logo_mark.png" alt="" width="38" height="38">
         <span>MBB Companion</span>
       </a>
-      <nav class="nav" aria-label="Navigasi utama / Main navigation">
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
         <a href="index.html" aria-current="page"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
-        <a href="#ciri"><span data-lang="ms">Ciri</span><span data-lang="en">Features</span></a>
-        <a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <a href="#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a>
+        <a href="#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a>
+        <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
         <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+        <a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
         <button class="lang-btn" id="lang-toggle" type="button">English</button>
       </nav>
     </div>
@@ -35,7 +41,7 @@
 
   <main id="main">
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" id="kenali">
       <div class="wrap hero-grid">
         <div>
           <span class="badge">
@@ -43,33 +49,38 @@
             <span data-lang="ms">Percuma · Luar talian · Tiada akaun</span>
             <span data-lang="en">Free · Offline-first · No account</span>
           </span>
-          <h1>
-            <span data-lang="ms">Kembali <span class="grad">menikmati kehidupan.</span></span>
-            <span data-lang="en">Back to <span class="grad">enjoying life.</span></span>
-          </h1>
+          <p class="kicker" data-lang="ms">MBB Companion</p>
+          <p class="kicker" data-lang="en">MBB Companion</p>
+          <p class="tagline" data-lang="ms">Kembali menikmati kehidupan.</p>
+          <p class="tagline" data-lang="en">Back to enjoying life.</p>
           <p class="lead" data-lang="ms">
-            MBB Companion ialah teman pemerhatian kendiri yang tenang untuk komuniti
-            <strong>Makan Bagi Betul (MBB)</strong> — untuk merekod makanan, simptom, tidur dan
-            aktiviti, menemani saat sukar, dan memahami corak harian anda. Semuanya kekal di telefon anda.
+            Teman perjalanan gaya hidup dan kesejahteraan untuk komuniti <strong>Makan Bagi Betul (MBB)</strong> — untuk merekod makanan, simptom, tidur dan aktiviti, menemani saat sukar, serta memahami corak harian anda. Semuanya kekal di telefon anda.
           </p>
           <p class="lead" data-lang="en">
-            MBB Companion is a calm self-observation companion for the
-            <strong>Makan Bagi Betul (MBB)</strong> community — log meals, symptoms, sleep and
-            activity, find company in difficult moments, and understand your daily patterns.
-            Everything stays on your phone.
+            A lifestyle and wellbeing companion for the <strong>Makan Bagi Betul (MBB)</strong> community — log meals, symptoms, sleep and activity, find company in difficult moments, and understand your daily patterns. Everything stays on your phone.
           </p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#ciri">
-              <span data-lang="ms">Terokai ciri</span><span data-lang="en">Explore features</span>
+          <div class="actions hero-cta-row">
+            <a class="btn btn-primary" href="guide.html">
+              <span data-lang="ms">📖 Panduan Pengguna</span><span data-lang="en">📖 User Guide</span>
             </a>
-            <a class="btn btn-secondary" href="privacy.html">
-              <span data-lang="ms">Baca Dasar Privasi</span><span data-lang="en">Read Privacy Policy</span>
+            <a class="btn btn-secondary" href="#ciri">
+              <span data-lang="ms">Ciri-ciri aplikasi</span><span data-lang="en">App features</span>
+            </a>
+            <a class="btn btn-secondary" href="support.html">
+              <span data-lang="ms">Sokongan</span><span data-lang="en">Support</span>
             </a>
           </div>
-          <p class="availability">
+          <ul class="hero-subnav" aria-label="Pautan pantas / Quick links">
+            <li><a href="#kenali"><span data-lang="ms">Kenali MBB Companion</span><span data-lang="en">About MBB Companion</span></a></li>
+            <li><a href="#ciri"><span data-lang="ms">Ciri-ciri aplikasi</span><span data-lang="en">App features</span></a></li>
+            <li><a href="guide.html"><span data-lang="ms">Panduan pengguna</span><span data-lang="en">User guide</span></a></li>
+            <li><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a></li>
+            <li><a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a></li>
+          </ul>
+          <p class="availability" style="margin-top:14px">
             <span aria-hidden="true">⏳</span>
-            <span data-lang="ms">Sedang dalam proses semakan App Store &amp; Google Play. Tiada pautan muat turun awam lagi — halaman ini akan dikemas kini apabila app diterbitkan.</span>
-            <span data-lang="en">Currently in review for the App Store &amp; Google Play. No public download link yet — this page will be updated when the app is released.</span>
+            <span data-lang="ms">Sedang dalam pengujian dan semakan App Store &amp; Google Play. Tiada butang muat turun awam dipaparkan sehingga listing kedai benar-benar tersedia — halaman ini akan dikemas kini kemudian.</span>
+            <span data-lang="en">Currently in testing and App Store &amp; Google Play review. No public download buttons are shown until the store listings are genuinely available — this page will be updated later.</span>
           </p>
         </div>
         <div class="phone-stage">
@@ -82,65 +93,213 @@
       </div>
     </section>
 
-    <!-- FEATURES -->
+    <!-- FEATURES (13, audited against source) -->
     <section id="ciri">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow" data-lang="ms">Ciri utama</p><p class="eyebrow" data-lang="en">Highlights</p>
+          <p class="eyebrow" data-lang="ms">Ciri-ciri aplikasi</p><p class="eyebrow" data-lang="en">App features</p>
           <h2 data-lang="ms">Semua yang anda perlukan, tanpa kerumitan</h2>
           <h2 data-lang="en">Everything you need, without the clutter</h2>
-          <p data-lang="ms">Direka bersama keperluan komuniti MBB — lembut, jelas dan boleh digunakan di luar talian.</p>
-          <p data-lang="en">Shaped around the MBB community — gentle, clear and usable offline.</p>
+          <p data-lang="ms">Setiap penerangan di bawah telah disemak dengan kod aplikasi semasa. Ciri bertanda <em>Pilihan</em> memerlukan persediaan tambahan; tiada ciri AI diiklankan sebagai nasihat perubatan.</p>
+          <p data-lang="en">Every description below was checked against the current app source. Features marked <em>Optional</em> need extra setup; no AI feature is advertised as medical advice.</p>
         </div>
-        <div class="cards">
-          <article class="card">
-            <div class="ico" aria-hidden="true">🌤️</div>
-            <h3 data-lang="ms">Hari Ini &amp; quote harian</h3><h3 data-lang="en">Today &amp; daily quote</h3>
-            <p data-lang="ms">Ucapan, tarikh, quote motivasi yang bergilir setiap hari, dan kad Temani Saya — semuanya di satu skrin yang tenang.</p>
-            <p data-lang="en">Greeting, date, a daily rotating motivational quote and the Temani Saya card — all on one calm screen.</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🌤️</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">1. Hari Ini</h3><h3 data-lang="en">1. Today</h3>
+            <p data-lang="ms">Ucapan, tarikh, quote motivasi harian berputar (10 quote BM/EN), statistik harian, Tahap MBB, kad Temani Saya dan Tindakan Pantas.</p>
+            <p data-lang="en">Greeting, date, a rotating daily quote (10 quotes BM/EN), daily stats, MBB Level, the Temani Saya card and Quick Actions.</p>
+            <a class="more" href="guide-02.html"><span data-lang="ms">Panduan Hari Ini →</span><span data-lang="en">Today guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">🍽️</div>
-            <h3 data-lang="ms">Makanan &amp; simptom</h3><h3 data-lang="en">Food &amp; symptoms</h3>
-            <p data-lang="ms">Rekod hidangan, simptom, tidur dan aktiviti. Tambah gambar hidangan. Semua rekod disimpan pada peranti.</p>
-            <p data-lang="en">Log meals, symptoms, sleep and activity. Add meal photos. Every record is stored on your device.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">📷</div><span class="tag opt" data-lang="ms">Perlu internet + kunci Gemini</span><span class="tag opt" data-lang="en">Needs internet + Gemini key</span>
+            <h3 data-lang="ms">2. AI Food Scanner</h3><h3 data-lang="en">2. AI Food Scanner</h3>
+            <p data-lang="ms">Ambil atau pilih gambar hidangan untuk anggaran kalori dan makronutrien, komen pendidikan MBB dan amaran berdasarkan profil alahan anda. Anggaran AI, bukan ukuran makmal.</p>
+            <p data-lang="en">Take or pick a meal photo for estimated calories and macronutrients, MBB educational commentary and warnings based on your allergy profile. An AI estimate, not a lab measurement.</p>
+            <a class="more" href="guide-03.html"><span data-lang="ms">Panduan Food Scanner →</span><span data-lang="en">Food Scanner guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">💙</div>
-            <h3 data-lang="ms">Temani Saya</h3><h3 data-lang="en">Temani Saya</h3>
-            <p data-lang="ms">Pilih emosi yang anda rasa untuk membuka ruang perbualan yang lembut, dengan kad bantuan kecemasan 999 sentiasa dekat.</p>
-            <p data-lang="en">Pick the emotion you feel to open a gentle conversation space, with a 999 urgent-help card always within reach.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">💬</div><span class="tag opt" data-lang="ms">Pilihan + kunci Gemini</span><span class="tag opt" data-lang="en">Optional + Gemini key</span>
+            <h3 data-lang="ms">3. Tanya MBB</h3><h3 data-lang="en">3. Tanya MBB</h3>
+            <p data-lang="ms">Soal jawab AI dengan teks atau suara, cadangan soalan susulan, carian luaran dengan persetujuan dan rujukan ringkasan MBB tempatan. Boleh tersilap; bukan diagnosis.</p>
+            <p data-lang="en">AI question and answer by text or voice, follow-up suggestions, consented external search and local MBB summary references. Can be wrong; not a diagnosis.</p>
+            <a class="more" href="guide-04.html"><span data-lang="ms">Panduan Tanya MBB →</span><span data-lang="en">Tanya MBB guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">🫁</div>
-            <h3 data-lang="ms">Latihan menenangkan</h3><h3 data-lang="en">Calming exercises</h3>
-            <p data-lang="ms">Latihan pernafasan dan grounding berpandu, langkah demi langkah, boleh dijeda atau dihentikan bila-bila masa.</p>
-            <p data-lang="en">Guided breathing and grounding exercises, step by step, that you can pause or stop at any time.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">💙</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">4. Temani Saya</h3><h3 data-lang="en">4. Temani Saya</h3>
+            <p data-lang="ms">Pilih emosi untuk membuka ruang perbualan yang lembut, latihan pernafasan dan grounding, serta kad bantuan kecemasan 999. Sokongan kesejahteraan, bukan rawatan atau perkhidmatan kecemasan.</p>
+            <p data-lang="en">Pick an emotion to open a gentle conversation space, breathing and grounding exercises, and a 999 urgent-help card. Wellbeing support, not treatment or an emergency service.</p>
+            <a class="more" href="guide-09.html"><span data-lang="ms">Panduan Temani Saya →</span><span data-lang="en">Temani Saya guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">🧭</div>
-            <h3 data-lang="ms">Perjalanan &amp; Diari</h3><h3 data-lang="en">Journey &amp; Diary</h3>
-            <p data-lang="ms">Lihat corak mingguan dan bulanan, catatan diari, serta hala tuju Tahap MBB anda — tanpa penghakiman.</p>
-            <p data-lang="en">See weekly and monthly patterns, diary notes and your MBB Level direction — without judgement.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">📔</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">5. Diari Harian</h3><h3 data-lang="en">5. Daily Diary</h3>
+            <p data-lang="ms">Garis masa harian menggabungkan tidur, hidangan, simptom, semakan mood/tenaga dan aktiviti. Hari tanpa rekod bukan bermakna hari bebas simptom.</p>
+            <p data-lang="en">A daily timeline combining sleep, meals, symptoms, mood/energy check-ins and activity. A day without records is not a confirmed symptom-free day.</p>
+            <a class="more" href="guide-08.html"><span data-lang="ms">Panduan Diari &amp; Perjalanan →</span><span data-lang="en">Diary &amp; Journey guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">🔐</div>
-            <h3 data-lang="ms">Backup berenkripsi</h3><h3 data-lang="en">Encrypted backup</h3>
-            <p data-lang="ms">Pindah data ke telefon baharu dengan fail <code>.mbbbackup</code> yang dilindungi kata laluan (Argon2id + AES-256-GCM).</p>
-            <p data-lang="en">Move data to a new phone with a password-protected <code>.mbbbackup</code> file (Argon2id + AES-256-GCM).</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🧾</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">6. Profil Alahan &amp; Toleransi Makanan</h3><h3 data-lang="en">6. Personal Food Profile: Allergy &amp; Tolerance</h3>
+            <p data-lang="ms">Asingkan alahan, intoleransi dan pencetus simptom peribadi. Membantu memaparkan amaran semasa imbasan; tiada amaran tidak bermakna makanan bebas alahan.</p>
+            <p data-lang="en">Keep allergies, intolerances and personal symptom triggers separate. Helps show warnings during scans; no warning does not mean allergen-free.</p>
+            <a class="more" href="guide-10.html"><span data-lang="ms">Panduan Profil Makanan →</span><span data-lang="en">Personal Food Profile guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">👵</div>
-            <h3 data-lang="ms">Mod Mudah Warga Emas</h3><h3 data-lang="en">Easy Mode for seniors</h3>
-            <p data-lang="ms">Teks dan butang lebih besar, butang Bantuan Segera yang jelas — tanpa menyembunyikan sebarang ciri.</p>
-            <p data-lang="en">Bigger text and buttons, a clear Urgent Help button — without hiding any feature.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🌙</div><span class="tag" data-lang="ms">Manual luar talian</span><span class="tag" data-lang="en">Manual offline</span>
+            <h3 data-lang="ms">7. Aktiviti &amp; Tidur</h3><h3 data-lang="en">7. Activity &amp; Sleep</h3>
+            <p data-lang="ms">Rekod tidur dan aktiviti secara manual. Pilihan: import baca sahaja daripada Apple Health (iOS) atau Health Connect (Android) dengan kebenaran anda.</p>
+            <p data-lang="en">Log sleep and activity manually. Optional: read-only import from Apple Health (iOS) or Health Connect (Android) with your permission.</p>
+            <a class="more" href="guide-07.html"><span data-lang="ms">Panduan Health →</span><span data-lang="en">Health guide →</span></a>
           </article>
-          <article class="card">
-            <div class="ico" aria-hidden="true">🤖</div>
-            <h3 data-lang="ms">Tanya MBB (pilihan)</h3><h3 data-lang="en">Tanya MBB (optional)</h3>
-            <p data-lang="ms">Gunakan kunci Gemini API anda sendiri jika mahu bantuan AI. Lalai mati; app tetap berfungsi sepenuhnya tanpanya.</p>
-            <p data-lang="en">Use your own Gemini API key if you want AI help. Off by default; the app works fully without it.</p>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🧭</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">8. Perjalanan / My Journey</h3><h3 data-lang="en">8. Journey / My Journey</h3>
+            <p data-lang="ms">Statistik dan kad trend berdasarkan rekod yang disimpan untuk melihat corak dari semasa ke semasa — bukan diagnosis atau bukti pemulihan perubatan.</p>
+            <p data-lang="en">Statistics and trend cards based on saved records to notice patterns over time — not a diagnosis or proof of medical recovery.</p>
+            <a class="more" href="guide-08.html"><span data-lang="ms">Panduan Perjalanan →</span><span data-lang="en">Journey guide →</span></a>
           </article>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🗂️</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">9. Laporan Harian, Mingguan, Bulanan &amp; Tahunan</h3><h3 data-lang="en">9. Daily, Weekly, Monthly &amp; Yearly Reports</h3>
+            <p data-lang="ms">Laporan mingguan, bulanan dan tahunan dalam app, laporan harian untuk perkongsian Telegram Coach, serta kongsi kad ringkasan. Semak kandungan sebelum berkongsi.</p>
+            <p data-lang="en">Weekly, monthly and yearly in-app reports, a daily report for Telegram Coach sharing, and share-card summaries. Review the content before sharing.</p>
+            <a class="more" href="guide-08.html"><span data-lang="ms">Panduan Laporan &amp; Diari →</span><span data-lang="en">Reports &amp; Diary guide →</span></a>
+          </article>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">📨</div><span class="tag opt" data-lang="ms">Pilihan + internet</span><span class="tag opt" data-lang="en">Optional + internet</span>
+            <h3 data-lang="ms">10. Dietitian Connect melalui Telegram</h3><h3 data-lang="en">10. Dietitian Connect via Telegram</h3>
+            <p data-lang="ms">Kongsi ringkasan terpilih melalui bot Telegram anda sendiri kepada penerima yang anda pilih. Token disimpan dalam storan selamat; bukan perkhidmatan kecemasan atau dipantau berterusan.</p>
+            <p data-lang="en">Share selected summaries through your own Telegram bot to a recipient you choose. The token stays in secure storage; not an emergency service or continuously monitored.</p>
+            <a class="more" href="guide-06.html"><span data-lang="ms">Panduan Telegram →</span><span data-lang="en">Telegram guide →</span></a>
+          </article>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🛍️</div><span class="tag partial" data-lang="ms">Penyegaran perlu internet</span><span class="tag partial" data-lang="en">Refresh needs internet</span>
+            <h3 data-lang="ms">11. Katalog Produk MBB</h3><h3 data-lang="en">11. MBB Product Catalogue</h3>
+            <p data-lang="ms">Lihat produk MBB yang disegerakkan daripada katalog rasmi dan buka pautan kedai. Harga dan ketersediaan akhir ditentukan oleh MBB Shop; app bukan kedai.</p>
+            <p data-lang="en">Browse MBB products synced from the official catalogue and open the shop link. Final prices and availability are determined by MBB Shop; the app is not a store.</p>
+            <a class="more" href="support.html#faq-offline"><span data-lang="ms">Ketahui ciri luar talian →</span><span data-lang="en">Learn about offline features →</span></a>
+          </article>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">👵</div><span class="tag" data-lang="ms">Pilihan</span><span class="tag" data-lang="en">Optional</span>
+            <h3 data-lang="ms">12. Mod Mudah untuk Warga Emas</h3><h3 data-lang="en">12. Easy Mode for Seniors</h3>
+            <p data-lang="ms">Teks sekurang-kurangnya 1.15×, butang lebih besar, butang Bantuan Segera (999) yang jelas — tanpa menyembunyikan sebarang tab atau ciri.</p>
+            <p data-lang="en">Text of at least 1.15×, bigger buttons, a clear Urgent Help (999) button — without hiding any tab or feature.</p>
+            <a class="more" href="guide-01.html"><span data-lang="ms">Panduan Mod Mudah →</span><span data-lang="en">Easy Mode guide →</span></a>
+          </article>
+          <article class="feature">
+            <div class="ico" aria-hidden="true">🔐</div><span class="tag" data-lang="ms">Luar talian</span><span class="tag" data-lang="en">Offline</span>
+            <h3 data-lang="ms">13. Backup &amp; Restore</h3><h3 data-lang="en">13. Backup &amp; Restore</h3>
+            <p data-lang="ms">Fail <code>.mbbbackup</code> disulitkan kata laluan (Argon2id + AES-256-GCM) untuk pindah telefon. Kunci Gemini, token Telegram dan rahsia pengaktifan tidak disertakan.</p>
+            <p data-lang="en">A password-encrypted <code>.mbbbackup</code> file (Argon2id + AES-256-GCM) for moving phones. Gemini keys, Telegram tokens and activation secrets are not included.</p>
+            <a class="more" href="guide-12.html"><span data-lang="ms">Panduan Backup &amp; Restore →</span><span data-lang="en">Backup &amp; Restore guide →</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFLINE-FIRST PHILOSOPHY -->
+    <section id="offline">
+      <div class="wrap">
+        <div class="offline-band">
+          <p class="eyebrow" data-lang="ms">Falsafah luar talian</p><p class="eyebrow" data-lang="en">Offline-first philosophy</p>
+          <h2 data-lang="ms">Percuma. Peribadi. Dalam kawalan anda.</h2>
+          <h2 data-lang="en">Free. Private. In your control.</h2>
+          <p class="lead" data-lang="ms">
+            MBB Companion dibangunkan menggunakan pendekatan <strong>offline-first</strong>. Rekod harian anda disimpan secara setempat pada telefon tanpa memerlukan pelayan awan milik pembangun. Pendekatan ini mengurangkan kos penyelenggaraan dan membolehkan aplikasi disediakan secara <strong>percuma</strong> kepada komuniti MBB. Tiada langganan wajib, tiada iklan dan tiada pelayan aplikasi milik pembangun.
+          </p>
+          <p class="lead" data-lang="en">
+            MBB Companion is built with an <strong>offline-first</strong> approach. Your daily records are stored locally on your phone without needing a cloud server owned by the developer. This keeps maintenance costs low and lets the app be provided <strong>free of charge</strong> to the MBB community. There is no mandatory subscription, no advertising and no developer-hosted application backend.
+          </p>
+          <p class="lead" data-lang="ms">
+            Sesetengah perkhidmatan <strong>pilihan</strong> memerlukan internet: Google Gemini (anda guna kunci API anda sendiri), Telegram (bot anda sendiri) dan kemas kini katalog produk MBB. MBB Companion tidak mengenakan langganan AI; penggunaan Google API tertakluk kepada kuota, terma dan harga Google, dan kami tidak menjanjikan penggunaan AI percuma tanpa had. Data yang dihantar kepada penyedia luar tertakluk kepada dasar privasi mereka sendiri.
+          </p>
+          <p class="lead" data-lang="en">
+            Some <strong>optional</strong> services need the internet: Google Gemini (you use your own API key), Telegram (your own bot) and MBB product catalogue updates. MBB Companion does not charge an AI subscription; Google API usage is subject to Google's quotas, terms and pricing, and we do not promise unlimited free AI. Data sent to external providers is governed by their own privacy policies.
+          </p>
+
+          <div class="compare-wrap">
+            <table class="compare" aria-label="Perbandingan ciri luar talian dan dalam talian / Offline vs online feature comparison">
+              <thead>
+                <tr>
+                  <th scope="col"><span data-lang="ms">Fungsi</span><span data-lang="en">Function</span></th>
+                  <th scope="col"><span data-lang="ms">Berfungsi luar talian</span><span data-lang="en">Works offline</span></th>
+                  <th scope="col"><span data-lang="ms">Memerlukan internet</span><span data-lang="en">Needs internet</span></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-lang="ms">Hari Ini, quote harian, statistik, Tahap MBB</td><td data-lang="en">Today, daily quote, stats, MBB Level</td>
+                  <td class="yes" data-lang="ms">✓ Ya</td><td class="yes" data-lang="en">✓ Yes</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Rekod makanan manual, simptom, tidur, aktiviti, Diari, Perjalanan, laporan</td><td data-lang="en">Manual meal, symptom, sleep, activity records, Diary, Journey, reports</td>
+                  <td class="yes" data-lang="ms">✓ Ya</td><td class="yes" data-lang="en">✓ Yes</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Temani Saya (respons asas), pernafasan &amp; grounding</td><td data-lang="en">Temani Saya (basic replies), breathing &amp; grounding</td>
+                  <td class="yes" data-lang="ms">✓ Ya</td><td class="yes" data-lang="en">✓ Yes</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Backup berenkripsi &amp; pulihkan (.mbbbackup)</td><td data-lang="en">Encrypted backup &amp; restore (.mbbbackup)</td>
+                  <td class="yes" data-lang="ms">✓ Ya</td><td class="yes" data-lang="en">✓ Yes</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Pengesahan kod pengaktifan keahlian (jika diaktifkan)</td><td data-lang="en">Membership activation code verification (if enabled)</td>
+                  <td class="yes" data-lang="ms">✓ Ya</td><td class="yes" data-lang="en">✓ Yes</td>
+                  <td data-lang="ms">— (kod dihantar kepada pentadbir melalui saluran anda sendiri)</td><td data-lang="en">— (code delivered to admin via your own channel)</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Import tidur/aktiviti Apple Health / Health Connect</td><td data-lang="en">Apple Health / Health Connect sleep &amp; activity import</td>
+                  <td class="yes" data-lang="ms">✓ Ya (setempat)</td><td class="yes" data-lang="en">✓ Yes (local)</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Imbasan makanan AI (gambar dihantar ke Gemini)</td><td data-lang="en">AI food scanner (photo sent to Gemini)</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                  <td class="no" data-lang="ms">✓ Ya + kunci Gemini anda</td><td class="no" data-lang="en">✓ Yes + your Gemini key</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Tanya MBB &amp; respons AI dalam Temani Saya</td><td data-lang="en">Tanya MBB &amp; AI replies in Temani Saya</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                  <td class="no" data-lang="ms">✓ Ya + kunci Gemini anda</td><td class="no" data-lang="en">✓ Yes + your Gemini key</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Carian luaran Google (grounding)</td><td data-lang="en">Google external search grounding</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                  <td class="no" data-lang="ms">✓ Ya + persetujuan + kunci Gemini</td><td class="no" data-lang="en">✓ Yes + consent + Gemini key</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Perkongsian Dietitian Connect (Telegram)</td><td data-lang="en">Dietitian Connect sharing (Telegram)</td>
+                  <td data-lang="ms">—</td><td data-lang="en">—</td>
+                  <td class="no" data-lang="ms">✓ Ya + token bot anda</td><td class="no" data-lang="en">✓ Yes + your bot token</td>
+                </tr>
+                <tr>
+                  <td data-lang="ms">Penyegaran katalog Produk MBB</td><td data-lang="en">MBB Product catalogue refresh</td>
+                  <td data-lang="ms">Paparan cache terakhir sahaja</td><td data-lang="en">Last cached list only</td>
+                  <td class="no" data-lang="ms">✓ Ya untuk katalog terkini</td><td class="no" data-lang="en">✓ Yes for the latest catalogue</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="offline-notes">
+            <div class="note">
+              <strong data-lang="ms">Kunci API anda sendiri.</strong>
+              <span data-lang="ms">Untuk AI, anda cipta kunci Gemini API dalam akaun Google anda dan menyimpannya dalam storan selamat peranti. Pembangun tidak menyediakan kunci dan tidak boleh melihat kunci anda. <a href="guide-05.html">Panduan langkah demi langkah →</a></span>
+              <span data-lang="en"><strong>Your own API key.</strong> For AI, you create a Gemini API key in your Google account and store it in the device secure store. The developer does not provide a key and cannot see yours. <a href="guide-05.html">Step-by-step guide →</a></span>
+            </div>
+            <div class="note">
+              <strong data-lang="ms">Pihak ketiga.</strong>
+              <span data-lang="ms">Google Gemini (Terma &amp; Privasi Google), Telegram (Privasi Telegram), Apple Health / Health Connect dan GitHub Pages (log teknikal laman web) mempunyai dasar mereka sendiri. Lihat <a href="privacy.html">Dasar Privasi</a> untuk butiran.</span>
+              <span data-lang="en"><strong>Third parties.</strong> Google Gemini (Google Terms &amp; Privacy), Telegram (Telegram Privacy), Apple Health / Health Connect and GitHub Pages (website technical logs) have their own policies. See the <a href="privacy.html">Privacy Policy</a> for details.</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -149,9 +308,11 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow" data-lang="ms">Gambaran skrin</p><p class="eyebrow" data-lang="en">Screens</p>
+          <p class="eyebrow" data-lang="ms">Gambaran skrin sebenar</p><p class="eyebrow" data-lang="en">Actual app screens</p>
           <h2 data-lang="ms">Tenang, jelas dan mesra warga emas</h2>
           <h2 data-lang="en">Calm, clear and senior-friendly</h2>
+          <p data-lang="ms">Tangkapan skrin daripada versi semasa. Tiada skrin rekaan atau ciri yang belum dilaksanakan.</p>
+          <p data-lang="en">Screenshots from the current release. No invented screens or unimplemented features.</p>
         </div>
         <div class="shots">
           <figure class="shot">
@@ -179,66 +340,88 @@
             <figcaption><span data-lang="ms">Tanya MBB</span><span data-lang="en">Tanya MBB</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="frame"><img src="assets/screenshots/activation.webp" loading="lazy" width="780" height="1688" alt="Pengaktifan MBB luar talian"></div>
-            <figcaption><span data-lang="ms">Pengaktifan luar talian</span><span data-lang="en">Offline activation</span></figcaption>
+            <div class="frame"><img src="assets/screenshots/welcome.webp" loading="lazy" width="780" height="1688" alt="Skrin alu-aluan dan onboarding"></div>
+            <figcaption><span data-lang="ms">Alu-aluan &amp; onboarding</span><span data-lang="en">Welcome &amp; onboarding</span></figcaption>
           </figure>
           <figure class="shot">
-            <div class="frame"><img src="assets/screenshots/temani_chat_dark.webp" loading="lazy" width="780" height="1688" alt="Mod gelap"></div>
-            <figcaption><span data-lang="ms">Mod gelap</span><span data-lang="en">Dark mode</span></figcaption>
+            <div class="frame"><img src="assets/screenshots/setup_ai.webp" loading="lazy" width="780" height="1688" alt="Persediaan Gemini AI"></div>
+            <figcaption><span data-lang="ms">Panduan Gemini AI</span><span data-lang="en">Gemini AI setup</span></figcaption>
           </figure>
+        </div>
+        <p style="margin-top:18px"><a class="btn btn-secondary" href="index.html#ciri"><span data-lang="ms">Lihat semua 13 ciri</span><span data-lang="en">Explore all 13 features</span></a></p>
+      </div>
+    </section>
+
+    <!-- APPRECIATION -->
+    <section id="penghargaan">
+      <div class="wrap appreciation">
+        <div class="card-soft">
+          <p class="eyebrow" data-lang="ms">Penghargaan</p><p class="eyebrow" data-lang="en">Appreciation</p>
+          <h2 data-lang="ms">Diinspirasikan oleh perjalanan komuniti Makan Bagi Betul.</h2>
+          <h2 data-lang="en">Inspired by the journey of the Makan Bagi Betul community.</h2>
+          <p data-lang="ms">
+            MBB Companion dibangunkan untuk menyokong komuniti <strong>Makan Bagi Betul (MBB)</strong>, yang diasaskan oleh <strong>Azwan Zainal</strong>, dalam membina kesedaran tentang pemakanan, gaya hidup dan kesejahteraan diri.
+          </p>
+          <p data-lang="en">
+            MBB Companion is built to support the <strong>Makan Bagi Betul (MBB)</strong> community, founded by <strong>Azwan Zainal</strong>, in building awareness about nutrition, lifestyle and personal wellbeing.
+          </p>
+          <p data-lang="ms">
+            Aplikasi ini merupakan inisiatif komuniti yang dibangunkan secara bebas. Ia bukan aplikasi rasmi yang dikendalikan oleh MBB dan tidak menyiratkan pengesahan formal daripada MBB atau Azwan Zainal.
+          </p>
+          <p data-lang="en">
+            This app is an independent community initiative. It is not an official app operated by MBB and does not imply formal endorsement by MBB or Azwan Zainal.
+          </p>
+          <p class="sign" data-lang="ms">Kembali menikmati kehidupan.</p>
+          <p class="sign" data-lang="en">Back to enjoying life.</p>
+        </div>
+        <div style="justify-self:center" class="phone">
+          <img src="assets/screenshots/easy_mode.webp" loading="lazy" width="780" height="1688" alt="Mod Mudah untuk Warga Emas">
         </div>
       </div>
     </section>
 
-    <!-- PRIVACY TRUST + EMERGENCY -->
-    <section>
+    <!-- OFFICIAL MBB LINKS -->
+    <section id="pautan">
       <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow" data-lang="ms">Privasi &amp; keselamatan</p><p class="eyebrow" data-lang="en">Privacy &amp; safety</p>
-          <h2 data-lang="ms">Data anda milik anda</h2>
-          <h2 data-lang="en">Your data belongs to you</h2>
+          <p class="eyebrow" data-lang="ms">Pautan komuniti MBB</p><p class="eyebrow" data-lang="en">MBB community links</p>
+          <h2 data-lang="ms">Lawati komuniti MBB</h2>
+          <h2 data-lang="en">Visit the MBB community</h2>
+          <p data-lang="ms">Pautan luaran rasmi komuniti MBB (dibuka dalam tab baharu). MBB Companion tidak mengawal laman-laman ini dan tiada promosi komersial di sini.</p>
+          <p data-lang="en">Official external links for the MBB community (open in a new tab). MBB Companion does not control these sites and there are no commercial promotions here.</p>
         </div>
-        <div class="trust">
-          <div><span aria-hidden="true">✓</span><span data-lang="ms">Tiada akaun, tiada pelayan awan kami</span><span data-lang="en">No account, no cloud server of ours</span></div>
-          <div><span aria-hidden="true">✓</span><span data-lang="ms">Tiada iklan atau analitik pihak ketiga</span><span data-lang="en">No ads or third-party analytics</span></div>
-          <div><span aria-hidden="true">✓</span><span data-lang="ms">Backup disulitkan sebelum meninggalkan telefon</span><span data-lang="en">Backups encrypted before leaving your phone</span></div>
-          <div><span aria-hidden="true">✓</span><span data-lang="ms">Kunci API &amp; token disimpan dalam storan selamat</span><span data-lang="en">API keys &amp; tokens kept in secure storage</span></div>
+        <div class="link-cards">
+          <a class="link-card" href="https://www.mbbshop.com.my/shop/" target="_blank" rel="noopener noreferrer">
+            <strong data-lang="ms">🛍️ MBB Shop</strong><strong data-lang="en">🛍️ MBB Shop</strong>
+            <span data-lang="ms">Kedai rasmi MBB.</span><span data-lang="en">The official MBB shop.</span>
+            <span class="ext">mbbshop.com.my ↗</span>
+          </a>
+          <a class="link-card" href="https://www.tiktok.com/@hawfiplusmbb" target="_blank" rel="noopener noreferrer">
+            <strong data-lang="ms">🎵 MBB TikTok</strong><strong data-lang="en">🎵 MBB TikTok</strong>
+            <span data-lang="ms">Kandungan komuniti MBB di TikTok.</span><span data-lang="en">MBB community content on TikTok.</span>
+            <span class="ext">tiktok.com/@hawfiplusmbb ↗</span>
+          </a>
+          <a class="link-card" href="https://linktr.ee/MakanBagiBetul" target="_blank" rel="noopener noreferrer">
+            <strong data-lang="ms">🔗 MBB Linktree</strong><strong data-lang="en">🔗 MBB Linktree</strong>
+            <span data-lang="ms">Himpunan pautan komuniti MBB.</span><span data-lang="en">A collection of MBB community links.</span>
+            <span class="ext">linktr.ee/MakanBagiBetul ↗</span>
+          </a>
         </div>
-        <div style="height:16px"></div>
+        <p class="ext-note" data-lang="ms">Semua pautan luaran disemak pada 25 Disember 2026. Laman luar mungkin berubah; rujuk terma dan dasar privasi masing-masing.</p>
+        <p class="ext-note" data-lang="en">All external links were checked on 25 December 2026. External sites may change; refer to their own terms and privacy policies.</p>
+      </div>
+    </section>
+
+    <!-- SAFETY NOTICE -->
+    <section>
+      <div class="wrap">
         <div class="notice" role="note">
           <div class="ico" aria-hidden="true">🚨</div>
           <div>
             <h3 data-lang="ms">Bukan peranti perubatan dan bukan talian kecemasan</h3>
             <h3 data-lang="en">Not a medical device and not an emergency line</h3>
-            <p data-lang="ms">MBB Companion membantu pemerhatian kendiri dan tidak menggantikan nasihat profesional. Jika anda mempunyai tanda bahaya atau berada dalam kecemasan, hubungi <strong>999</strong> atau pergi ke jabatan kecemasan berdekatan dengan segera.</p>
-            <p data-lang="en">MBB Companion supports self-observation and does not replace professional advice. If you have warning signs or are in an emergency, call <strong>999</strong> (Malaysia) or go to your nearest emergency department immediately.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FOUNDER / CTA -->
-    <section>
-      <div class="wrap">
-        <div class="founder">
-          <div>
-            <p class="eyebrow" style="color:#b9c6ff" data-lang="ms">Untuk komuniti MBB</p>
-            <p class="eyebrow" style="color:#b9c6ff" data-lang="en">For the MBB community</p>
-            <p class="quote" data-lang="ms">“Kembali menikmati kehidupan.”</p>
-            <p class="quote" data-lang="en">“Back to enjoying life.”</p>
-            <p data-lang="ms">Aplikasi ini percuma dan dibangunkan untuk menyokong komuniti Makan Bagi Betul (MBB), yang diasaskan oleh Azwan Zainal. Tiada langganan, tiada pakej berbayar — hanya alat lembut untuk membantu anda memahami badan dan emosi anda.</p>
-            <p data-lang="en">This app is free and built to support the Makan Bagi Betul (MBB) community founded by Azwan Zainal. No subscriptions, no paid tiers — just a gentle tool to help you understand your body and emotions.</p>
-            <div class="actions" style="margin:18px 0 0">
-              <a class="btn btn-secondary" href="support.html">
-                <span data-lang="ms">Soalan lazim &amp; sokongan</span><span data-lang="en">FAQ &amp; support</span>
-              </a>
-              <a class="btn" style="border-color:rgba(255,255,255,0.4);color:#fff" href="privacy.html">
-                <span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span>
-              </a>
-            </div>
-          </div>
-          <div class="phone" style="justify-self:center;width:min(240px,72vw)">
-            <img src="assets/screenshots/easy_mode.webp" loading="lazy" width="780" height="1688" alt="Mod Mudah untuk Warga Emas">
+            <p data-lang="ms">MBB Companion membantu pemerhatian kendiri dan tidak menggantikan nasihat profesional. Jika anda mempunyai tanda bahaya atau berada dalam kecemasan, hubungi <strong>999</strong> (Malaysia) atau pergi ke jabatan kecemasan berdekatan dengan segera. <a href="privacy.html">Baca Dasar Privasi</a>.</p>
+            <p data-lang="en">MBB Companion supports self-observation and does not replace professional advice. If you have warning signs or are in an emergency, call <strong>999</strong> (Malaysia) or go to your nearest emergency department immediately. <a href="privacy.html">Read the Privacy Policy</a>.</p>
           </div>
         </div>
       </div>
@@ -249,21 +432,25 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt=""><span>MBB Companion</span></a>
-          <div class="small" data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan.</div>
-          <div class="small" data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device.</div>
+          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
+          <div class="small">
+            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
+            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          </div>
         </div>
         <div class="footer-links">
-          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
           <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
           <a class="js-email" href="#"></a>
         </div>
       </div>
-      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB.</span><span data-lang="en">Built for the MBB community.</span></p>
+      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
     </div>
   </footer>
 
-  <script src="site-config.js"></script>
-  <script src="script.js"></script>
+  <script src="site-config.js?v=2"></script>
+  <script src="script.js?v=2"></script>
 </body>
 </html>
