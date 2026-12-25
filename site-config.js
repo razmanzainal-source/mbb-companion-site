@@ -7,7 +7,7 @@
  * 3. Re-check the effective date on privacy.html.
  */
 window.MBB_SITE = {
-  // Placeholder reserved domain (.example) — MUST be replaced before publishing.
-  email: 'sokongan@mbbcompanion.example',
-  draft: true,
+  // Owner-verified support e-mail (confirmed 25 December 2026).
+  email: 'razman.zainal@gmail.com',
+  draft: false,
 };

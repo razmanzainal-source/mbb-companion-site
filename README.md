@@ -62,4 +62,4 @@ Existing URLs remain valid: `/index.html`, `/privacy.html`, `/support.html`; new
 - External links (MBB Shop, TikTok, Linktree, Google AI Studio, Telegram BotFather docs) were verified reachable on 25 December 2026; see the QA reports in `docs/website/`.
 - Store download buttons are intentionally **not** shown until public App Store / Google Play listings exist.
 - No cookies or analytics. `localStorage` stores only the BM/EN preference; search runs in the browser.
-- Cached assets use `?v=2` query strings to avoid stale CSS/JS after deployment.
+- Cached assets use `?v=3` query strings to avoid stale CSS/JS after deployment.
