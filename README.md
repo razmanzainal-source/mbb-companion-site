@@ -25,17 +25,15 @@ python3 tool/website/build_site.py
 ```
 Edit `tool/website/content.py` for tutorial/FAQ text and rerun. `index.html` and `privacy.html` are hand-maintained.
 
-## ⚠️ Release blocker — support e-mail is still a placeholder
-`site-config.js`:
+## Support e-mail & draft state (updated 25 December 2026)
+`site-config.js` now contains the **owner-verified support e-mail**:
 ```js
 window.MBB_SITE = {
-  email: 'sokongan@mbbcompanion.example', // PLACEHOLDER – must be replaced
-  draft: true,                             // keep true until the real e-mail is set
+  email: 'razman.zainal@gmail.com',
+  draft: false, // draft banner removed after the owner supplied the verified e-mail
 };
 ```
-1. Replace `email` with a real, monitored support e-mail.
-2. Set `draft: false` to hide the yellow draft banner on every page.
-3. Do **not** remove the banner before the e-mail is verified. See `docs/website/MBB_WEBSITE_DEPLOYMENT_REPORT.md`.
+The yellow draft banner is hidden/off. All `.js-email` links across the site show `razman.zainal@gmail.com` with `mailto:`. If the e-mail ever changes, update `site-config.js` (and bump the `?v=` query on `site-config.js` includes in the HTML pages if needed for browser cache).
 
 ## Test locally
 ```bash
