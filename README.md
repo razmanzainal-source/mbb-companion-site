@@ -1,24 +1,29 @@
-# MBB Companion — Public Website & Support Centre (static, BM/EN)
+# MBB Companion — Public Website & Support Centre (static, BM/EN) — V2 Premium Redesign
 
-Public static website for **MBB Companion**: landing page, offline-first explanation, 12 bilingual step-by-step tutorials, searchable FAQ/support centre, Privacy Policy and community links. No backend, no cookies, no analytics, no external fonts/scripts/CDNs; everything is bundled so it works on GitHub Pages or any static host.
+Public static website for **MBB Companion**. **V2 (25 Dec 2026):** premium visual redesign following the owner-approved homepage mockup (`docs/website/design-reference/mbb-homepage-mockup.png`) — cinematic dynamic scenic hero with overlapping phones, asymmetric Bento grid, editorial product showcase, deep-navy privacy section, tutorial showcase, scenic appreciation and deep-navy footer. No backend, no cookies, no analytics, no external fonts/CDNs; the Plus Jakarta Sans variable font (OFL) is self-hosted.
 
-**Live (draft preview):** https://razmanzainal-source.github.io/mbb-companion-site/
+**Live:** https://razmanzainal-source.github.io/mbb-companion-site/
+**V2 deployed commit:** `fb4729b` (V2 baseline checkpoint `3728a18`)
 
-## Pages
+## V2 pages
 | File | Purpose |
 |---|---|
-| `index.html` | Homepage: hero, 13 audited features, offline-first comparison, screenshots, appreciation for Azwan Zainal / MBB (with non-endorsement note), official MBB links, safety notice |
-| `guide.html` | **Guide Centre**: 12 tutorial cards + local search (tutorials + FAQ) |
-| `guide-01.html` … `guide-12.html` | Step-by-step tutorials with real screenshots (tap to zoom), troubleshooting, Previous/Next, Back to Guide Centre |
-| `support.html` | Support: search, categorised FAQ (10 categories, 35 items) with tutorial links, bug-report template, contact placeholder |
-| `privacy.html` | Privacy Policy v1.1 audited against the Build 43 source (local data, optional AI/Telegram/Health, backup, activation, website logs) |
-| `styles.css`, `script.js`, `site-config.js` | Styling, language toggle + mobile nav + local search + image lightbox, config |
-| `search-index.js` | Generated local search index (53 entries: tutorials, FAQs, pages) |
-| `assets/` | Logo + 15 WebP screenshots/graphics copied from approved app captures |
+| `index.html` | **V2 homepage**: 7 sections matching the approved mockup — minimal header, cinematic hero (4 time-of-day scenes + 2 overlapping phones), asymmetric Bento (Food Scanner, tall Tanya MBB lavender chat card, wide Temani Saya scenic, Diari, Perjalanan, Aktiviti & Tidur) + “Terokai semua ciri”, product showcase (Diary + Temani phones), navy privacy section, 3 tutorial cards, scenic MBB appreciation + community links, navy footer. |
+| `features.html` | All **13 audited features** + full offline-first comparison table, API/third-party notes (moved off the homepage to keep it visual). Anchor `#offline` preserved there; `index.html#offline` remains a valid anchor to the privacy section. |
+| `guide.html`, `guide-01.html` … `guide-12.html` | Guide Centre (search) and 12 bilingual step-by-step tutorials (84 steps, 31 troubleshooting Q&A); inherit the V2 identity/header/footer. |
+| `support.html` | 35 FAQs in 10 categories, local search, bug-report template, support e-mail `razman.zainal@gmail.com`. |
+| `privacy.html` | Privacy Policy v1.1 audited against Build 43; V2 identity/header/footer. |
+| `styles.css` | Legacy base + guide/support components (still loaded first). |
+| `styles-v2.css` | **V2 design system**: colour/typography/spacing/radius/motion tokens, header, hero, phone frame, Bento, showcase, privacy, tutorials, appreciation, footer, responsive rules, reduced-motion/print, secondary-page overrides. |
+| `script.js` | BM/EN toggle (persisted), mobile nav, local search, lightbox zoom, e-mail/draft wiring, **dynamic time-based hero scenes** (05–10:59 morning, 11–16:59 daytime, 17–19:59 evening, 20–04:59 night; re-checked every 60s; `?scene=morning|daytime|evening|night` QA override), gentle scroll reveal (hidden only when JS active; reduced-motion aware). |
+| `assets/fonts/` | Self-hosted Plus Jakarta Sans variable Latin woff2 (~27 KB) + OFL license. |
+| `assets/scenes/` | `sunrise/daytime/sunset/night.webp` from the app's approved scenic backgrounds; `temani.webp` (forest visualisation), `showcase.webp` (morning visualisation). |
+| `assets/screenshots2/` | Real app captures with synthetic demo records: `today_demo.webp`, `diary_demo.webp`, `journey_demo.webp`, `diary_mini.webp`, `journey_mini.webp`; licensed food photo `nasi_lemak.webp` (Wikimedia Commons CC0, see Asset Inventory); plus `assets/screenshots/` V1 set. |
+| `assets/logo-96.png` | Optimised logo used for header/footer/favicon (replaces 263 KB source PNG). |
 
 ## Generator
 Guide pages, Guide Centre, support page and the search index are generated from
-`tool/website/content.py` + `tool/website/build_site.py` (in the Flutter project root):
+`tool/website/content.py` + `tool/website/build_site.py` (in the Flutter project root). `index.html`, `features.html`, `privacy.html`, `styles-v2.css`, `script.js` and `site-config.js` are hand-maintained:
 
 ```bash
 python3 tool/website/build_site.py
