@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GUIDE 01 — Bermula dengan MBB Companion | MBB Companion</title>
   <meta name="description" content="Panduan pertama: pasang app, lengkapkan onboarding, pilih Tahap MBB, tetapan asas dan kenali 5 tab utama.">
-  <meta name="theme-color" content="#3b63e0">
-  <link rel="icon" type="image/png" href="assets/logo_mark.png">
+  <meta name="theme-color" content="#102237">
+  <link rel="icon" type="image/png" href="assets/logo-96.png">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles-v2.css?v=1">
 </head>
 <body>
   <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
@@ -15,17 +17,17 @@
     <span data-lang="ms"><strong>DRAF untuk semakan pemilik</strong> — ganti e-mel sokongan dan buang bar ini sebelum menerbitkan.</span>
     <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
   </div>
-  <header class="site-header">
+  <header class="site-header v2-header">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="MBB Companion">
-        <img src="assets/logo_mark.png" alt="" width="38" height="38">
+        <img src="assets/logo-96.png" alt="" width="38" height="38">
         <span>MBB Companion</span>
       </a>
       <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
         <span aria-hidden="true">☰</span><span data-lang="ms">Menu</span><span data-lang="en">Menu</span>
       </button>
       <nav class="nav" id="site-nav" aria-label="Navigasi utama / Main navigation">
-        <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a><a href="index.html#ciri"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="index.html#offline"><span data-lang="ms">Luar Talian</span><span data-lang="en">Offline-first</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
+        <a href="features.html"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a><a href="guide.html" aria-current="page"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a><a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a><a href="privacy.html"><span data-lang="ms">Privasi</span><span data-lang="en">Privacy</span></a>
         <button class="lang-btn" id="lang-toggle" type="button">English</button>
       </nav>
     </div>
@@ -138,25 +140,34 @@
 
   </main>
 
-  <footer>
-    <div class="wrap">
-      <div class="footer-grid">
+  <footer class="v2-footer">
+    <div class="v2-container">
+      <div class="v2-footer-grid">
         <div>
-          <a class="brand" href="index.html" style="margin-bottom:8px"><img src="assets/logo_mark.png" alt="" width="38" height="38"><span>MBB Companion</span></a>
-          <div class="small">
-            <span data-lang="ms">Teman pemerhatian kendiri untuk komuniti Makan Bagi Betul. Bukan peranti perubatan dan bukan perkhidmatan kecemasan.</span>
-            <span data-lang="en">A self-observation companion for the Makan Bagi Betul community. Not a medical device and not an emergency service.</span>
+          <a class="v2-footer-brand" href="index.html">
+            <img src="assets/logo-96.png" alt="" width="44" height="44">
+            <span class="v2-footer-brand-inner"><strong>MBB Companion</strong><em>Kembali menikmati kehidupan.</em></span>
+          </a>
+          <p class="v2-footer-desc"><span data-lang="ms">Teman perjalanan gaya hidup dan kesejahteraan untuk komuniti Makan Bagi Betul. Percuma, luar talian dan tiada akaun.</span><span data-lang="en">A lifestyle and wellbeing companion for the Makan Bagi Betul community. Free, offline-first and no account.</span></p>
+          <a class="v2-footer-email js-email" href="#"></a>
+        </div>
+        <div class="v2-footer-col">
+          <h2><span data-lang="ms">Pautan</span><span data-lang="en">Links</span></h2>
+          <div class="v2-footer-links">
+            <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
+            <a href="features.html"><span data-lang="ms">Ciri-ciri</span><span data-lang="en">Features</span></a>
+            <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
+            <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
+            <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
+            <a href="https://www.mbbshop.com.my/shop/" target="_blank" rel="noopener noreferrer">MBB Shop ↗</a>
+            <a href="https://www.tiktok.com/@hawfiplusmbb" target="_blank" rel="noopener noreferrer">MBB TikTok ↗</a>
+            <a href="https://linktr.ee/MakanBagiBetul" target="_blank" rel="noopener noreferrer">MBB Linktree ↗</a>
           </div>
         </div>
-        <div class="footer-links">
-          <a href="index.html"><span data-lang="ms">Utama</span><span data-lang="en">Home</span></a>
-          <a href="guide.html"><span data-lang="ms">Panduan</span><span data-lang="en">Guide</span></a>
-          <a href="support.html"><span data-lang="ms">Sokongan</span><span data-lang="en">Support</span></a>
-          <a href="privacy.html"><span data-lang="ms">Dasar Privasi</span><span data-lang="en">Privacy Policy</span></a>
-          <a class="js-email" href="#"></a>
-        </div>
       </div>
-      <p class="small" style="margin-top:20px">© 2026 MBB Companion · <span data-lang="ms">Dibangunkan untuk komuniti MBB. Bukan laman rasmi MBB kecuali dinyatakan.</span><span data-lang="en">Built for the MBB community. Not an official MBB site unless stated.</span></p>
+      <div class="v2-footer-legal">
+        <p><span data-lang="ms">© 2026 MBB Companion · Inisiatif komuniti bebas. Bukan aplikasi rasmi MBB dan tidak menyiratkan pengesahan. Bukan peranti perubatan dan bukan perkhidmatan kecemasan — dalam kecemasan, hubungi <strong>999</strong>.</span><span data-lang="en">© 2026 MBB Companion · Independent community initiative. Not an official MBB app and implies no endorsement. Not a medical device or emergency service — in an emergency, call <strong>999</strong>.</span></p>
+      </div>
     </div>
   </footer>
 
@@ -168,7 +179,7 @@
     </div>
   </dialog>
 
-  <script src="site-config.js?v=3"></script>
-  <script src="script.js?v=3"></script>
+  <script src="site-config.js?v=4"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

@@ -544,7 +544,7 @@ window.MBB_SEARCH_INDEX = [
    "ms": "Ciri teras (Hari Ini, rekod makanan manual, simptom, tidur, aktiviti, diari, perjalanan, latihan pernafasan/grounding, backup/restore) berfungsi secara setempat tanpa internet. Cir",
    "en": "Core features (Today, manual food logging, symptoms, sleep, activity, diary, journey, breathing/grounding exercises, backup/restore) work locally without internet. AI features (Tan"
   },
-  "keywords": "faq Adakah app berfungsi tanpa internet? Does the app work without internet? Penyelesaian Masalah index.html#offline"
+  "keywords": "faq Adakah app berfungsi tanpa internet? Does the app work without internet? Penyelesaian Masalah features.html#offline"
  },
  {
   "type": "faq",
@@ -626,7 +626,20 @@ window.MBB_SEARCH_INDEX = [
  },
  {
   "type": "page",
-  "url": "index.html#offline",
+  "url": "features.html",
+  "title": {
+   "ms": "Ciri-ciri aplikasi & luar talian",
+   "en": "App features & offline-first"
+  },
+  "summary": {
+   "ms": "13 ciri disemak dengan kod, perbandingan luar talian vs dalam talian, Gemini API, Telegram, katalog.",
+   "en": "13 features checked against source, offline vs online comparison, Gemini API, Telegram, catalogue."
+  },
+  "keywords": ""
+ },
+ {
+  "type": "page",
+  "url": "features.html#offline",
   "title": {
    "ms": "Falsafah luar talian",
    "en": "Offline-first philosophy"

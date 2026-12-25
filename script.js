@@ -1,6 +1,7 @@
 /* MBB Companion public site — progressive enhancement only (no dependencies). */
 (function () {
   var root = document.documentElement;
+  root.classList.add('js');
   var cfg = window.MBB_SITE || {};
   var STORAGE_KEY = 'mbb-site-lang';
 
@@ -15,7 +16,7 @@
     var btn = document.getElementById('lang-toggle');
     if (btn) {
       btn.textContent = l === 'ms' ? 'English' : 'Bahasa Melayu';
-      btn.setAttribute('aria-label', l === 'ms' ? 'Tukar ke Bahasa Inggeris' : 'Switch to Bahasa Melayu');
+      btn.setAttribute('aria-label', l === 'ms' ? 'English — tukar bahasa' : 'Bahasa Melayu — tukar bahasa');
     }
     // Mobile menu button label
     var menu = document.getElementById('nav-toggle');
@@ -184,5 +185,56 @@
     dialog.addEventListener('click', function (ev) {
       if (ev.target === dialog) dialog.close();
     });
+  }
+
+  // ---- Dynamic scenic hero scenes (visitor local time, no network) --------
+  var heroScenes = Array.prototype.slice.call(document.querySelectorAll('.v2-hero .scene'));
+  if (heroScenes.length) {
+    var sceneParam = (new URLSearchParams(location.search).get('scene') || '').toLowerCase();
+    var validScenes = ['morning', 'daytime', 'evening', 'night'];
+    function sceneForHour(h) {
+      if (h >= 5 && h < 11) return 'morning';
+      if (h >= 11 && h < 17) return 'daytime';
+      if (h >= 17 && h < 20) return 'evening';
+      return 'night';
+    }
+    var currentScene = null;
+    var heroEl = document.querySelector('.v2-hero');
+    function applyScene(force) {
+      var s = validScenes.indexOf(sceneParam) !== -1 ? sceneParam : sceneForHour(new Date().getHours());
+      if (!force && s === currentScene) return;
+      currentScene = s;
+      heroScenes.forEach(function (img) {
+        var on = img.getAttribute('data-scene') === s;
+        if (on && !img.getAttribute('src')) {
+          var lazy = img.getAttribute('data-src');
+          if (lazy) img.setAttribute('src', lazy);
+        }
+        img.classList.toggle('is-active', on);
+      });
+      if (heroEl) heroEl.setAttribute('data-period', s);
+    }
+    applyScene(true);
+    // Re-check once a minute so the scene changes when the period changes.
+    setInterval(function () { applyScene(false); }, 60000);
+  }
+
+  // ---- Gentle scroll reveal (content is visible without JS) ---------------
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.v2-reveal'));
+  if (revealEls.length) {
+    var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            en.target.classList.add('is-visible');
+            io.unobserve(en.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+      revealEls.forEach(function (el) { io.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+    }
   }
 })();
