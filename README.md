@@ -18,7 +18,7 @@ Public static website for **MBB Companion**. **V2 (25 Dec 2026):** premium visua
 | `script.js` | BM/EN toggle (persisted), mobile nav, local search, lightbox zoom, e-mail/draft wiring, **dynamic time-based hero scenes** (05–10:59 morning, 11–16:59 daytime, 17–19:59 evening, 20–04:59 night; re-checked every 60s; `?scene=morning|daytime|evening|night` QA override), gentle scroll reveal (hidden only when JS active; reduced-motion aware). |
 | `assets/fonts/` | Self-hosted Plus Jakarta Sans variable Latin woff2 (~27 KB) + OFL license. |
 | `assets/scenes/` | `sunrise/daytime/sunset/night.webp` from the app's approved scenic backgrounds; `temani.webp` (forest visualisation), `showcase.webp` (morning visualisation). |
-| `assets/screenshots2/` | Real app captures with synthetic demo records: `today_demo.webp`, `diary_demo.webp`, `journey_demo.webp`, `diary_mini.webp`, `journey_mini.webp`; licensed food photo `nasi_lemak.webp` (Wikimedia Commons CC0, see Asset Inventory); plus `assets/screenshots/` V1 set. |
+| `assets/screenshots2/` | **Owner-provided dark-theme captures (26 Dec 2026):** `today_dark.webp` (Hari Ini), `food_dark.webp` (Makanan), `diary_dark.webp` (Diari Harian), `tanya_dark.webp` (Tanya MBB), `meal_card.webp` (4:5 meal share card). Existing: `journey_demo.webp`, `journey_mini.webp`, `diary_mini.webp`, `diary_card.webp`, `journey_card.webp`; licensed food photo `nasi_lemak.webp` (Wikimedia Commons CC0, see Asset Inventory); plus `assets/screenshots/` set (V1 + guide screenshots; `today.webp`, `food.webp` and `ask.webp` were refreshed on 26 Dec 2026 with the same dark-theme captures). |
 | `assets/logo-96.png` | Optimised logo used for header/footer/favicon (replaces 263 KB source PNG). |
 
 ## Generator
@@ -29,6 +29,23 @@ Guide pages, Guide Centre, support page and the search index are generated from
 python3 tool/website/build_site.py
 ```
 Edit `tool/website/content.py` for tutorial/FAQ text and rerun. `index.html` and `privacy.html` are hand-maintained.
+
+## Screenshot update — 26 December 2026 (owner-provided dark theme)
+
+The owner supplied five new dark-theme app captures; they replace the older light-theme homepage screenshots:
+
+| Owner image | Web asset | Used on |
+|---|---|---|
+| Hari Ini (`Hai, Razman Zainal`, Advanced) | `assets/screenshots2/today_dark.webp` (589×1280) | Homepage hero left phone — also replaces `assets/screenshots/today.webp` (guide-02, guide-08) |
+| Makanan (762 kcal, Nasi Kandar, lactose warning) | `assets/screenshots2/food_dark.webp` (589×1280) | Homepage hero right phone + AI Food Scanner mini phone — also replaces `assets/screenshots/food.webp` (guide-03, guide-10) |
+| Meal share card (4:5, `Nasi Kandar 762 kcal`) | `assets/screenshots2/meal_card.webp` (1024×1280) | New floating `.v2-share-card` in the product showcase |
+| Diari Harian (timeline, meal photo, intolerance/symptom-trigger flags) | `assets/screenshots2/diary_dark.webp` (589×1280) | Homepage Diari Harian bento card + product showcase back phone |
+| Tanya MBB (chat with `Rujukan MBB` citations) | `assets/screenshots2/tanya_dark.webp` (589×1280) | Product showcase front phone — also replaces `assets/screenshots/ask.webp` (guide-04) |
+
+- Old `today_demo.webp` and `diary_demo.webp` were removed (no longer referenced). Homepage no longer uses `assets/screenshots/temani_chat.webp` (still used by guide-09).
+- `styles-v2.css?v=2` adds the responsive `.v2-share-card` layout (desktop ≥1121 px, 1120/980/720 breakpoints).
+- Original owner JPEGs + WebP conversion sources are archived outside the deployed site at `docs/website/v2/owner-update-20261226/`.
+- Update report/QA: `docs/website/v2/MBB_WEBSITE_V2_SCREENSHOT_UPDATE_20261226.md`.
 
 ## Support e-mail & draft state (updated 25 December 2026)
 `site-config.js` now contains the **owner-verified support e-mail**:
