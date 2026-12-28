@@ -8,8 +8,8 @@ Public static website for **MBB Companion**. **V2 (25 Dec 2026):** premium visua
 ## V2 pages
 | File | Purpose |
 |---|---|
-| `index.html` | **V2 homepage**: 7 sections matching the approved mockup — minimal header, cinematic hero (4 time-of-day scenes + 2 overlapping phones), asymmetric Bento (Food Scanner, tall Tanya MBB lavender chat card, wide Temani Saya scenic, Diari, Perjalanan, Aktiviti & Tidur) + “Terokai semua ciri”, product showcase (Diary + Temani phones), navy privacy section, 3 tutorial cards, scenic MBB appreciation + community links, navy footer. |
-| `features.html` | All **13 audited features** + full offline-first comparison table, API/third-party notes (moved off the homepage to keep it visual). Anchor `#offline` preserved there; `index.html#offline` remains a valid anchor to the privacy section. |
+| `index.html` | **V2 homepage**: 7 sections matching the approved mockup — minimal header, cinematic hero (4 time-of-day scenes + 2 overlapping phones), asymmetric Bento (Food Scanner, tall Tanya MBB lavender chat card, wide Temani Saya scenic, Diari, Perjalanan, Aktiviti & Tidur, **Resipi MBB**, **Senarai Beli-belah**) + “Terokai semua ciri”, product showcase (Diary + Temani phones), navy privacy section, 3 tutorial cards, scenic MBB appreciation + community links, navy footer. |
+| `features.html` | All **15 audited features** (Build 52) + full offline-first comparison table, API/third-party notes (moved off the homepage to keep it visual). New: `#resipi` (Resipi MBB) and `#shopping-list` (Senarai Beli-belah) cards with screenshots. Anchor `#offline` preserved there; `index.html#offline` remains a valid anchor to the privacy section. |
 | `guide.html`, `guide-01.html` … `guide-12.html` | Guide Centre (search) and 12 bilingual step-by-step tutorials (84 steps, 31 troubleshooting Q&A); inherit the V2 identity/header/footer. |
 | `support.html` | 35 FAQs in 10 categories, local search, bug-report template, support e-mail `razman.zainal@gmail.com`. |
 | `privacy.html` | Privacy Policy v1.1 audited against Build 43; V2 identity/header/footer. |
@@ -46,6 +46,24 @@ The owner supplied five new dark-theme app captures; they replace the older ligh
 - `styles-v2.css?v=2` adds the responsive `.v2-share-card` layout (desktop ≥1121 px, 1120/980/720 breakpoints).
 - Original owner JPEGs + WebP conversion sources are archived outside the deployed site at `docs/website/v2/owner-update-20261226/`.
 - Update report/QA: `docs/website/v2/MBB_WEBSITE_V2_SCREENSHOT_UPDATE_20261226.md`.
+
+## Screenshot & feature update — 28 December 2026 (Resipi MBB + Senarai Beli-belah)
+
+New dark-theme captures taken from the real app on a fresh iPhone 17e / iOS 27.0 simulator (BM locale, Build 52 code + hidden add-to-cart buttons), 589×1280 WebP:
+
+| Web asset | Screen | Used on |
+|---|---|---|
+| `assets/screenshots2/recipes_dark.webp` | Resipi MBB list (photo cards, kcal/serving, search/category) | Archive + available for future use |
+| `assets/screenshots2/recipe_detail_dark.webp` | Resipi MBB detail (hero photo, estimated nutrition, ingredients, “Log ke Makanan · 253 kcal” CTA) | Homepage “Resipi MBB” Bento card + Features #14 |
+| `assets/screenshots2/recipe_log_dark.webp` | Log ke Makanan sheet (meal time + ½/1/2 servings) | Archive + available for future use |
+| `assets/screenshots2/shopping_add_dark.webp` | Senarai Beli-belah — add item sheet (name, quantity, note) | Features #15 |
+| `assets/screenshots2/shopping_list_dark.webp` | Senarai Beli-belah list (tick, quantity, notes, Salin / Kongsi senarai) | Homepage “Senarai Beli-belah” Bento card |
+
+- `index.html`: Bento row 4 adds **Resipi MBB** and **Senarai Beli-belah** cards (links to `features.html#resipi` / `#shopping-list`); meta description updated.
+- `features.html`: now **15 features** (Build 52) — new #14 Resipi MBB (11 offline photo recipes → Log ke Makanan) and #15 Senarai Beli-belah (private offline checklist, copy/share text; not a cart/order); #11 Produk MBB updated with bundled offline snapshot (25 products with photos) and explicit “no in-app cart/order/payment”; offline comparison table updated.
+- `styles-v2.css?v=3`: `.v2-recipes` / `.v2-shopping` Bento cards, `.feature-shot` screenshots, responsive rules (desktop 2-up row 4; tablet 2-up half row; mobile full card with small phone shot). Cache-busting bumped to `v=3` on all pages.
+- Original OS screenshots (1170×2532) archived outside the deployed site at `docs/website/v2/owner-update-20261228/`.
+- Note: the in-app “Tambah ke Senarai Beli-belah” buttons on product cards/detail were hidden per owner request (to avoid any “add to cart” impression); the shopping list is a manual private checklist reachable from Tetapan → Senarai Beli-belah and the Products AppBar checklist icon.
 
 ## Support e-mail & draft state (updated 25 December 2026)
 `site-config.js` now contains the **owner-verified support e-mail**:

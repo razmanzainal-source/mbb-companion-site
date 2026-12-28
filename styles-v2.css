@@ -309,7 +309,7 @@ img { height: auto; }
 .v2-bento {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
-  grid-template-rows: auto auto auto;
+  grid-template-rows: auto auto auto auto;
   gap: 20px;
 }
 .v2-bento-card {
@@ -422,6 +422,10 @@ img { height: auto; }
   box-shadow: 0 8px 18px rgba(22, 70, 64, 0.12);
 }
 .v2-activity .v2-card-art svg { width: 23px; height: 23px; }
+.v2-recipes { grid-column: 1 / 7; grid-row: 4; background: #F7EFE2; padding-right: 33%; }
+.v2-shopping { grid-column: 7 / 13; grid-row: 4; background: #E8F1FF; padding-right: 33%; }
+.v2-recipes .v2-card-shot, .v2-shopping .v2-card-shot { width: 31%; max-width: 124px; }
+.v2-shopping .v2-card-shot { transform: translateY(-50%) rotate(-1.4deg); }
 .v2-bento-more { margin-top: 26px; display: flex; justify-content: center; }
 
 /* --------------------------------------------------------------------------
@@ -637,6 +641,7 @@ body:not(.v2-home) {
   .v2-food .v2-mini-phone { width: 138px; right: 5%; }
   .v2-tanya { padding: 28px 24px 24px; }
   .v2-small { padding: 22px; padding-right: 39%; }
+  .v2-recipes, .v2-shopping { padding-right: 31%; }
   .v2-card-shot { width: 42%; }
   .v2-showcase-phones { height: 500px; }
   .v2-showcase-phones .v2-phone-back { width: 204px; left: 0; }
@@ -659,6 +664,7 @@ body:not(.v2-home) {
   .v2-small .v2-card-shot { display: none; }
   .v2-small .v2-card-art { display: none; }
   .v2-journey, .v2-diary, .v2-activity { grid-column: span 2; }
+  .v2-recipes, .v2-shopping { grid-column: span 3; }
   .v2-showcase-inner { grid-template-columns: minmax(0, 1fr); gap: 26px; }
   .v2-showcase-phones { height: 460px; max-width: 470px; width: 100%; margin-inline: auto; }
   .v2-showcase-phones .v2-phone-back { width: 194px; left: 10%; }
@@ -705,6 +711,8 @@ body:not(.v2-home) {
   .v2-diary, .v2-journey { grid-column: span 1; padding-right: 20px; }
   .v2-diary .v2-card-shot, .v2-journey .v2-card-shot { display: none; }
   .v2-activity { grid-column: span 2; min-height: 164px; padding-right: 84px; }
+  .v2-recipes, .v2-shopping { grid-column: span 2; min-height: 196px; padding-right: 42%; }
+  .v2-recipes .v2-card-shot, .v2-shopping .v2-card-shot { display: block; width: 40%; max-width: 112px; right: -10px; }
   .v2-activity .v2-card-art { display: flex; flex-direction: column; right: 16px; gap: 8px; }
   .v2-activity .v2-card-art span { width: 44px; height: 44px; }
   .v2-privacy-actions .v2-btn { flex: 1 1 auto; }
@@ -757,3 +765,6 @@ body:not(.v2-home) .feature .card-title { font-family: var(--font-display); font
 body:not(.v2-home) .feature p { color: var(--muted); }
 body:not(.v2-home) .feature .tag { align-self: flex-start; }
 body:not(.v2-home) .offline-band { border-radius: var(--radius-lg); }
+
+/* Feature page screenshots (Dec 2026) */
+.feature-shot { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid rgba(17, 29, 53, 0.08); box-shadow: 0 10px 24px rgba(17, 29, 53, 0.10); margin: 4px 0 6px; background: #0b1220; }
