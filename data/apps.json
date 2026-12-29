@@ -1,0 +1,28 @@
+{
+  "site": {
+    "owner": "Razman Zainal",
+    "repo": "razmanzainal-source/mbb-companion-site",
+    "title": "MBB Companion",
+    "url": "https://mbb-companion.pages.dev"
+  },
+  "apps": [
+    {
+      "slug": "mbb-companion",
+      "name": "MBB Companion",
+      "tagline": "Kembali menikmati kehidupan",
+      "description": "Teman perjalanan gaya hidup dan kesejahteraan percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB) — resipi MBB bergambar, senarai beli-belah, diari, Tanya MBB dan Temani Saya.",
+      "icon": "assets/logo-96.png",
+      "shots": [
+        "assets/screenshots2/today_dark.webp",
+        "assets/screenshots2/food_dark.webp",
+        "assets/screenshots2/tanya_dark.webp"
+      ],
+      "category": "kesihatan",
+      "tags": ["Kesihatan", "MBB", "Luar talian"],
+      "version": "0.4.7",
+      "web": null,
+      "apk": null,
+      "ios": null
+    }
+  ]
+}
