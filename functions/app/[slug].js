@@ -33,6 +33,7 @@ export async function onRequestGet({ params, request, env }) {
   const pageUrl = `${origin}/app/${encodeURIComponent(slug)}`;
   const image = `${origin}/assets/og/mbb-companion.png`;
   html = html
+    .replace(/<head>/, `<head>\n<base href="/">`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
     .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(description)}">`)
     .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(title)}">`)

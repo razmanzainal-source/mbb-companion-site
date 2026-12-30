@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MBB Companion — Kembali menikmati kehidupan</title>
-  <meta name="description" content="MBB Companion: teman perjalanan gaya hidup dan kesejahteraan percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB) — resipi MBB bergambar, Jurnal Toleransi Makanan, diari, Tanya MBB dan Temani Saya.">
+  <meta name="description" content="MBB Companion: teman perjalanan gaya hidup dan kesejahteraan percuma, rekod setempat dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB) — resipi MBB bergambar, Jurnal Toleransi Makanan, diari, Tanya MBB dan Temani Saya.">
   <meta name="theme-color" content="#102237">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="MBB Companion">
   <meta property="og:title" content="MBB Companion — Kembali menikmati kehidupan">
-  <meta property="og:description" content="Teman perjalanan gaya hidup dan kesejahteraan percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
+  <meta property="og:description" content="Teman perjalanan gaya hidup dan kesejahteraan percuma, rekod setempat dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
   <meta property="og:url" content="https://mbb-companion.pages.dev/">
   <meta property="og:image" content="https://mbb-companion.pages.dev/assets/og/mbb-companion.png">
   <meta property="og:image:width" content="1200">
@@ -17,12 +17,13 @@
   <meta property="og:image:alt" content="MBB Companion — Kembali menikmati kehidupan">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MBB Companion — Kembali menikmati kehidupan">
-  <meta name="twitter:description" content="Teman perjalanan gaya hidup dan kesejahteraan percuma, luar talian dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
+  <meta name="twitter:description" content="Teman perjalanan gaya hidup dan kesejahteraan percuma, rekod setempat dan tanpa akaun untuk komuniti Makan Bagi Betul (MBB).">
   <meta name="twitter:image" content="https://mbb-companion.pages.dev/assets/og/mbb-companion.png">
   <link rel="icon" type="image/png" href="assets/logo-96.png">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=3">
-  <link rel="stylesheet" href="styles-v2.css?v=4">
+  <link rel="stylesheet" href="styles-v2.css?v=5">
+  <link rel="stylesheet" href="styles-home-v3.css?v=1">
 </head>
 <body class="v2-home">
   <a class="skip-link" href="#main"><span data-lang="ms">Langkau ke kandungan</span><span data-lang="en">Skip to content</span></a>
@@ -31,7 +32,7 @@
     <span data-lang="en"><strong>DRAFT for owner review</strong> — replace the support e-mail and remove this bar before publishing.</span>
   </div>
 
-  <!-- ================= SECTION 01 — MINIMAL NAVIGATION HEADER ================= -->
+  <!-- ================= HEADER ================= -->
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="index.html" aria-label="MBB Companion">
@@ -52,7 +53,7 @@
   </header>
 
   <main id="main">
-    <!-- ================= SECTION 02 — CINEMATIC HERO ================= -->
+    <!-- ================= HERO ================= -->
     <section class="v2-hero" id="kenali" aria-labelledby="hero-title">
       <div class="v2-hero-bg" aria-hidden="true">
         <img class="scene is-active" data-scene="morning" src="assets/scenes/sunrise.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
@@ -80,33 +81,28 @@
           </div>
           <p class="v2-hero-meta">
             <span data-lang="ms">Percuma</span><span data-lang="en">Free</span><span class="dot">·</span>
-            <span>Offline-first</span><span class="dot">·</span>
+            <span data-lang="ms">Luar talian untuk rekod harian</span><span data-lang="en">Offline-first daily records</span><span class="dot">·</span>
             <span data-lang="ms">Tiada akaun</span><span data-lang="en">No account</span>
           </p>
           <p class="v2-hero-coming">
             <span class="spark" aria-hidden="true">✦</span>
-            <span data-lang="ms">Akan datang di App Store &amp; Google Play.</span>
-            <span data-lang="en">Coming soon to the App Store &amp; Google Play.</span>
+            <span data-lang="ms">Akan datang di App Store &amp; Google Play · Dalam pengujian.</span>
+            <span data-lang="en">Coming soon to the App Store &amp; Google Play · In testing.</span>
           </p>
         </div>
 
-        <div class="v2-hero-phones" aria-label="Contoh paparan aplikasi MBB Companion / MBB Companion app screens">
-          <div class="v2-phone v2-phone-left">
-            <img src="assets/screenshots2/today_premium_dark.webp" width="589" height="1280" alt="Skrin Hari Ini MBB Companion tema gelap dengan rekod contoh / MBB Companion dark-theme Today screen with demo records">
+        <div class="v2-hero-phones" aria-label="Contoh paparan aplikasi MBB Companion: tema cerah dan tema gelap / MBB Companion app screens: light and dark themes">
+          <div class="v2-phone v2-phone-left v2-phone-light">
+            <img src="assets/gallery/today_light.webp" width="589" height="1280" fetchpriority="high" decoding="async" alt="Skrin Hari Ini MBB Companion tema cerah dengan rekod demonstrasi / MBB Companion light-theme Today screen with demo records">
           </div>
-          <div class="v2-phone v2-phone-right">
-            <img src="assets/screenshots2/food_dark.webp" width="589" height="1280" alt="Skrin Makanan MBB Companion tema gelap / MBB Companion dark-theme Food screen">
+          <div class="v2-phone v2-phone-right v2-phone-dark">
+            <img src="assets/gallery/food_dark.webp" width="589" height="1280" decoding="async" alt="Skrin Makanan MBB Companion tema gelap dengan anggaran kalori demonstrasi / MBB Companion dark-theme Food screen with demo calorie estimates">
           </div>
         </div>
       </div>
-
-      <p class="v2-hero-status">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 3h6M10 3v5.5L5.5 17a2.5 2.5 0 0 0 2.2 3.5h8.6a2.5 2.5 0 0 0 2.2-3.5L14 8.5V3"/><path d="M7.5 14h9"/></svg>
-        <span data-lang="ms">Akan datang · Dalam peringkat pengujian</span><span data-lang="en">Coming soon · In testing</span>
-      </p>
     </section>
 
-    <!-- ================= SECTION 03 — ASYMMETRIC BENTO GRID ================= -->
+    <!-- ================= BENTO FEATURES ================= -->
     <section class="v2-section" id="ciri">
       <div class="v2-container">
         <div class="v2-section-head">
@@ -116,55 +112,93 @@
         <div class="v2-bento">
           <!-- AI Food Scanner -->
           <a class="v2-bento-card v2-food v2-reveal" href="guide-03.html">
-            <img class="v2-food-photo" src="assets/screenshots2/nasi_lemak.webp" width="930" height="840" loading="lazy" alt="">
-            <h3>AI Food Scanner</h3>
-            <p data-lang="ms">Imbas gambar makanan dan fahami anggaran nutrien serta panduan pemakanan MBB.</p>
-            <p data-lang="en">Scan a meal photo to understand estimated nutrients and MBB nutrition guidance.</p>
-            <span class="v2-card-cta"><span data-lang="ms">Lihat panduan</span><span data-lang="en">View guide</span></span>
-            <span class="v2-mini-phone"><img src="assets/screenshots2/food_dark.webp" width="589" height="1280" loading="lazy" alt="Skrin Makanan dalam aplikasi, tema gelap / Food screen in the app, dark theme"></span>
+            <div class="v2-food-copy">
+              <h3>AI Food Scanner</h3>
+              <p data-lang="ms">Imbas gambar makanan untuk anggaran nutrien dan panduan pendidikan MBB.</p>
+              <p data-lang="en">Scan a meal photo for estimated nutrients and MBB educational guidance.</p>
+              <ul class="v2-food-points">
+                <li><span data-lang="ms">Anggaran kalori &amp; makronutrien</span><span data-lang="en">Calorie &amp; macro estimates</span></li>
+                <li><span data-lang="ms">Panduan pendidikan MBB</span><span data-lang="en">MBB educational guidance</span></li>
+                <li><span data-lang="ms">Amaran berdasarkan profil makanan anda</span><span data-lang="en">Warnings based on your food profile</span></li>
+              </ul>
+              <p class="v2-card-note">
+                <span data-lang="ms">Anggaran AI — bukan ukuran makmal dan bukan jaminan keselamatan makanan.</span>
+                <span data-lang="en">AI estimates — not a lab measurement and not a guarantee of food safety.</span>
+              </p>
+              <span class="v2-card-cta"><span data-lang="ms">Lihat panduan</span><span data-lang="en">View guide</span></span>
+            </div>
+            <div class="v2-food-visual">
+              <img class="v2-food-photo" src="assets/photos/malaysian_dish-1200.webp" srcset="assets/photos/malaysian_dish-640.webp 640w, assets/photos/malaysian_dish-1200.webp 1200w" sizes="(max-width: 720px) 100vw, 42vw" width="1200" height="896" loading="lazy" decoding="async" alt="Nasi campur Malaysia dengan ikan bakar, sambal dan ulam / Malaysian mixed rice with grilled fish, sambal and ulam">
+              <span class="v2-mini-phone"><img src="assets/gallery/food_dark.webp" width="589" height="1280" loading="lazy" decoding="async" alt="Skrin Makanan dengan anggaran kalori dan makronutrien / Food screen with estimated calories and macronutrients"></span>
+            </div>
           </a>
 
-          <!-- Tanya MBB (tall lavender chat card) -->
-          <a class="v2-bento-card v2-tanya v2-reveal" href="guide-04.html">
+          <!-- Tanya MBB interactive demo -->
+          <div class="v2-bento-card v2-tanya v2-reveal">
             <h3>Tanya MBB</h3>
-            <p data-lang="ms">Tanya soalan, dapatkan panduan dan teruskan perbualan.</p>
-            <p data-lang="en">Ask questions, get guidance and keep the conversation going.</p>
-            <div class="v2-chat" aria-label="Contoh paparan perbualan / Sample conversation">
-              <div class="v2-bubble v2-bubble-user">
-                <span data-lang="ms">Cadang menu ringkas untuk makan tengah hari?</span>
-                <span data-lang="en">Suggest a simple lunch idea?</span>
+            <p data-lang="ms">Tanya soalan, dapatkan panduan pendidikan MBB dan teruskan perbualan.</p>
+            <p data-lang="en">Ask questions, get MBB educational guidance and keep the conversation going.</p>
+
+            <div class="v2-demo" data-tanya-demo>
+              <p class="v2-demo-label">
+                <span data-lang="ms">Demonstrasi · contoh jawapan, tiada API langsung</span>
+                <span data-lang="en">Demo · sample reply, no live API</span>
+              </p>
+              <div class="v2-chat" id="tanya-demo-log" aria-live="polite">
+                <div class="v2-bubble v2-bubble-user">
+                  <span data-lang="ms">Apakah jenis senaman yang dibincangkan dalam MBB?</span>
+                  <span data-lang="en">What types of exercise are discussed in MBB?</span>
+                </div>
+                <div class="v2-bubble v2-bubble-ai">
+                  <span class="v2-ai-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8V3z"/></svg></span>
+                  <span class="v2-ai-answer" data-tanya-answer>
+                    <span data-lang="ms">Bahan pendidikan MBB membincangkan dua jenis senaman utama: latihan beban/rintangan untuk membina dan mengekalkan otot, dan senaman kardio seperti berjalan, berbasikal, berjoging ringan atau berenang untuk daya tahan dan stamina. Ini panduan pendidikan komuniti, bukan preskripsi peribadi.</span>
+                    <span data-lang="en">MBB educational materials discuss two main types of exercise: weight/resistance training to build and maintain muscle, and cardio such as walking, cycling, light jogging or swimming for endurance and stamina. This is community education, not a personal prescription.</span>
+                  </span>
+                </div>
               </div>
-              <div class="v2-bubble v2-bubble-ai">
-                <span class="v2-ai-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8V3z"/></svg></span>
-                <span>
-                  <span data-lang="ms">Boleh cuba nasi, protein (ayam/ikan), sayur dan sedikit lemak sihat. Sesuaikan porsi dengan keperluan anda.</span>
-                  <span data-lang="en">You could try rice, protein (chicken/fish), vegetables and a little healthy fat. Adjust portions to your needs.</span>
-                  <span class="v2-typing" aria-hidden="true"><span></span><span></span><span></span></span>
-                </span>
+              <div class="v2-demo-chips" role="group" aria-label="Contoh soalan lanjut / Follow-up examples">
+                <button type="button" class="v2-demo-chip" data-tanya-topic="cardio" aria-pressed="false"><span data-lang="ms">Latihan kardio</span><span data-lang="en">Cardio training</span></button>
+                <button type="button" class="v2-demo-chip" data-tanya-topic="strength" aria-pressed="false"><span data-lang="ms">Latihan kekuatan</span><span data-lang="en">Strength training</span></button>
+                <button type="button" class="v2-demo-chip" data-tanya-topic="start" aria-pressed="false"><span data-lang="ms">Memulakan aktiviti</span><span data-lang="en">Getting started</span></button>
               </div>
             </div>
+
             <p class="v2-tanya-note">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
-              <span data-lang="ms">Contoh paparan. Pilihan — perlu internet dan kunci Gemini API anda sendiri.</span>
-              <span data-lang="en">Sample display. Optional — needs internet and your own Gemini API key.</span>
+              <span data-lang="ms">Contoh jawapan berasaskan kandungan pendidikan MBB. Tiada data dihantar. Bukan nasihat perubatan peribadi.</span>
+              <span data-lang="en">Sample reply based on MBB educational content. No data is sent. Not personal medical advice.</span>
             </p>
-          </a>
+            <a class="v2-card-cta v2-card-link" href="guide-04.html"><span data-lang="ms">Baca panduan Tanya MBB</span><span data-lang="en">Read the Tanya MBB guide</span></a>
+          </div>
 
           <!-- Temani Saya -->
-          <a class="v2-bento-card v2-temani v2-reveal" href="guide-09.html">
-            <img class="v2-temani-scene" src="assets/scenes/temani.webp" width="1000" height="666" loading="lazy" alt="">
-            <h3>Temani Saya</h3>
-            <p data-lang="ms">Ruang sokongan ketika anda memerlukan ketenangan.</p>
-            <p data-lang="en">A supportive space when you need calm.</p>
-            <span class="v2-card-cta"><span data-lang="ms">Buka panduan</span><span data-lang="en">Open guide</span></span>
-          </a>
+          <div class="v2-bento-card v2-temani v2-reveal">
+            <img class="v2-temani-scene" src="assets/photos/temani_lake-1600.webp" srcset="assets/photos/temani_lake-800.webp 800w, assets/photos/temani_lake-1600.webp 1600w" sizes="(max-width: 720px) 100vw, 44vw" width="1600" height="1067" loading="lazy" decoding="async" alt="Tasik tenang di pergunungan dengan bangku kayu di tepi air / A quiet mountain lake with a wooden bench by the shore">
+            <div class="v2-temani-copy">
+              <h3><span data-lang="ms">Anda tidak keseorangan.</span><span data-lang="en">You are not alone.</span></h3>
+              <p data-lang="ms">Ruang tenang untuk berehat sebentar, bernafas dan bercakap apabila anda memerlukannya.</p>
+              <p data-lang="en">A quiet space to pause, breathe and talk when you need it.</p>
+              <ul class="v2-temani-list">
+                <li><span data-lang="ms">Sokongan emosi</span><span data-lang="en">Emotional support</span></li>
+                <li><span data-lang="ms">Latihan pernafasan</span><span data-lang="en">Breathing exercises</span></li>
+                <li>Grounding</li>
+                <li><span data-lang="ms">Teman berbual</span><span data-lang="en">Conversation companion</span></li>
+              </ul>
+              <p class="v2-temani-note">
+                <span data-lang="ms">Sokongan kesejahteraan — bukan rawatan atau perkhidmatan kecemasan. Dalam kecemasan, hubungi 999.</span>
+                <span data-lang="en">Wellbeing support — not treatment or an emergency service. In an emergency, call 999.</span>
+              </p>
+              <a class="v2-card-cta v2-card-link" href="guide-09.html"><span data-lang="ms">Buka Temani Saya</span><span data-lang="en">Open Temani Saya</span></a>
+            </div>
+          </div>
 
           <!-- Diari Harian -->
           <a class="v2-bento-card v2-small v2-diary v2-reveal" href="guide-08.html">
             <h3><span data-lang="ms">Diari Harian</span><span data-lang="en">Daily Diary</span></h3>
             <p data-lang="ms">Rekod makanan, simptom, tidur dan aktiviti dengan mudah.</p>
             <p data-lang="en">Easily log meals, symptoms, sleep and activity.</p>
-            <span class="v2-card-shot"><img src="assets/screenshots2/diary_dark.webp" width="589" height="1280" loading="lazy" alt="Garis masa Diari Harian tema gelap / Dark-theme Daily Diary timeline"></span>
+            <span class="v2-card-shot"><img src="assets/gallery/diary_light.webp" width="589" height="1280" loading="lazy" decoding="async" alt="Garis masa Diari Harian tema cerah dengan rekod demonstrasi / Light-theme Daily Diary timeline with demo records"></span>
           </a>
 
           <!-- Perjalanan -->
@@ -172,7 +206,7 @@
             <h3><span data-lang="ms">Perjalanan</span><span data-lang="en">Journey</span></h3>
             <p data-lang="ms">Lihat corak dan perubahan gaya hidup anda masa ke masa.</p>
             <p data-lang="en">Notice patterns and lifestyle changes over time.</p>
-            <span class="v2-card-shot"><img src="assets/screenshots2/journey_mini.webp" width="360" height="779" loading="lazy" alt="Skrin Perjalanan / Journey screen"></span>
+            <span class="v2-card-shot"><img src="assets/screenshots2/journey_mini.webp" width="360" height="779" loading="lazy" decoding="async" alt="Skrin Perjalanan dengan statistik dan kad trend / Journey screen with statistics and trend cards"></span>
           </a>
 
           <!-- Aktiviti & Tidur -->
@@ -185,16 +219,6 @@
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17v-4a2 2 0 0 1 2-2h9a3 3 0 0 1 3 3v3"/><path d="M3 17h18v2H3zM17 11V8a2 2 0 0 1 2-2h1a2 2 0 0 1 2 2v9"/><circle cx="7" cy="14" r="1.4"/></svg></span>
             </span>
           </a>
-
-          <!-- Resipi MBB -->
-          <a class="v2-bento-card v2-small v2-recipes v2-reveal" href="features.html#resipi">
-            <h3><span data-lang="ms">Resipi MBB</span><span data-lang="en">MBB Recipes</span></h3>
-            <p data-lang="ms">11 resipi komuniti bergambar — pilih, ikut langkah dan log terus ke Makanan.</p>
-            <p data-lang="en">11 photo-backed community recipes — pick one, follow the steps and log it straight to Food.</p>
-            <span class="v2-card-cta"><span data-lang="ms">Lihat resipi</span><span data-lang="en">View recipes</span></span>
-            <span class="v2-card-shot"><img src="assets/screenshots2/recipe_detail_dark.webp" width="589" height="1280" loading="lazy" alt="Skrin butiran Resipi MBB dengan gambar hidangan dan butang Log ke Makanan / MBB recipe detail screen with dish photo and Log to Food button"></span>
-          </a>
-
         </div>
 
         <div class="v2-bento-more">
@@ -203,34 +227,131 @@
       </div>
     </section>
 
-    <!-- ================= SECTION 04 — APPLICATION PRODUCT SHOWCASE ================= -->
-    <section class="v2-showcase" aria-labelledby="showcase-title">
-      <div class="v2-container v2-showcase-inner">
-        <div class="v2-showcase-phones" aria-label="Skrin Diari Harian, Tanya MBB dan kad kongsi hidangan / Daily Diary, Tanya MBB and meal share card screens">
-          <div class="v2-phone v2-phone-back">
-            <img src="assets/screenshots2/diary_dark.webp" width="589" height="1280" loading="lazy" alt="Skrin Diari Harian tema gelap dengan rekod contoh / Dark-theme Daily Diary screen with demo records">
+    <!-- ================= RESIPI MBB EDITORIAL ================= -->
+    <section class="v2-recipes-section" id="resipi" aria-labelledby="recipes-title">
+      <div class="v2-container">
+        <div class="v2-section-head row">
+          <div class="v2-recipes-headcopy">
+            <p class="v2-eyebrow"><span data-lang="ms">Dari dapur komuniti</span><span data-lang="en">From the community kitchen</span></p>
+            <h2 class="v2-h2" id="recipes-title"><span data-lang="ms">Resipi MBB</span><span data-lang="en">MBB Recipes</span></h2>
+            <p class="v2-recipes-sub">
+              <span data-lang="ms"><span data-recipe-count>Resipi komuniti bergambar</span> — pilih, ikut langkah dan log terus ke Makanan.</span>
+              <span data-lang="en"><span data-recipe-count>Photo-backed community recipes</span> — pick one, follow the steps and log it straight to Food.</span>
+            </p>
           </div>
-          <div class="v2-phone v2-phone-front">
-            <img src="assets/screenshots2/tanya_dark.webp" width="589" height="1280" loading="lazy" alt="Skrin Tanya MBB tema gelap dengan rujukan MBB / Dark-theme Tanya MBB screen with MBB references">
-          </div>
-          <span class="v2-share-card"><img src="assets/screenshots2/meal_card.webp" width="1024" height="1280" loading="lazy" alt="Kad kongsi rekod hidangan Nasi Kandar dengan anggaran kalori dan makronutrien / Share card for a Nasi Kandar meal with estimated calories and macros"></span>
+          <a class="v2-link-arrow" href="features.html#resipi"><span data-lang="ms">Terokai semua resipi</span><span data-lang="en">Explore all recipes</span> <span aria-hidden="true">→</span></a>
         </div>
-        <div class="v2-showcase-copy v2-reveal">
-          <h2 class="v2-h2" id="showcase-title"><span data-lang="ms">Kenali corak harian anda.</span><span data-lang="en">Understand your daily patterns.</span></h2>
+
+        <div class="v2-recipe-grid">
+          <figure class="v2-recipe-card v2-reveal">
+            <div class="v2-recipe-img">
+              <img src="assets/recipes/kue_teaw_goreng.webp" width="800" height="600" loading="lazy" decoding="async" alt="Kue Teaw Goreng MBB dengan sayur dan telur / MBB Fried Kuey Teow with vegetables and egg">
+            </div>
+            <figcaption>
+              <p class="v2-recipe-meta"><span data-lang="ms">Makan utama · 40 minit · 492 kcal / hidangan</span><span data-lang="en">Main · 40 min · 492 kcal / serving</span></p>
+              <h3><span data-lang="ms">Kue Teaw Goreng</span><span data-lang="en">Fried Kuey Teow</span></h3>
+              <p class="v2-recipe-tags"><span data-lang="ms">Dari beras · Masakan panas</span><span data-lang="en">Rice-based · Hot dish</span></p>
+            </figcaption>
+          </figure>
+
+          <figure class="v2-recipe-card v2-reveal">
+            <div class="v2-recipe-img">
+              <img src="assets/recipes/cekodok_bilis.webp" width="800" height="600" loading="lazy" decoding="async" alt="Cekodok Bilis MBB dengan dua sos / MBB Anchovy Fritters with two sauces">
+            </div>
+            <figcaption>
+              <p class="v2-recipe-meta"><span data-lang="ms">Kudapan · 25 minit · 186 kcal / hidangan</span><span data-lang="en">Snack · 25 min · 186 kcal / serving</span></p>
+              <h3><span data-lang="ms">Cekodok Bilis MBB</span><span data-lang="en">MBB Anchovy Fritters</span></h3>
+              <p class="v2-recipe-tags"><span data-lang="ms">Tanpa tepung · Ikan bilis</span><span data-lang="en">Flour-free · Anchovy</span></p>
+            </figcaption>
+          </figure>
+
+          <figure class="v2-recipe-card v2-reveal">
+            <div class="v2-recipe-img">
+              <img src="assets/recipes/pancake_mbb.webp" width="800" height="600" loading="lazy" decoding="async" alt="Pancake MBB dengan pisang / MBB pancakes with banana">
+            </div>
+            <figcaption>
+              <p class="v2-recipe-meta"><span data-lang="ms">Sarapan · 15 minit · 270 kcal / hidangan</span><span data-lang="en">Breakfast · 15 min · 270 kcal / serving</span></p>
+              <h3><span data-lang="ms">Pancake MBB</span><span data-lang="en">MBB Pancake</span></h3>
+              <p class="v2-recipe-tags"><span data-lang="ms">Sarapan · Sekali-sekala</span><span data-lang="en">Breakfast · Occasional treat</span></p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIGHT/DARK APP GALLERY ================= -->
+    <section class="v2-gallery-section" id="pratonton" aria-labelledby="gallery-title">
+      <div class="v2-container v2-gallery-inner">
+        <div class="v2-gallery-stage-wrap v2-reveal">
+          <div class="v2-phone v2-gallery-phone">
+            <a class="zoom v2-gallery-stage" id="gallery-stage" href="assets/gallery/today_light.webp" data-full="assets/gallery/today_light.webp" data-cap-ms="Hari Ini — tema cerah" data-cap-en="Today — light theme" aria-label="Besarkan skrin Hari Ini tema cerah / Enlarge the Today light-theme screen">
+              <img id="gallery-image" src="assets/gallery/today_light.webp" width="589" height="1280" loading="lazy" decoding="async" alt="Skrin Hari Ini MBB Companion tema cerah / MBB Companion light-theme Today screen">
+            </a>
+          </div>
+          <p class="v2-gallery-hint js-only">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg>
+            <span data-lang="ms">Tekan gambar untuk besarkan</span><span data-lang="en">Tap the image to enlarge</span>
+          </p>
+        </div>
+
+        <div class="v2-gallery-copy v2-reveal">
+          <p class="v2-eyebrow"><span data-lang="ms">Pratonton aplikasi</span><span data-lang="en">App preview</span></p>
+          <h2 class="v2-h2" id="gallery-title"><span data-lang="ms">Kenali corak harian anda.</span><span data-lang="en">Understand your daily patterns.</span></h2>
           <p data-lang="ms">Gabungkan diari, sokongan dan panduan praktikal untuk memahami kehidupan harian anda dengan lebih baik.</p>
           <p data-lang="en">Bring together a diary, support and practical guidance to better understand your everyday life.</p>
+
+          <div class="v2-theme-switch js-only" role="group" aria-label="Pilih tema paparan / Choose display theme">
+            <button type="button" class="v2-theme-btn" data-theme-choice="light" aria-pressed="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+              <span>Light Mode</span>
+            </button>
+            <button type="button" class="v2-theme-btn" data-theme-choice="dark" aria-pressed="false">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 7 7 0 1 0 20 14.5z"/></svg>
+              <span>Dark Mode</span>
+            </button>
+          </div>
+
+          <div class="v2-module-list js-only" role="group" aria-label="Pilih skrin aplikasi / Choose app screen">
+            <button type="button" class="v2-module-btn" data-gallery-module="today" aria-pressed="true"><span data-lang="ms">Hari Ini</span><span data-lang="en">Today</span></button>
+            <button type="button" class="v2-module-btn" data-gallery-module="food" aria-pressed="false"><span data-lang="ms">Makanan</span><span data-lang="en">Food</span></button>
+            <button type="button" class="v2-module-btn" data-gallery-module="tanya" aria-pressed="false"><span data-lang="ms">Tanya MBB</span><span data-lang="en">Tanya MBB</span></button>
+            <button type="button" class="v2-module-btn" data-gallery-module="diary" aria-pressed="false"><span data-lang="ms">Diari Harian</span><span data-lang="en">Daily Diary</span></button>
+            <button type="button" class="v2-module-btn" data-gallery-module="temani" aria-pressed="false"><span data-lang="ms">Temani Saya</span><span data-lang="en">Temani Saya</span></button>
+          </div>
+
+          <p class="v2-gallery-caption" id="gallery-caption" aria-live="polite">
+            <span data-lang="ms">Hari Ini · tema cerah</span><span data-lang="en">Today · light theme</span>
+          </p>
           <a class="v2-link-arrow" href="features.html"><span data-lang="ms">Terokai ciri-ciri</span><span data-lang="en">Explore features</span> <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 
-    <!-- ================= SECTION 05 — OFFLINE-FIRST & PRIVACY ================= -->
+    <!-- ================= WHY / STORY ================= -->
+    <section class="v2-story" id="kisah" aria-labelledby="story-title">
+      <div class="v2-container v2-story-inner">
+        <figure class="v2-story-photo v2-reveal">
+          <img src="assets/photos/family_park-1200.webp" srcset="assets/photos/family_park-640.webp 640w, assets/photos/family_park-1200.webp 1200w" sizes="(max-width: 900px) 100vw, 46vw" width="1200" height="800" loading="lazy" decoding="async" alt="Keluarga Malaysia berjalan bersama di taman pada waktu keemasan / A Malaysian family walking together in a park at golden hour">
+        </figure>
+        <div class="v2-story-copy v2-reveal">
+          <p class="v2-eyebrow"><span data-lang="ms">Mengapa MBB Companion wujud</span><span data-lang="en">Why MBB Companion exists</span></p>
+          <h2 class="v2-h2" id="story-title"><span data-lang="ms">Kehidupan bukan sekadar tentang mengurus simptom.</span><span data-lang="en">Life is about more than managing symptoms.</span></h2>
+          <p class="v2-story-lead" data-lang="ms">Setiap perjalanan bermula dengan langkah kecil. MBB Companion membantu anda merekod, memahami dan membina rutin harian dengan lebih teratur.</p>
+          <p class="v2-story-lead" data-lang="en">Every journey begins with a small step. MBB Companion helps you record, understand and build daily routines with more ease.</p>
+          <p data-lang="ms">Ruang yang tenang untuk melihat corak harian, menemani saat sukar dan meneruskan langkah kecil — tanpa penghakiman dan tanpa janji sembuh.</p>
+          <p data-lang="en">A calm space to notice daily patterns, accompany difficult moments and keep taking small steps — without judgement and without promises of a cure.</p>
+          <a class="v2-link-arrow" href="features.html"><span data-lang="ms">Kenali ciri-ciri</span><span data-lang="en">Explore the features</span> <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRIVACY ================= -->
     <section class="v2-privacy" id="offline" aria-labelledby="privacy-title">
       <div class="v2-container v2-privacy-inner">
         <div class="v2-privacy-visual">
           <div class="v2-phone v2-privacy-phone">
             <div class="v2-phone-screen">
-              <img class="scene" src="assets/scenes/sunrise.webp" width="1439" height="810" loading="lazy" alt="">
+              <img class="scene" src="assets/scenes/sunrise.webp" width="1439" height="810" loading="lazy" decoding="async" alt="">
               <span class="v2-lock-badge" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg>
               </span>
@@ -241,8 +362,26 @@
           <p class="v2-eyebrow-light" data-lang="ms">Luar talian &amp; privasi</p>
           <p class="v2-eyebrow-light" data-lang="en">Offline-first &amp; privacy</p>
           <h2 id="privacy-title"><span data-lang="ms">Percuma. Peribadi.<br>Dalam kawalan anda.</span><span data-lang="en">Free. Private.<br>In your control.</span></h2>
-          <p data-lang="ms">Rekod harian anda disimpan pada telefon anda tanpa memerlukan pelayan awan milik pembangun. Perkhidmatan AI dan perkongsian pilihan memerlukan internet.</p>
-          <p data-lang="en">Your daily records are stored on your phone without a developer-owned cloud server. AI services and optional sharing need the internet.</p>
+          <p class="v2-privacy-lead" data-lang="ms">Rekod harian anda disimpan pada peranti anda. Tidak semua ciri berfungsi luar talian — ciri pilihan yang memerlukan internet dinyatakan dengan jelas.</p>
+          <p class="v2-privacy-lead" data-lang="en">Your daily records are stored on your device. Not every feature works offline — optional features that need the internet are clearly shown.</p>
+          <ul class="v2-privacy-list">
+            <li>
+              <span data-lang="ms"><strong>Rekod setempat.</strong> Rekod peribadi disimpan pada peranti anda, bukan pada pangkalan data awan milik pembangun.</span>
+              <span data-lang="en"><strong>Local records.</strong> Your personal records are stored on your device, not in a developer-operated cloud database.</span>
+            </li>
+            <li>
+              <span data-lang="ms"><strong>Tiada langganan wajib.</strong> App ini percuma untuk kegunaan rekod harian.</span>
+              <span data-lang="en"><strong>No mandatory subscription.</strong> The app is free for daily record keeping.</span>
+            </li>
+            <li>
+              <span data-lang="ms"><strong>AI pilihan.</strong> Ciri AI menggunakan kunci Google Gemini API anda sendiri; penggunaan tertakluk kepada kuota dan caj Google yang berkenaan.</span>
+              <span data-lang="en"><strong>Optional AI.</strong> AI features use your own Google Gemini API key; usage is subject to Google's quotas and applicable charges.</span>
+            </li>
+            <li>
+              <span data-lang="ms"><strong>Internet diperlukan</strong> untuk Gemini, Telegram dan katalog produk langsung. Apabila ciri tersebut digunakan, maklumat berkaitan dihantar kepada penyedia pihak ketiga berkenaan.</span>
+              <span data-lang="en"><strong>Internet is required</strong> for Gemini, Telegram and the live product catalogue. When those features are used, relevant information is sent to the respective third-party providers.</span>
+            </li>
+          </ul>
           <div class="v2-privacy-actions">
             <a class="v2-btn v2-btn-light" href="privacy.html"><span data-lang="ms">Baca Dasar Privasi</span><span data-lang="en">Read the Privacy Policy</span></a>
             <a class="v2-btn v2-btn-outline-light" href="features.html#offline"><span data-lang="ms">Butiran luar talian</span><span data-lang="en">Offline-first details</span></a>
@@ -251,7 +390,7 @@
       </div>
     </section>
 
-    <!-- ================= SECTION 06 — USER GUIDE SHOWCASE ================= -->
+    <!-- ================= GUIDE SHOWCASE ================= -->
     <section class="v2-section v2-guides" aria-labelledby="guides-title">
       <div class="v2-container">
         <div class="v2-section-head row">
@@ -290,8 +429,9 @@
       </div>
     </section>
 
-    <!-- ================= SECTION 07 — COMMUNITY APPRECIATION ================= -->
+    <!-- ================= APPRECIATION ================= -->
     <section class="v2-appreciation" id="penghargaan" aria-labelledby="appreciation-title">
+      <img class="v2-appreciation-bg" src="assets/photos/highlands-1600.webp" srcset="assets/photos/highlands-800.webp 800w, assets/photos/highlands-1600.webp 1600w" sizes="100vw" width="1600" height="1071" loading="lazy" decoding="async" alt="">
       <div class="v2-container v2-appreciation-inner">
         <h2 id="appreciation-title"><span data-lang="ms">Diinspirasikan oleh komuniti Makan Bagi Betul.</span><span data-lang="en">Inspired by the Makan Bagi Betul community.</span></h2>
         <p data-lang="ms">Menghargai sumbangan <strong>Azwan Zainal</strong>, pengasas Makan Bagi Betul (MBB).</p>
@@ -318,8 +458,8 @@
             <img src="assets/logo-96.png" alt="" width="44" height="44">
             <span class="v2-footer-brand-inner"><strong>MBB Companion</strong><em>Kembali menikmati kehidupan.</em></span>
           </a>
-          <p class="v2-footer-desc" data-lang="ms">Teman perjalanan gaya hidup dan kesejahteraan untuk komuniti Makan Bagi Betul. Percuma, luar talian dan tiada akaun.</p>
-          <p class="v2-footer-desc" data-lang="en">A lifestyle and wellbeing companion for the Makan Bagi Betul community. Free, offline-first and no account.</p>
+          <p class="v2-footer-desc" data-lang="ms">Teman perjalanan gaya hidup dan kesejahteraan untuk komuniti Makan Bagi Betul. Percuma, rekod setempat dan tiada akaun.</p>
+          <p class="v2-footer-desc" data-lang="en">A lifestyle and wellbeing companion for the Makan Bagi Betul community. Free, local records and no account.</p>
           <a class="v2-footer-email js-email" href="#"></a>
         </div>
         <div class="v2-footer-col">
@@ -341,7 +481,15 @@
     </div>
   </footer>
 
+  <dialog class="lightbox" id="lightbox" aria-label="Papar gambar / Image preview">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Tutup / Close">×</button>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </div>
+  </dialog>
+
   <script src="site-config.js?v=4"></script>
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>

@@ -1,0 +1,57 @@
+{
+  "source": "Resepi MBB v2.0 & Menu Kudapan MBB (dengan kebenaran komuniti MBB)",
+  "total": 11,
+  "featured": [
+    {
+      "id": "kue_teaw_goreng",
+      "titleMs": "Kue Teaw Goreng",
+      "titleEn": "Fried Kuey Teow",
+      "category": "main",
+      "minutes": 40,
+      "kcal": 492,
+      "tagsMs": [
+        "Dari beras",
+        "Masakan panas"
+      ],
+      "tagsEn": [
+        "Made from rice",
+        "Wok dish"
+      ],
+      "image": "assets/recipes/kue_teaw_goreng.webp"
+    },
+    {
+      "id": "cekodok_bilis",
+      "titleMs": "Cekodok Bilis MBB",
+      "titleEn": "MBB Anchovy Fritters",
+      "category": "snack",
+      "minutes": 25,
+      "kcal": 186,
+      "tagsMs": [
+        "Tanpa tepung",
+        "Ikan bilis"
+      ],
+      "tagsEn": [
+        "Flour-free",
+        "Anchovies"
+      ],
+      "image": "assets/recipes/cekodok_bilis.webp"
+    },
+    {
+      "id": "pancake_mbb",
+      "titleMs": "Pancake MBB",
+      "titleEn": "MBB Pancake",
+      "category": "breakfast",
+      "minutes": 15,
+      "kcal": 270,
+      "tagsMs": [
+        "Sarapan",
+        "Sekali-sekala"
+      ],
+      "tagsEn": [
+        "Breakfast",
+        "Occasional treat"
+      ],
+      "image": "assets/recipes/pancake_mbb.webp"
+    }
+  ]
+}

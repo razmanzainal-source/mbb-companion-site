@@ -237,4 +237,191 @@
       revealEls.forEach(function (el) { el.classList.add('is-visible'); });
     }
   }
+
+  // ---- Tanya MBB demonstration (predefined, no network/API) ----------------
+  var tanyaDemo = document.querySelector('[data-tanya-demo]');
+  if (tanyaDemo) {
+    var tanyaAnswer = tanyaDemo.querySelector('[data-tanya-answer]');
+    var tanyaChips = Array.prototype.slice.call(tanyaDemo.querySelectorAll('[data-tanya-topic]'));
+    var tanyaReplies = {
+      overview: {
+        ms: 'Bahan pendidikan MBB membincangkan dua jenis senaman utama: latihan beban/rintangan untuk membina dan mengekalkan otot, dan senaman kardio seperti berjalan, berbasikal, berjoging ringan atau berenang untuk daya tahan dan stamina. Ini panduan pendidikan komuniti, bukan preskripsi peribadi.',
+        en: 'MBB educational materials discuss two main types of exercise: weight/resistance training to build and maintain muscle, and cardio such as walking, cycling, light jogging or swimming for endurance and stamina. This is community education, not a personal prescription.'
+      },
+      cardio: {
+        ms: 'Senaman kardio seperti berjalan, berbasikal, berenang atau berjoging ringan membantu meningkatkan stamina, daya tahan dan kecergasan jantung-paru. Bahan MBB menekankan intensiti rendah hingga sederhana dan peningkatan beransur-ansur. Ini pendidikan kesihatan umum, bukan rawatan atau jaminan sembuh.',
+        en: 'Cardio exercise such as walking, cycling, swimming or light jogging helps improve stamina, endurance and cardiovascular fitness. MBB materials emphasise low-to-moderate intensity and gradual progression; this is general health education, not a treatment or guaranteed cure.'
+      },
+      strength: {
+        ms: 'Latihan rintangan atau angkat berat membantu merangsang pertumbuhan dan kekuatan otot, menyokong fungsi harian serta kesihatan tulang. Dalam bahan MBB, latihan ini dibincangkan sebagai sebahagian daripada pengurusan tenaga, bermula dengan beban ringan dan teknik yang betul. Ia bukan jaminan sembuh dan beban berat perlu mengikut kesediaan individu.',
+        en: 'Resistance or weight training helps stimulate muscle growth and strength and supports daily function and bone health. MBB materials discuss it as part of energy management, starting with light loads and good technique. It is not a guarantee of recovery, and heavier loads should match individual readiness.'
+      },
+      start: {
+        ms: 'Pelan permulaan dalam bahan MBB menekankan pemanasan 5–10 minit, latihan kekuatan 3 hari seminggu (hari tidak berturut-turut) dengan gerakan ringan seperti wall push-up atau chair squat, kardio rendah impak 3–4 hari seminggu (berjalan 5–20 minit atau basikal 15–20 minit), regangan dan hari rehat. Mulakan perlahan, minum air dan hentikan jika tidak selesa.',
+        en: 'The beginner plan in MBB materials emphasises a 5–10 minute warm-up, strength training 3 non-consecutive days a week with gentle movements such as wall push-ups or chair squats, low-impact cardio 3–4 days a week (walking 5–20 minutes or cycling 15–20 minutes), stretching and a rest day. Start slowly, hydrate and stop if unwell.'
+      }
+    };
+    function renderTanyaReply(topic) {
+      var reply = tanyaReplies[topic] || tanyaReplies.overview;
+      if (!tanyaAnswer) return;
+      tanyaAnswer.textContent = '';
+      ['ms', 'en'].forEach(function (lang) {
+        var span = document.createElement('span');
+        span.setAttribute('data-lang', lang);
+        span.textContent = reply[lang];
+        tanyaAnswer.appendChild(span);
+      });
+      tanyaAnswer.classList.remove('is-updated');
+      void tanyaAnswer.offsetWidth;
+      tanyaAnswer.classList.add('is-updated');
+      tanyaChips.forEach(function (chip) {
+        chip.setAttribute('aria-pressed', chip.getAttribute('data-tanya-topic') === topic ? 'true' : 'false');
+      });
+    }
+    tanyaChips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        renderTanyaReply(chip.getAttribute('data-tanya-topic'));
+      });
+    });
+  }
+
+  // ---- Light / dark app gallery (real local screenshots, no network) -------
+  var galleryStage = document.getElementById('gallery-stage');
+  if (galleryStage) {
+    var galleryImg = document.getElementById('gallery-image');
+    var galleryCaption = document.getElementById('gallery-caption');
+    var galleryState = { theme: 'light', module: 'today' };
+    var galleryModules = {
+      today: {
+        ms: 'Hari Ini', en: 'Today',
+        light: 'assets/gallery/today_light.webp', dark: 'assets/gallery/today_dark.webp',
+        altMs: 'Skrin Hari Ini MBB Companion dengan rekod demonstrasi',
+        altEn: 'MBB Companion Today screen with demo records'
+      },
+      food: {
+        ms: 'Makanan', en: 'Food',
+        light: 'assets/gallery/food_light.webp', dark: 'assets/gallery/food_dark.webp',
+        altMs: 'Skrin Makanan MBB Companion dengan anggaran kalori dan makronutrien',
+        altEn: 'MBB Companion Food screen with estimated calories and macronutrients'
+      },
+      tanya: {
+        ms: 'Tanya MBB', en: 'Tanya MBB',
+        light: 'assets/gallery/tanya_light.webp', dark: 'assets/gallery/tanya_dark.webp',
+        altMs: 'Skrin Tanya MBB dengan perbualan contoh dan rujukan MBB',
+        altEn: 'Tanya MBB screen with a sample conversation and MBB references'
+      },
+      diary: {
+        ms: 'Diari Harian', en: 'Daily Diary',
+        light: 'assets/gallery/diary_light.webp', dark: 'assets/gallery/diary_dark.webp',
+        altMs: 'Skrin Diari Harian dengan garis masa demonstrasi',
+        altEn: 'Daily Diary screen with a demo timeline'
+      },
+      temani: {
+        ms: 'Temani Saya', en: 'Temani Saya',
+        light: 'assets/gallery/temani_light.webp', dark: 'assets/gallery/temani_dark.webp',
+        altMs: 'Skrin Temani Saya dengan pilihan emosi dan latihan pernafasan',
+        altEn: 'Temani Saya screen with emotion choices and breathing exercises'
+      }
+    };
+    function galleryThemeLabel(theme, lang) {
+      if (lang === 'en') return theme === 'dark' ? 'dark theme' : 'light theme';
+      return theme === 'dark' ? 'tema gelap' : 'tema cerah';
+    }
+    function galleryMeta() {
+      var mod = galleryModules[galleryState.module] || galleryModules.today;
+      var theme = galleryState.theme === 'dark' ? 'dark' : 'light';
+      return {
+        mod: mod,
+        theme: theme,
+        url: mod[theme],
+        capMs: mod.ms + ' — ' + galleryThemeLabel(theme, 'ms'),
+        capEn: mod.en + ' — ' + galleryThemeLabel(theme, 'en'),
+        altMs: mod.altMs + ' (' + galleryThemeLabel(theme, 'ms') + ')',
+        altEn: mod.altEn + ' (' + galleryThemeLabel(theme, 'en') + ')'
+      };
+    }
+    function syncGalleryMeta() {
+      var meta = galleryMeta();
+      var lang = currentLang();
+      galleryStage.setAttribute('href', meta.url);
+      galleryStage.setAttribute('data-full', meta.url);
+      galleryStage.setAttribute('data-cap-ms', meta.capMs);
+      galleryStage.setAttribute('data-cap-en', meta.capEn);
+      galleryStage.setAttribute('aria-label', lang === 'en' ? 'Enlarge: ' + meta.capEn : 'Besarkan: ' + meta.capMs);
+      if (galleryImg) galleryImg.setAttribute('alt', lang === 'en' ? meta.altEn : meta.altMs);
+      if (galleryCaption) {
+        galleryCaption.textContent = '';
+        ['ms', 'en'].forEach(function (l) {
+          var span = document.createElement('span');
+          span.setAttribute('data-lang', l);
+          span.textContent = l === 'en' ? meta.capEn : meta.capMs;
+          galleryCaption.appendChild(span);
+        });
+      }
+    }
+    function showGallery(animate) {
+      var meta = galleryMeta();
+      syncGalleryMeta();
+      if (!galleryImg) return;
+      if (!animate) { galleryImg.src = meta.url; return; }
+      galleryStage.classList.add('is-switching');
+      var preload = new Image();
+      var done = function () {
+        galleryImg.src = meta.url;
+        syncGalleryMeta();
+        requestAnimationFrame(function () { galleryStage.classList.remove('is-switching'); });
+      };
+      preload.onload = done;
+      preload.onerror = done;
+      preload.src = meta.url;
+    }
+    Array.prototype.slice.call(document.querySelectorAll('[data-theme-choice]')).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var next = btn.getAttribute('data-theme-choice') === 'dark' ? 'dark' : 'light';
+        if (next === galleryState.theme) return;
+        galleryState.theme = next;
+        document.querySelectorAll('[data-theme-choice]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-theme-choice') === next ? 'true' : 'false');
+        });
+        showGallery(true);
+      });
+    });
+    Array.prototype.slice.call(document.querySelectorAll('[data-gallery-module]')).forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var next = btn.getAttribute('data-gallery-module');
+        if (!galleryModules[next] || next === galleryState.module) return;
+        galleryState.module = next;
+        document.querySelectorAll('[data-gallery-module]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-gallery-module') === next ? 'true' : 'false');
+        });
+        showGallery(true);
+      });
+    });
+    document.addEventListener('mbb-lang', syncGalleryMeta);
+  }
+
+  // ---- Recipe count from the verified app recipe manifest ------------------
+  var recipeTotal = null;
+  function applyRecipeCount() {
+    if (!recipeTotal) return;
+    document.querySelectorAll('[data-recipe-count]').forEach(function (el) {
+      var holder = el.closest ? el.closest('[data-lang]') : null;
+      var lang = holder ? holder.getAttribute('data-lang') : currentLang();
+      el.textContent = lang === 'en'
+        ? recipeTotal + ' photo-backed community recipes'
+        : recipeTotal + ' resipi komuniti bergambar';
+    });
+  }
+  if (typeof fetch === 'function' && document.querySelector('[data-recipe-count]')) {
+    fetch('data/recipes.json')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.total) {
+          recipeTotal = d.total;
+          applyRecipeCount();
+        }
+      })
+      .catch(function () {});
+  }
+  document.addEventListener('mbb-lang', applyRecipeCount);
 })();
